@@ -20,7 +20,7 @@ export function render(lang) {
   const collection=site+'/happywan-prompts';
   const text=(en,cn)=>zh?cn:en;
   const absent='Prompt not publicly disclosed in source post';
-  const pageLink='['+text('Watch on BeatAPI','在 BeatAPI 查看画廊')+']('+collection+')';
+  const pageLink='['+text('Watch all '+cases.length+' videos on BeatAPI →','前往 BeatAPI 观看全部 '+cases.length+' 段视频 →')+']('+collection+')';
   const card=(c)=>{
     const prompt=c.prompt?'<a href="#prompt-'+c.id+'">'+text('Read &amp; copy prompt','查看并复制原始提示词')+'</a>':text(absent,'原帖未公开完整提示词');
     return '<td width="33%" valign="top"><a href="'+collection+'#'+c.id+'"><img width="100%" src="'+c.poster+'" alt="'+escape(c.title[lang])+'"></a><br><strong>'+escape(c.title[lang])+'</strong><br><sub>Black Falcon · '+categories[c.category][Number(zh)]+' · '+c.durationSeconds+' s · '+(c.hasAudio?text('Audio','含音轨'):text('Silent','无音轨'))+'</sub><br>'+escape(c.summary[lang])+'<br><a href="'+c.video+'">'+text('Play MP4','播放 MP4')+'</a> · <a href="'+c.sourceUrl+'">'+c.author+' · X ↗</a><br><sub>'+c.publishedAt.slice(0,10)+' UTC</sub><br>'+prompt+'</td>';
@@ -35,9 +35,10 @@ export function render(lang) {
   const links=Object.entries(siblings).map(([name,slug])=>'['+name+'](https://github.com/BeatAPI/awesome-'+slug+'-prompts)').join(' · ');
   const modelLinks=Object.entries({'Seedance 2.5':'seedance-2.5-api','Seedance 2.5 Flash':'seedance-2.5-flash-api','MAGI-2':'magi-2-api','Veo 3.1':'veo-3.1-api'}).map(([name,path])=>'['+name+']('+site+'/'+path+')').join(' · ');
   return [
-    '<a href="'+collection+'"><img width="100%" src="'+gallery.hero+'" alt="HappyWan / Black Falcon video gallery"></a>',
+    '<a href="'+collection+'"><img width="100%" src="'+gallery.hero+'" alt="Awesome HappyWan / Black Falcon Prompts — BeatAPI video gallery"></a>',
     '# '+text('HappyWan / Black Falcon video prompts and examples','HappyWan / Black Falcon 视频提示词与实测画廊'),
-    '[English](README.md) · [简体中文](README.zh-CN.md) · '+pageLink,
+    '**'+pageLink+'**',
+    '[English](README.md) · [简体中文](README.zh-CN.md)',
     text('Black Falcon appeared anonymously in Higgsfield Arena. A reported frontend mapping to `VIDEO_WAN_40` led observers to link it to Alibaba’s Wan and HappyHorse teams and the names **HappyWan**, **Happy Wan** and **Wan 4.0**. Alibaba has yet to confirm that identification.','Black Falcon 以匿名模型身份出现在 Higgsfield Arena。社区根据前端映射 `VIDEO_WAN_40` 将它与阿里 Wan、HappyHorse 团队联系起来，并使用 **HappyWan**、**Happy Wan** 或 **Wan 4.0** 等名称。阿里尚未正式确认这一对应关系。')+' [Arena]('+gallery.arenaSource+') · ['+text('Mapping report','前端映射原帖')+']('+gallery.mappingSource+')',
     '**HappyWan API · Coming Soon** — '+text('On December 6, 2026, HappyWan was absent from BeatAPI’s pricing catalog. One BeatAPI key works with the following listed video models.','截至 2026 年 12 月 6 日，BeatAPI 价格目录尚未收录 HappyWan。使用同一个 BeatAPI 密钥可以体验下列已上线的视频模型。')+' '+modelLinks+' · ['+text('Live gateway rates','网关实时价格')+'](https://api.beatapi.io/v1/pricing)',
     '## '+text('Watch the clips','浏览视频'),

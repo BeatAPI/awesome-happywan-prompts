@@ -1,6 +1,21 @@
 {
-  "hero": "https://cdn.beatapi.io/prompt-gallery/happywan/f6ddbc73d0b99784bcfae660e6a8790d9263f96d6703a88ec8a287d8ad3f152a.webp",
+  "hero": "https://cdn.beatapi.io/prompt-gallery/happywan/bcdc652c82892a10086e20fc1f64ab1e3cca59035abad7a77514aecb4b3499fa.webp",
   "checkedAt": "2026-12-06",
   "mappingSource": "https://x.com/aitrackerbot/status/2128994421127393520",
-  "arenaSource": "https://higgsfield.ai/arena"
+  "arenaSource": "https://higgsfield.ai/arena",
+  "repository": {
+    "description": "HappyWan / Black Falcon (Wan 4.0): 50+ AI video clips, creator-published prompts and source links. Explore multi-shot examples and the playable BeatAPI gallery.",
+    "homepage": "https://beatapi.io/happywan-prompts",
+    "topics": [
+      "happywan",
+      "black-falcon",
+      "wan-4",
+      "ai-video",
+      "video-prompts",
+      "text-to-video",
+      "higgsfield-arena",
+      "awesome-list",
+      "beatapi"
+    ]
+  }
 }

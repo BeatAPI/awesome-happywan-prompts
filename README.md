@@ -1,8 +1,10 @@
-<a href="https://beatapi.io/happywan-prompts"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/f6ddbc73d0b99784bcfae660e6a8790d9263f96d6703a88ec8a287d8ad3f152a.webp" alt="HappyWan / Black Falcon video gallery"></a>
+<a href="https://beatapi.io/happywan-prompts"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/bcdc652c82892a10086e20fc1f64ab1e3cca59035abad7a77514aecb4b3499fa.webp" alt="Awesome HappyWan / Black Falcon Prompts — BeatAPI video gallery"></a>
 
 # HappyWan / Black Falcon video prompts and examples
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [Watch on BeatAPI](https://beatapi.io/happywan-prompts)
+**[Watch all 51 videos on BeatAPI →](https://beatapi.io/happywan-prompts)**
+
+[English](README.md) · [简体中文](README.zh-CN.md)
 
 Black Falcon appeared anonymously in Higgsfield Arena. A reported frontend mapping to `VIDEO_WAN_40` led observers to link it to Alibaba’s Wan and HappyHorse teams and the names **HappyWan**, **Happy Wan** and **Wan 4.0**. Alibaba has yet to confirm that identification. [Arena](https://higgsfield.ai/arena) · [Mapping report](https://x.com/aitrackerbot/status/2128994421127393520)
 
@@ -10,7 +12,7 @@ Black Falcon appeared anonymously in Higgsfield Arena. A reported frontend mappi
 
 ## Watch the clips
 
-32 clips from 30 original X posts. 6 have a public prompt. These include Arena shares and creator-reported tests on Renoise. Duration and audio describe the posted file, including edits.
+51 clips from 49 original X posts. 8 have a public prompt. These include Arena shares and creator-reported tests on Renoise. Duration and audio describe the posted file, including edits.
 
 <table>
 <tr>
@@ -66,6 +68,37 @@ Black Falcon appeared anonymously in Higgsfield Arena. A reported frontend mappi
 <tr>
 <td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts#face-off-rap"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/b948320c2f101b9c3a7db1d9a0dc539b1490f364d6bd73c1c28b07f134dac94f.webp" alt="Rap battle in close-up"></a><br><strong>Rap battle in close-up</strong><br><sub>Black Falcon · Everyday life · 33.08 s · Audio</sub><br>The video opens tight on a performer’s face, using exaggerated reactions as part of the rap battle.<br><a href="https://cdn.beatapi.io/prompt-gallery/happywan/92e415fa1b448eb8bff2f46a42d5d25063f5b8638d090f49a9af62f12b98befd.mp4">Play MP4</a> · <a href="https://x.com/TomaAIbijo/status/2129583020357349420">@TomaAIbijo · X ↗</a><br><sub>2026-12-06 UTC</sub><br>Prompt not publicly disclosed in source post</td>
 <td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts#turkish-dialogue"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/893074c4e03501b98c10edb29fd2348e5c6dfe1de464f840c06dd928579f45ef.webp" alt="Turkish dialogue and changing accents"></a><br><strong>Turkish dialogue and changing accents</strong><br><sub>Black Falcon · Everyday life · 90.72 s · Audio</sub><br>A news presenter opens this edited sequence. The creator describes a test of Turkish dialogue and continuity across characters.<br><a href="https://cdn.beatapi.io/prompt-gallery/happywan/c10da9fc22c2cbbd76242e19ef1ec671853f38aebce9a1cc7af02956d7cbf112.mp4">Play MP4</a> · <a href="https://x.com/WolfRiccardo/status/2129571284648341779">@WolfRiccardo · X ↗</a><br><sub>2026-12-06 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts#torn-letter"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/8b8bc1ea746b550393a19d5db7afc3ff18e07efffbb0622d7b48d24b51a65ba3.webp" alt="A torn letter in the classroom"></a><br><strong>A torn letter in the classroom</strong><br><sub>Black Falcon · Everyday life · 45.1 s · Audio</sub><br>Students gather around a desk as an argument breaks out over a letter. The creator tested Korean dialogue.<br><a href="https://cdn.beatapi.io/prompt-gallery/happywan/9efd13ad737501701c03eb6e9d3c8344bfb0dd9e54f4e9f26fedfec4c7aa3853.mp4">Play MP4</a> · <a href="https://x.com/manibuildsAI/status/2129414405834338688">@manibuildsAI · X ↗</a><br><sub>2026-12-06 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts#flower-shop-walk"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/94ac9c9499dffc1dd668288c86f8043df2cf0a1d7719b759c61da0f4ac8e5557.webp" alt="A walk past the flower shop"></a><br><strong>A walk past the flower shop</strong><br><sub>Black Falcon · Everyday life · 45.06 s · Audio</sub><br>A figure in a long coat walks down a cobbled street and stops at the flowers outside a shop. The creator used multiple reference views.<br><a href="https://cdn.beatapi.io/prompt-gallery/happywan/cb5c349fee94d84f2b6ec9e6f926054653723b082162a28f8f2fd2e232a41edd.mp4">Play MP4</a> · <a href="https://x.com/niki2ai/status/2129425663941922951">@niki2ai · X ↗</a><br><sub>2026-12-06 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts#seventies-car-chase"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/8ccdf73f531182f7459a677448122d9a9a1a2bc2992368e55c1ab27968e14562.webp" alt="A 1970s detective takes the wheel"></a><br><strong>A 1970s detective takes the wheel</strong><br><sub>Black Falcon · Action · 45.06 s · Audio</sub><br>A detective drives through San Francisco in a period car chase. Compare the driver's close-up and the low bumper shot with the author's four-shot brief.<br><a href="https://cdn.beatapi.io/prompt-gallery/happywan/51eae84e041956550926158e92b39cce8477907f3b150419a912dbfa611309fc.mp4">Play MP4</a> · <a href="https://x.com/SyntaxDiffusion/status/2129428896974340323">@SyntaxDiffusion · X ↗</a><br><sub>2026-12-06 UTC</sub><br><a href="#prompt-seventies-car-chase">Read &amp; copy prompt</a></td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts#runway-dance"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/e865787b368aa3d297a636c22b732d9d6b570748bb3745d7dfd918fa015c4628.webp" alt="Dancing on the airfield with two dogs"></a><br><strong>Dancing on the airfield with two dogs</strong><br><sub>Black Falcon · Animation · 21.18 s · Audio</sub><br>A dancer moves between two dogs on a grey airfield. The creator reported a single 21-second test.<br><a href="https://cdn.beatapi.io/prompt-gallery/happywan/e5da593889eb18db6fea27beafa42c0a0ed40e9cf9a02e6b982b9f76be0b7a14.mp4">Play MP4</a> · <a href="https://x.com/Nezko2026/status/2129441089035936083">@Nezko2026 · X ↗</a><br><sub>2026-12-06 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts#motion-blockout"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/a3be5396ee87a96fa73a8663077dfb382815ba8b1405c9dff40b84fbd95b2a21.webp" alt="From motion capture to a finished move"></a><br><strong>From motion capture to a finished move</strong><br><sub>Black Falcon · Visual effects · 17.05 s · Audio</sub><br>Stacked panels let you follow one movement across the source performance, a 3D blockout and the generated sequence.<br><a href="https://cdn.beatapi.io/prompt-gallery/happywan/21717079d5e8e3f6a52ba6e74626a237f02a4bc4d7fad7eb5579aaba4e7ef3d3.mp4">Play MP4</a> · <a href="https://x.com/8bit_e/status/2129463024528367960">@8bit_e · X ↗</a><br><sub>2026-12-06 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts#crown-on-display"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/9c4f262ca9a828a7e36270a90ec288335b1399e564fc2413fbd21e6fd950a569.webp" alt="The crown on the plinth"></a><br><strong>The crown on the plinth</strong><br><sub>Black Falcon · Action · 44.42 s · Audio</sub><br>A silver-haired character reaches a display with a gold crown before the action moves outside.<br><a href="https://cdn.beatapi.io/prompt-gallery/happywan/b0c60bfc5736c25ef1de8da733c45eaa0833e2dde7cfe82c08b13feec12f37ff.mp4">Play MP4</a> · <a href="https://x.com/BabykillerStud1/status/2129478673229287510">@BabykillerStud1 · X ↗</a><br><sub>2026-12-06 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts#tempest-duel"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/2a0f22909273d2eebd76cee5fc49fb2df85181a86e45f984004d4797eb363535.webp" alt="Tempest in the castle ruins"></a><br><strong>Tempest in the castle ruins</strong><br><sub>Black Falcon · Action · 45.19 s · Audio</sub><br>A fantasy title card gives way to two figures duelling among stone ruins.<br><a href="https://cdn.beatapi.io/prompt-gallery/happywan/14e008105d09550607741fe0fe8c55e3bac315ab4785fe932c3664872a0af854.mp4">Play MP4</a> · <a href="https://x.com/kicknost/status/2129484491748262135">@kicknost · X ↗</a><br><sub>2026-12-06 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts#dragon-in-the-yard"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/fffbbd4382490211e6caf635d7073349d6260cdb669927656351a138b76260b3.webp" alt="A dragon lands in the industrial yard"></a><br><strong>A dragon lands in the industrial yard</strong><br><sub>Black Falcon · Science fiction · 48.09 s · Audio</sub><br>A winged creature towers over the yard; the next shot brings a white-haired fighter into view.<br><a href="https://cdn.beatapi.io/prompt-gallery/happywan/37c2f36ff53cda442764ae0d6c02e78c3d8c6b816b7b957102e84f7716c989cc.mp4">Play MP4</a> · <a href="https://x.com/vproject26/status/2129491547964231948">@vproject26 · X ↗</a><br><sub>2026-12-06 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts#night-city-loop"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/0d7057e8ab6685d91c51656486bad5cfda1ac7bf36e3621d6f2824ec2a0599ea.webp" alt="Following a light through the night city"></a><br><strong>Following a light through the night city</strong><br><sub>Black Falcon · Visual effects · 45.05 s · Audio</sub><br>The camera dives between buildings, skims the road and sweeps up again. The creator describes a text-only generation with a looping camera path.<br><a href="https://cdn.beatapi.io/prompt-gallery/happywan/428a3dc7a96648a7420f9e5a03a98d3b7130883c2085239641a36587b0001f13.mp4">Play MP4</a> · <a href="https://x.com/su_nagomi/status/2129503690688213502">@su_nagomi · X ↗</a><br><sub>2026-12-06 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts#cat-fish-market"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/22204b4423040097582d76a9146375f48ea9bc8061417ae21650ec694b2c9a05.webp" alt="A cat escapes the fish market"></a><br><strong>A cat escapes the fish market</strong><br><sub>Black Falcon · Everyday life · 45.06 s · Audio</sub><br>A ginger cat takes a fish and runs past stalls, through alleys and up toward the roofs as the camera follows.<br><a href="https://cdn.beatapi.io/prompt-gallery/happywan/a7bcd3dbc4fa5c7d32e859efa2855f8f3435308c252360e7902b4b5157fd1a64.mp4">Play MP4</a> · <a href="https://x.com/nesaivideo/status/2129506406588178848">@nesaivideo · X ↗</a><br><sub>2026-12-06 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts#street-fashion-dialogue"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/d27df292e7446f0e3745c176b9e0f8a8fd4b12839e7efe7701fcc75bf45ade39.webp" alt="A street conversation in Japanese"></a><br><strong>A street conversation in Japanese</strong><br><sub>Black Falcon · Everyday life · 20.05 s · Audio</sub><br>A woman approaches the camera in a busy shopping street. The creator used the scene to test Japanese speech, expressions and gestures.<br><a href="https://cdn.beatapi.io/prompt-gallery/happywan/4d30b0ab657810e18e3849ae1e13902710ae2707d15097539bd82a4adaafd9fd.mp4">Play MP4</a> · <a href="https://x.com/ai6vyy/status/2129519503294038335">@ai6vyy · X ↗</a><br><sub>2026-12-06 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts#classroom-idol"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/5aa4b55a9e70b0a6cf159bde7503e320de2757c5022f0e19e435a52cc589ec9e.webp" alt="A classroom turns into an idol stage"></a><br><strong>A classroom turns into an idol stage</strong><br><sub>Black Falcon · Animation · 30.08 s · Audio</sub><br>A dancer performs between classroom desks as colourful hand-drawn effects follow her gestures. The author published the shot-by-shot prompt in Japanese.<br><a href="https://cdn.beatapi.io/prompt-gallery/happywan/5c3a6fd15c29a636b780fa58c5fbee11ae245f58db2818b7ff1923c6d6eb3b3a.mp4">Play MP4</a> · <a href="https://x.com/Naonekozamurai/status/2129529184385126715">@Naonekozamurai · X ↗</a><br><sub>2026-12-06 UTC</sub><br><a href="#prompt-classroom-idol">Read &amp; copy prompt</a></td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts#santa-falcon"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/45c898a0062ff2d943cab750ea327fb1ad5b2d099810792e4f2b7260c3983963.webp" alt="A falcon in a Santa hat"></a><br><strong>A falcon in a Santa hat</strong><br><sub>Black Falcon · Animation · 50.35 s · Audio</sub><br>A falcon in red and white flies over a moonlit landscape and between blue ice walls.<br><a href="https://cdn.beatapi.io/prompt-gallery/happywan/cecd98d445514144ea1455af30e612cf8793055c042486953bd1cd104b066d5a.mp4">Play MP4</a> · <a href="https://x.com/jAlpha_create/status/2129536176868704354">@jAlpha_create · X ↗</a><br><sub>2026-12-06 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts#zombie-hair-salon"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/2da27a0f4382e09fbdeca706572d34d85164c7739c7c63b10375574a89cf945f.webp" alt="The zombie hair salon"></a><br><strong>The zombie hair salon</strong><br><sub>Black Falcon · Everyday life · 71.08 s · Audio</sub><br>The creator stages a bob cut and hair colouring at a zombie salon and credits Renoise for supporting the production.<br><a href="https://cdn.beatapi.io/prompt-gallery/happywan/c911055b3b0d607a27fa0146c2c82f25db88821afdc119a99e29e8d5a3687917.mp4">Play MP4</a> · <a href="https://x.com/RootingTV/status/2129557995117809786">@RootingTV · X ↗</a><br><sub>2026-12-06 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts#tunnel-police-chase"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/e419d6e502c5e97de5679a34f643421988cfa8717c53d02d9df69407dcf8a8d2.webp" alt="Police lights in the tunnel"></a><br><strong>Police lights in the tunnel</strong><br><sub>Black Falcon · Action · 18.5 s · Audio</sub><br>A tunnel chase cuts from police cars to the driver's face lit by red and blue flashes. The creator breaks down the timing in the source post.<br><a href="https://cdn.beatapi.io/prompt-gallery/happywan/56a454679dbc5773d7ab20181a112a6a4972b8eaa7b1ad1f490fab60ac9f4ddc.mp4">Play MP4</a> · <a href="https://x.com/AdrianPunk115/status/2129550170434191821">@AdrianPunk115 · X ↗</a><br><sub>2026-12-06 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts#explorer-in-ravine"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/feffdaf8b1ca8b11e59a69c5a5b826c748171d6c7278b6aec3f3a19564527e9b.webp" alt="A traveller in the narrow ravine"></a><br><strong>A traveller in the narrow ravine</strong><br><sub>Black Falcon · Everyday life · 15.06 s · Audio</sub><br>A vertical view follows a traveller in a cap through a narrow rocky passage before moving close to her face.<br><a href="https://cdn.beatapi.io/prompt-gallery/happywan/16b3a567b7b7cdf07986810cdbf1f34e63e83e53d0fe124c35011fda004e5588.mp4">Play MP4</a> · <a href="https://x.com/HuyLuongAI/status/2129567622245265754">@HuyLuongAI · X ↗</a><br><sub>2026-12-06 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts#three-at-the-mic"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/e2905f77e96fccf9a5f88d3cc9f9c7d652153e1edbb03b3a25e8770d6c551b0d.webp" alt="Three characters at the stage microphone"></a><br><strong>Three characters at the stage microphone</strong><br><sub>Black Falcon · Animation · 45.08 s · Audio</sub><br>The first of the author's text-to-video experiments opens on a small stage. Three animated performers gather beneath a sign.<br><a href="https://cdn.beatapi.io/prompt-gallery/happywan/9d06035b7e73d8bcd866ab0904a656853516e15efc86431c7507c0a2e82d401e.mp4">Play MP4</a> · <a href="https://x.com/x_nonotan/status/2129489158993223805">@x_nonotan · X ↗</a><br><sub>2026-12-06 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts#samurai-red-maples"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/ece3eabd04e691f9d6e03bf8b5505e5edc236d18a9d3b694750fbb4882be5d12.webp" alt="A samurai among red maple leaves"></a><br><strong>A samurai among red maple leaves</strong><br><sub>Black Falcon · Action · 90.12 s · Audio</sub><br>A quiet close-up gives way to an armoured figure surrounded by red leaves. The author identifies two 45-second generations in the posted edit.<br><a href="https://cdn.beatapi.io/prompt-gallery/happywan/fbe8b6978d82ab5499ee1cb31bda3428b68b7aff32d1188c9efe64ede89434ac.mp4">Play MP4</a> · <a href="https://x.com/aanggaamc/status/2129510859600982325">@aanggaamc · X ↗</a><br><sub>2026-12-06 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts#dragon-in-the-woods"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/5467d89109e12d8028e42af94e137c4a0e435d0ea1b15c2239338dbf5a243c5e.webp" alt="Meeting a dragon in the woods"></a><br><strong>Meeting a dragon in the woods</strong><br><sub>Black Falcon · Science fiction · 60.09 s · Audio</sub><br>The view moves from a moonlit forest to a dragon's face, then widens to show the figures gathered nearby.<br><a href="https://cdn.beatapi.io/prompt-gallery/happywan/217e02c15cd8f3f0ec3a8c555c6f3e192edd0cbf967dc29e18dab64b46edf6f6.mp4">Play MP4</a> · <a href="https://x.com/keren_studio/status/2129501278342725824">@keren_studio · X ↗</a><br><sub>2026-12-06 UTC</sub><br>Prompt not publicly disclosed in source post</td>
 </tr>
 </table>
 
@@ -455,6 +488,77 @@ Spectacular, immersive, terrifying and profoundly realistic.
 Absolutely no recognizable AI-generated visual characteristics.
 ````
 
+<a id="prompt-seventies-car-chase"></a>
+
+### A 1970s detective takes the wheel
+
+[@SyntaxDiffusion](https://x.com/SyntaxDiffusion/status/2129428896974340323) · [Prompt source 1](https://x.com/SyntaxDiffusion/status/2129428900161663420)
+
+````text
+Authentic footage from a 1971 American crime thriller, shot on 35mm Panavision anamorphic in 2.39:1: fine Eastman color grain, oval bokeh, horizontal blue lens flares, slightly crushed blacks, muted brown and mustard 1970s palette, real daytime locations on the steep hills of San Francisco. Not a modern recreation: practical stunt driving with real cars, camera hard-mounted on bumpers and a chase car, long telephoto shots compressing the hills, occasional slow zooms typical of the era. Car stunts only, no crashes
+
+Shot 1: A quiet morning street of Victorian row houses. A tired detective in a tweed jacket and turtleneck sits in a dark green 1968 fastback, watching his rear-view mirror. A black sedan pulls out behind him. His partner on the radio says in English: "Frank, they've made you." The detective answers, flat: "Good. Now they have to keep up."
+
+Shot 2: Bumper-mounted camera, no cuts: both cars roar over the crest of a steep hill, all four wheels leaving the ground, landing hard with sparks and hubcaps flying, tires squealing through a tight right turn past a cable car. Loud raw engine roar, screeching tires, no music.
+
+Shot 3: Long telephoto shot: the two cars weave through traffic on a straight downhill street, the city and the bay shimmering behind them, a delivery truck swerving out of the way, cardboard boxes spilling across the road.
+
+Shot 4: On a dusty road at the edge of the city the black sedan overshoots a corner and spins harmlessly into a field of tall dry grass in a huge cloud of dust. The detective stops, steps out, leans on the hot hood of his car and lets out a long breath, as a cool funk bass line and brass stab theme kicks in.
+````
+
+<a id="prompt-classroom-idol"></a>
+
+### A classroom turns into an idol stage
+
+[@Naonekozamurai](https://x.com/Naonekozamurai/status/2129529184385126715) · [Prompt source 1](https://x.com/Naonekozamurai/status/2129529521321959835)
+
+````text
+30秒、24fps。图1（idol4K.jpg）を人物参照に使用。窓から柔らかな光が入る教室で、アイドルがカメラの向こうの一人に語りかけるように歌って踊る、フォトリアルなソロダンスMV。本人が指で作ったハートにクレヨンの線が走り、つま先が床に触れると落書きの花が咲く。最初の一拍から最後のウィンクまで、振り付けが可愛い手描き演出を引き起こす。
+
+人物・衣装・舞台
+idol4K.jpgは全15カットを通じた主人公の外見の基準とする。顔立ち、瞳、肌の色、年齢感、薄い前髪、深いブラウンの長いウェーブヘアを揃える。白と水色の髪飾りは、どの角度から撮っても本人の同じ側に付く。衣装は白い肩フリル、淡い黄色で縁取った白い襟、水色の差し色を再現する。全身が映るカットでは、写真の画角外の部分もこの衣装につながるデザインで統一する。
+冒頭の構図とポーズはダンスに合わせて新しく作る。机を奥と両端に寄せた明るい教室の中央に、主人公が一人。肌の細やかな質感、瞳に映る窓光、ステップから少し遅れて揺れる髪、着地でふわっと戻る肩フリルを実写のように描く。窓、掲示板、机の位置と光の向きは、カメラが切り替わっても同じ教室としてつなげる。
+
+楽曲・振り付け・カメラ
+完全オリジナルの日本語アイドルポップ。120 BPM、4拍子。前奏ゼロで歌とダンスが同時に始まる。2秒がちょうど4拍。弾むベース、軽い手拍子、澄んだベルを使い、歌っている箇所は口の形を歌詞に合わせる。
+合言葉は「きゅっ、ぱっ、きみにタッチ！」。1拍目の「きゅっ」で胸の前に両手ハート、2拍目の「ぱっ」で手のひらを頬の横に開く。3拍目の「きみに」で相手を見つけたように目を合わせ、4拍目の「タッチ！」で片方の人差し指をレンズへ。この4拍を冒頭・中盤・ラストで繰り返し、見ている人も一緒に踊れる振りにする。
+正面・斜め上・左・右・斜め後方の5台を使い、2秒ごとに切り替える全15カット。各カットの頭で次のレンズと目が合うように、直前のステップで肩とつま先の向きを準備する。背後からは肩越しに笑顔を捉える。5台のカメラはすべて三脚で固定する。各カットの2秒間はカメラの位置・向き・ズームを一定に保ち、画角の変化は2秒ごとのカット切り替えだけで作る。窓枠や机の水平線は画面内で静止させる。ビートは肩の弾み、ステップ、髪やリボンの揺れ、クレヨンの星が弾けるタイミングで表現する。寄りの画では、瞳と手の形が同時に読める距離を保つ。
+
+01　0〜2秒　正面・腰上。一拍目から横へステップし、レンズに笑いかけて「きゅっ、ぱっ、きみにタッチ！」。両手ハートをピンクのクレヨン線が縁取り、頬の横で手を開くと、線の両端に小さな花が咲く。「タッチ！」の指先で水色の星が弾ける。
+
+02　2〜4秒　斜め上・顔寄り。見上げて右頬の横でピース。頭の少し上に黄色い王冠がぽんと着地する。本人が首をこてんと傾けると、王冠が半拍遅れて同じ方へ傾く。それに気づいたように、目を細めて笑う。
+
+03　4〜6秒　左・全身。左のレンズを見ながら、左右へ一歩ずつ「トン、トン」。靴先が床に触れた場所から、ミントと黄色の落書きの花が一輪ずつ開く。二輪目では片足を軽く浮かせ、肩をすくめてにっこり。
+
+04　6〜8秒　右・腰上。右のレンズへ身体を向け、片手を頬に添える。もう片方の手で小さく二度「おいで」。最初の手招きが水色の線を引き、二度目で線がちょうちょ結びになる。腰の揺れに合わせ、結んだリボンの先も弾む。
+
+05　8〜10秒　斜め後方・肩越し。ステップから肩越しに振り向き、目が合ったところで軽い投げキッス。唇の横から小さなピンクのハートが飛び、レンズの手前で一度跳ねる。ハートの脇に、思わず笑ってしまった本人の表情が見える。
+
+06　10〜12秒　正面・膝上。二度目の「きゅっ、ぱっ、きみにタッチ！」。今度は左右に弾む足取りまで見せる。「ぱっ」で背後に大きな花が開き、本人の両手がちょうど花びらの左右に重なる。「タッチ！」の一拍も正面・膝上の固定画角を保ち、指差しと背後に開く花で決める。
+
+07　12〜14秒　右・胸上。親指と人差し指で小さな指ハートを作り、頬の下からレンズの方へそっと差し出す。ベルの三音に合わせて、指先から桃色、水色、黄色のミニハートが階段状に跳ぶ。本人はレンズを見たまま口角を上げる。
+
+08　14〜16秒　斜め上・全身。見上げながら右のつま先を前へ出して戻し、次は左。踏んだ側の床にだけ、クレヨンのチェック柄が一枚ずつ現れる。最後に両腕を小さく広げてバランスを取り、二枚のチェックの間にぴたりと着地。
+
+09　16〜18秒　左・胸上。手拍子を一回。そのまま合わせた手を頬に寄せ、目を細めて一拍だけおやすみポーズ。頬の外側にラベンダー色の三日月が浮かぶ。ぱちっと目を開けてレンズを見る瞬間、三日月がくるりと回って星になる。
+
+10　18〜20秒　斜め後方・肩越し。小さなターンから肩越しに目を合わせ、「こっち！」と誘うように指を一度曲げる。指先から伸びたピンクのリボンが肩の外を通って画面左下へ抜ける。本人も同じ方向へ軽く踏み出す。
+
+11　20〜22秒　左・全身。前のカットのリボンが床すれすれに走ってくる。主人公はレンズに笑いかけたまま、その線をまたぐように小さくサイドジャンプ。足が着き、髪とフリルが遅れてふわりと戻る。リボンは両足の周りでハートを描く。
+
+12　22〜24秒　斜め上・胸上。あごの下に両手を寄せ、レンズを見上げながら花びらのように手のひらを開く。指が開く順番を追って、画面の四隅にもパステルの花が咲く。四輪目で鼻を少しくしゃっとさせて笑う。
+
+13　24〜26秒　右・腰上。肩を「右、左」と弾ませ、両頬の横でダブルピース。いったん決めてから片方のピースだけもう一度振る。左右に浮いた二つの星のうち、振った側だけが半拍遅れてぷるぷる揺れる。
+
+14　26〜28秒　斜め後方・肩越し。振り返った頬の横で片手ハート。肩越しのレンズに向けて手を開くと、ハートがピンク、水色、黄色の三本のリボンにほどける。その流れに乗って身体を正面へ返し、髪が弧を描いたところでカット。
+
+15　28〜30秒　カットの頭で正面・胸上の固定アップに切り替え、その画角のまま指差し、ウィンク、最後の笑顔まで見せる。ターンを受け、正面のレンズと目が合う。最後の「きゅっ、ぱっ、きみにタッチ！」。胸元のハート、頬の横に開く手、レンズへの指差し。「タッチ！」の「チ」でウィンク。ベルが一音鳴り、目尻の外に四芒星が光る。三色のリボンが画面の縁でハートを結び、最後の半拍は笑顔を見せて終わる。
+
+手描き演出と仕上げ
+ハート、星、花、王冠、音符、リボン、チェック柄は、紙目が透けるクレヨンやオイルパステルで描いた平面の2Dアニメーション。ピンク、水色、黄色を主役に、ミント、白、ラベンダーを差し色にする。効果が生まれる位置を指先・つま先・肩の動きに合わせる。線は一筆で伸び、描き終わると少し弾んで落ち着く。輪郭と紙の質感をフレーム間で安定させる。
+盛り上がるほど画面の縁を華やかにし、中央には瞳、笑顔、指の形が読める余白を残す。出演は主人公ひとり。全編を通してフォトリアルな人物と教室に、手描きの装飾だけを重ねる。文字、字幕、ロゴ、透かし、強い点滅、カメラ揺れ、グリッチ、煙、炎、爆発は入れない。
+````
+
 ## More BeatAPI galleries
 
-[Watch on BeatAPI](https://beatapi.io/happywan-prompts) · [Seedance 3](https://github.com/BeatAPI/awesome-seedance-3-prompts) · [Seedance 2.5](https://github.com/BeatAPI/awesome-seedance-2-5-prompts) · [MAGI-2](https://github.com/BeatAPI/awesome-magi-2-prompts) · [FLUX 3.1](https://github.com/BeatAPI/awesome-flux-3-1-prompts) · [Wan 3.0](https://github.com/BeatAPI/awesome-wan-3-0-prompts)
+[Watch all 51 videos on BeatAPI →](https://beatapi.io/happywan-prompts) · [Seedance 3](https://github.com/BeatAPI/awesome-seedance-3-prompts) · [Seedance 2.5](https://github.com/BeatAPI/awesome-seedance-2-5-prompts) · [MAGI-2](https://github.com/BeatAPI/awesome-magi-2-prompts) · [FLUX 3.1](https://github.com/BeatAPI/awesome-flux-3-1-prompts) · [Wan 3.0](https://github.com/BeatAPI/awesome-wan-3-0-prompts)

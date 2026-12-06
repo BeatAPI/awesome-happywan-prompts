@@ -5,12 +5,18 @@
  * [PROTOCOL]: Keep the canonical host and content hash rules aligned with the site.
  */
 import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import {cases,filenames,gallery,read,render} from './build.mjs';
 const urls=new Set([gallery.hero]);
 const identities=new Set();
 const pattern=/^https:\/\/cdn\.beatapi\.io\/prompt-gallery\/happywan\/([a-f0-9]{64})\.(webp|mp4)$/;
 assert(cases.length>0);
+assert.equal(gallery.repository.homepage,'https://beatapi.io/happywan-prompts');
+const socialPreview = await readFile(new URL('../assets/social-preview.png',import.meta.url));
+assert.equal(socialPreview.toString('ascii',1,4),'PNG');
+assert.equal(socialPreview.readUInt32BE(16),1280);
+assert.equal(socialPreview.readUInt32BE(20),640);
 assert.equal(new Set(cases.map(c=>c.id)).size,cases.length);
 assert.equal(new Set(cases.map(c=>c.video)).size,cases.length);
 for(const c of cases){
@@ -28,6 +34,11 @@ assert.equal(identities.size,cases.length);
 for(const [lang,file] of Object.entries(filenames)){
   const raw=await read(file);
   assert.equal(raw,render(lang),file+' differs from the manifest');
+  const page = new URL(gallery.repository.homepage);
+  if(lang === 'zh') page.pathname = '/zh' + page.pathname;
+  const targets = [...raw.matchAll(/<td[^>]*><a href="([^"]+)">/g)].map(match => match[1]);
+  assert.deepEqual(targets, cases.map(item => page.href + '#' + item.id));
+  assert.ok(raw.indexOf('**[') < raw.indexOf('Coming Soon'), 'Gallery CTA must appear above the status note');
   assert.deepEqual(Array.from(raw.matchAll(/<img width="100%" src="([^"]+)"/g),m=>m[1]),[gallery.hero,...cases.map(c=>c.poster)]);
 }
 const queue=[...urls];

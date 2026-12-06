@@ -939,5 +939,560 @@
     "promptSources": [],
     "video": "https://cdn.beatapi.io/prompt-gallery/happywan/c10da9fc22c2cbbd76242e19ef1ec671853f38aebce9a1cc7af02956d7cbf112.mp4",
     "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/893074c4e03501b98c10edb29fd2348e5c6dfe1de464f840c06dd928579f45ef.webp"
+  },
+  {
+    "id": "torn-letter",
+    "model": "Black Falcon",
+    "category": "everyday",
+    "title": {
+      "en": "A torn letter in the classroom",
+      "zh": "教室里被撕碎的信",
+      "ja": "教室で破られた手紙"
+    },
+    "summary": {
+      "en": "Students gather around a desk as an argument breaks out over a letter. The creator tested Korean dialogue.",
+      "zh": "几名学生围到课桌边，一封信引发争执。作者用这个片段测试韩语对白。",
+      "ja": "机の周りに生徒が集まり、一通の手紙をめぐって言い争う。作者は韓国語の会話を試した。"
+    },
+    "platform": "X",
+    "author": "@manibuildsAI",
+    "sourceUrl": "https://x.com/manibuildsAI/status/2129414405834338688",
+    "attachment": 1,
+    "publishedAt": "2026-12-06T03:15:31+00:00",
+    "durationSeconds": 45.1,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": null,
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/9efd13ad737501701c03eb6e9d3c8344bfb0dd9e54f4e9f26fedfec4c7aa3853.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/8b8bc1ea746b550393a19d5db7afc3ff18e07efffbb0622d7b48d24b51a65ba3.webp"
+  },
+  {
+    "id": "flower-shop-walk",
+    "model": "Black Falcon",
+    "category": "everyday",
+    "title": {
+      "en": "A walk past the flower shop",
+      "zh": "走过街角花店",
+      "ja": "花屋の前を歩く"
+    },
+    "summary": {
+      "en": "A figure in a long coat walks down a cobbled street and stops at the flowers outside a shop. The creator used multiple reference views.",
+      "zh": "穿着长外套的人沿石板路走到花店门口，在花前停下。作者还分享了多角度参考图的用法。",
+      "ja": "ロングコート姿の人物が石畳の通りを歩き、花屋の店先で足を止める。作者は複数の角度からの参考画像を用いた。"
+    },
+    "platform": "X",
+    "author": "@niki2ai",
+    "sourceUrl": "https://x.com/niki2ai/status/2129425663941922951",
+    "attachment": 1,
+    "publishedAt": "2026-12-06T04:00:15+00:00",
+    "durationSeconds": 45.06,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": null,
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/cb5c349fee94d84f2b6ec9e6f926054653723b082162a28f8f2fd2e232a41edd.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/94ac9c9499dffc1dd668288c86f8043df2cf0a1d7719b759c61da0f4ac8e5557.webp"
+  },
+  {
+    "id": "seventies-car-chase",
+    "model": "Black Falcon",
+    "category": "action",
+    "title": {
+      "en": "A 1970s detective takes the wheel",
+      "zh": "七十年代侦探的追车戏",
+      "ja": "70年代の刑事がハンドルを握る"
+    },
+    "summary": {
+      "en": "A detective drives through San Francisco in a period car chase. Compare the driver's close-up and the low bumper shot with the author's four-shot brief.",
+      "zh": "侦探开车穿过旧金山。可以把驾驶员特写与贴近保险杠的低机位镜头对照作者公开的四镜头提示词。",
+      "ja": "刑事がサンフランシスコを車で駆け抜ける。運転席の寄りとバンパーからの低い画角を、作者が公開した4カットの指示と見比べられる。"
+    },
+    "platform": "X",
+    "author": "@SyntaxDiffusion",
+    "sourceUrl": "https://x.com/SyntaxDiffusion/status/2129428896974340323",
+    "attachment": 1,
+    "publishedAt": "2026-12-06T04:13:06+00:00",
+    "durationSeconds": 45.06,
+    "width": 1280,
+    "height": 550,
+    "hasAudio": true,
+    "prompt": "Authentic footage from a 1971 American crime thriller, shot on 35mm Panavision anamorphic in 2.39:1: fine Eastman color grain, oval bokeh, horizontal blue lens flares, slightly crushed blacks, muted brown and mustard 1970s palette, real daytime locations on the steep hills of San Francisco. Not a modern recreation: practical stunt driving with real cars, camera hard-mounted on bumpers and a chase car, long telephoto shots compressing the hills, occasional slow zooms typical of the era. Car stunts only, no crashes\n\nShot 1: A quiet morning street of Victorian row houses. A tired detective in a tweed jacket and turtleneck sits in a dark green 1968 fastback, watching his rear-view mirror. A black sedan pulls out behind him. His partner on the radio says in English: \"Frank, they've made you.\" The detective answers, flat: \"Good. Now they have to keep up.\"\n\nShot 2: Bumper-mounted camera, no cuts: both cars roar over the crest of a steep hill, all four wheels leaving the ground, landing hard with sparks and hubcaps flying, tires squealing through a tight right turn past a cable car. Loud raw engine roar, screeching tires, no music.\n\nShot 3: Long telephoto shot: the two cars weave through traffic on a straight downhill street, the city and the bay shimmering behind them, a delivery truck swerving out of the way, cardboard boxes spilling across the road.\n\nShot 4: On a dusty road at the edge of the city the black sedan overshoots a corner and spins harmlessly into a field of tall dry grass in a huge cloud of dust. The detective stops, steps out, leans on the hot hood of his car and lets out a long breath, as a cool funk bass line and brass stab theme kicks in.",
+    "promptLanguage": "en",
+    "promptSources": [
+      "https://x.com/SyntaxDiffusion/status/2129428900161663420"
+    ],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/51eae84e041956550926158e92b39cce8477907f3b150419a912dbfa611309fc.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/8ccdf73f531182f7459a677448122d9a9a1a2bc2992368e55c1ab27968e14562.webp"
+  },
+  {
+    "id": "runway-dance",
+    "model": "Black Falcon",
+    "category": "animation",
+    "title": {
+      "en": "Dancing on the airfield with two dogs",
+      "zh": "女孩和两只狗的停机坪舞步",
+      "ja": "飛行場で二匹の犬と踊る"
+    },
+    "summary": {
+      "en": "A dancer moves between two dogs on a grey airfield. The creator reported a single 21-second test.",
+      "zh": "灰色停机坪上，舞者站在两只狗中间跳舞。作者介绍这是一次 21 秒的测试。",
+      "ja": "灰色の飛行場で、二匹の犬に挟まれたダンサーがステップを踏む。作者が21秒で試した作例。"
+    },
+    "platform": "X",
+    "author": "@Nezko2026",
+    "sourceUrl": "https://x.com/Nezko2026/status/2129441089035936083",
+    "attachment": 1,
+    "publishedAt": "2026-12-06T05:01:33+00:00",
+    "durationSeconds": 21.18,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": null,
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/e5da593889eb18db6fea27beafa42c0a0ed40e9cf9a02e6b982b9f76be0b7a14.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/e865787b368aa3d297a636c22b732d9d6b570748bb3745d7dfd918fa015c4628.webp"
+  },
+  {
+    "id": "motion-blockout",
+    "model": "Black Falcon",
+    "category": "visual",
+    "title": {
+      "en": "From motion capture to a finished move",
+      "zh": "从动作捕捉到成片",
+      "ja": "モーションキャプチャーから映像へ"
+    },
+    "summary": {
+      "en": "Stacked panels let you follow one movement across the source performance, a 3D blockout and the generated sequence.",
+      "zh": "纵向排列的画面并列展示真人动作、三维预演和生成片段，方便逐拍对照。",
+      "ja": "縦に並んだ映像で、元の動き、3Dで組んだ動作の下絵、生成結果を同時に見比べられる。"
+    },
+    "platform": "X",
+    "author": "@8bit_e",
+    "sourceUrl": "https://x.com/8bit_e/status/2129463024528367960",
+    "attachment": 1,
+    "publishedAt": "2026-12-06T06:28:43+00:00",
+    "durationSeconds": 17.05,
+    "width": 1080,
+    "height": 1920,
+    "hasAudio": true,
+    "prompt": null,
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/21717079d5e8e3f6a52ba6e74626a237f02a4bc4d7fad7eb5579aaba4e7ef3d3.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/a3be5396ee87a96fa73a8663077dfb382815ba8b1405c9dff40b84fbd95b2a21.webp"
+  },
+  {
+    "id": "crown-on-display",
+    "model": "Black Falcon",
+    "category": "action",
+    "title": {
+      "en": "The crown on the plinth",
+      "zh": "展台上的王冠",
+      "ja": "台座に置かれた王冠"
+    },
+    "summary": {
+      "en": "A silver-haired character reaches a display with a gold crown before the action moves outside.",
+      "zh": "银发角色来到陈列金色王冠的展台前，随后画面转到户外动作戏。",
+      "ja": "銀髪の人物が金の王冠を飾った展示台に近づき、場面は屋外でのアクションへ移る。"
+    },
+    "platform": "X",
+    "author": "@BabykillerStud1",
+    "sourceUrl": "https://x.com/BabykillerStud1/status/2129478673229287510",
+    "attachment": 1,
+    "publishedAt": "2026-12-06T07:30:54+00:00",
+    "durationSeconds": 44.42,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": null,
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/b0c60bfc5736c25ef1de8da733c45eaa0833e2dde7cfe82c08b13feec12f37ff.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/9c4f262ca9a828a7e36270a90ec288335b1399e564fc2413fbd21e6fd950a569.webp"
+  },
+  {
+    "id": "tempest-duel",
+    "model": "Black Falcon",
+    "category": "action",
+    "title": {
+      "en": "Tempest in the castle ruins",
+      "zh": "古堡废墟中的对决",
+      "ja": "古城の廃墟での対決"
+    },
+    "summary": {
+      "en": "A fantasy title card gives way to two figures duelling among stone ruins.",
+      "zh": "奇幻风格的片名画面过后，两个人物在石砌遗迹间交锋。",
+      "ja": "ファンタジー風のタイトル画面に続き、二人の人物が石造りの遺跡で対峙する。"
+    },
+    "platform": "X",
+    "author": "@kicknost",
+    "sourceUrl": "https://x.com/kicknost/status/2129484491748262135",
+    "attachment": 1,
+    "publishedAt": "2026-12-06T07:54:01+00:00",
+    "durationSeconds": 45.19,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": null,
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/14e008105d09550607741fe0fe8c55e3bac315ab4785fe932c3664872a0af854.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/2a0f22909273d2eebd76cee5fc49fb2df85181a86e45f984004d4797eb363535.webp"
+  },
+  {
+    "id": "dragon-in-the-yard",
+    "model": "Black Falcon",
+    "category": "scifi",
+    "title": {
+      "en": "A dragon lands in the industrial yard",
+      "zh": "降落在工业区的巨龙",
+      "ja": "工業地帯に降り立つ竜"
+    },
+    "summary": {
+      "en": "A winged creature towers over the yard; the next shot brings a white-haired fighter into view.",
+      "zh": "有翼巨兽出现在工业区的空地上，镜头随后切到白发战士。",
+      "ja": "工業地帯の空き地に翼のある巨獣が現れ、次のショットで白髪の戦士が映る。"
+    },
+    "platform": "X",
+    "author": "@vproject26",
+    "sourceUrl": "https://x.com/vproject26/status/2129491547964231948",
+    "attachment": 1,
+    "publishedAt": "2026-12-06T08:22:03+00:00",
+    "durationSeconds": 48.09,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": null,
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/37c2f36ff53cda442764ae0d6c02e78c3d8c6b816b7b957102e84f7716c989cc.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/fffbbd4382490211e6caf635d7073349d6260cdb669927656351a138b76260b3.webp"
+  },
+  {
+    "id": "night-city-loop",
+    "model": "Black Falcon",
+    "category": "visual",
+    "title": {
+      "en": "Following a light through the night city",
+      "zh": "跟着光点穿过夜城",
+      "ja": "夜の街で光を追う"
+    },
+    "summary": {
+      "en": "The camera dives between buildings, skims the road and sweeps up again. The creator describes a text-only generation with a looping camera path.",
+      "zh": "镜头从楼宇间俯冲，掠过路面后重新拉高。作者用纯文本测试首尾相接的运镜。",
+      "ja": "ビルの隙間を急降下し、路面すれすれを通って再び上昇する。作者はテキストのみでループするカメラの動きを試した。"
+    },
+    "platform": "X",
+    "author": "@su_nagomi",
+    "sourceUrl": "https://x.com/su_nagomi/status/2129503690688213502",
+    "attachment": 1,
+    "publishedAt": "2026-12-06T09:10:18+00:00",
+    "durationSeconds": 45.05,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": null,
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/428a3dc7a96648a7420f9e5a03a98d3b7130883c2085239641a36587b0001f13.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/0d7057e8ab6685d91c51656486bad5cfda1ac7bf36e3621d6f2824ec2a0599ea.webp"
+  },
+  {
+    "id": "cat-fish-market",
+    "model": "Black Falcon",
+    "category": "everyday",
+    "title": {
+      "en": "A cat escapes the fish market",
+      "zh": "偷鱼的猫跑出市场",
+      "ja": "魚をくわえて市場から逃げる猫"
+    },
+    "summary": {
+      "en": "A ginger cat takes a fish and runs past stalls, through alleys and up toward the roofs as the camera follows.",
+      "zh": "橘猫叼走一条鱼，摄影机跟着它穿过摊位和小巷，一路朝屋顶追去。",
+      "ja": "魚をくわえた茶トラが市場の露店から路地へ逃げ、カメラは屋根まで追いかける。"
+    },
+    "platform": "X",
+    "author": "@nesaivideo",
+    "sourceUrl": "https://x.com/nesaivideo/status/2129506406588178848",
+    "attachment": 1,
+    "publishedAt": "2026-12-06T09:21:06+00:00",
+    "durationSeconds": 45.06,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": null,
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/a7bcd3dbc4fa5c7d32e859efa2855f8f3435308c252360e7902b4b5157fd1a64.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/22204b4423040097582d76a9146375f48ea9bc8061417ae21650ec694b2c9a05.webp"
+  },
+  {
+    "id": "street-fashion-dialogue",
+    "model": "Black Falcon",
+    "category": "everyday",
+    "title": {
+      "en": "A street conversation in Japanese",
+      "zh": "街头的日语对话",
+      "ja": "街角での日本語の会話"
+    },
+    "summary": {
+      "en": "A woman approaches the camera in a busy shopping street. The creator used the scene to test Japanese speech, expressions and gestures.",
+      "zh": "一名女子在繁华街头走向镜头。作者用这段片子观察日语对白、表情和小动作。",
+      "ja": "人通りの多い街角で女性がカメラに近づく。作者は日本語の会話や表情、細かな仕草を確かめた。"
+    },
+    "platform": "X",
+    "author": "@ai6vyy",
+    "sourceUrl": "https://x.com/ai6vyy/status/2129519503294038335",
+    "attachment": 1,
+    "publishedAt": "2026-12-06T10:13:08+00:00",
+    "durationSeconds": 20.05,
+    "width": 480,
+    "height": 854,
+    "hasAudio": true,
+    "prompt": null,
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/4d30b0ab657810e18e3849ae1e13902710ae2707d15097539bd82a4adaafd9fd.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/d27df292e7446f0e3745c176b9e0f8a8fd4b12839e7efe7701fcc75bf45ade39.webp"
+  },
+  {
+    "id": "classroom-idol",
+    "model": "Black Falcon",
+    "category": "animation",
+    "title": {
+      "en": "A classroom turns into an idol stage",
+      "zh": "教室变成偶像舞台",
+      "ja": "教室がアイドルのステージに"
+    },
+    "summary": {
+      "en": "A dancer performs between classroom desks as colourful hand-drawn effects follow her gestures. The author published the shot-by-shot prompt in Japanese.",
+      "zh": "舞者在课桌间表演，彩色手绘特效跟着手势出现。作者公开了日文逐镜头提示词。",
+      "ja": "教室の机の間で踊るアイドルの振り付けに合わせ、カラフルな手描きエフェクトが現れる。日本語のカット別プロンプトも読める。"
+    },
+    "platform": "X",
+    "author": "@Naonekozamurai",
+    "sourceUrl": "https://x.com/Naonekozamurai/status/2129529184385126715",
+    "attachment": 1,
+    "publishedAt": "2026-12-06T10:51:36+00:00",
+    "durationSeconds": 30.08,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "30秒、24fps。图1（idol4K.jpg）を人物参照に使用。窓から柔らかな光が入る教室で、アイドルがカメラの向こうの一人に語りかけるように歌って踊る、フォトリアルなソロダンスMV。本人が指で作ったハートにクレヨンの線が走り、つま先が床に触れると落書きの花が咲く。最初の一拍から最後のウィンクまで、振り付けが可愛い手描き演出を引き起こす。\n\n人物・衣装・舞台\nidol4K.jpgは全15カットを通じた主人公の外見の基準とする。顔立ち、瞳、肌の色、年齢感、薄い前髪、深いブラウンの長いウェーブヘアを揃える。白と水色の髪飾りは、どの角度から撮っても本人の同じ側に付く。衣装は白い肩フリル、淡い黄色で縁取った白い襟、水色の差し色を再現する。全身が映るカットでは、写真の画角外の部分もこの衣装につながるデザインで統一する。\n冒頭の構図とポーズはダンスに合わせて新しく作る。机を奥と両端に寄せた明るい教室の中央に、主人公が一人。肌の細やかな質感、瞳に映る窓光、ステップから少し遅れて揺れる髪、着地でふわっと戻る肩フリルを実写のように描く。窓、掲示板、机の位置と光の向きは、カメラが切り替わっても同じ教室としてつなげる。\n\n楽曲・振り付け・カメラ\n完全オリジナルの日本語アイドルポップ。120 BPM、4拍子。前奏ゼロで歌とダンスが同時に始まる。2秒がちょうど4拍。弾むベース、軽い手拍子、澄んだベルを使い、歌っている箇所は口の形を歌詞に合わせる。\n合言葉は「きゅっ、ぱっ、きみにタッチ！」。1拍目の「きゅっ」で胸の前に両手ハート、2拍目の「ぱっ」で手のひらを頬の横に開く。3拍目の「きみに」で相手を見つけたように目を合わせ、4拍目の「タッチ！」で片方の人差し指をレンズへ。この4拍を冒頭・中盤・ラストで繰り返し、見ている人も一緒に踊れる振りにする。\n正面・斜め上・左・右・斜め後方の5台を使い、2秒ごとに切り替える全15カット。各カットの頭で次のレンズと目が合うように、直前のステップで肩とつま先の向きを準備する。背後からは肩越しに笑顔を捉える。5台のカメラはすべて三脚で固定する。各カットの2秒間はカメラの位置・向き・ズームを一定に保ち、画角の変化は2秒ごとのカット切り替えだけで作る。窓枠や机の水平線は画面内で静止させる。ビートは肩の弾み、ステップ、髪やリボンの揺れ、クレヨンの星が弾けるタイミングで表現する。寄りの画では、瞳と手の形が同時に読める距離を保つ。\n\n01　0〜2秒　正面・腰上。一拍目から横へステップし、レンズに笑いかけて「きゅっ、ぱっ、きみにタッチ！」。両手ハートをピンクのクレヨン線が縁取り、頬の横で手を開くと、線の両端に小さな花が咲く。「タッチ！」の指先で水色の星が弾ける。\n\n02　2〜4秒　斜め上・顔寄り。見上げて右頬の横でピース。頭の少し上に黄色い王冠がぽんと着地する。本人が首をこてんと傾けると、王冠が半拍遅れて同じ方へ傾く。それに気づいたように、目を細めて笑う。\n\n03　4〜6秒　左・全身。左のレンズを見ながら、左右へ一歩ずつ「トン、トン」。靴先が床に触れた場所から、ミントと黄色の落書きの花が一輪ずつ開く。二輪目では片足を軽く浮かせ、肩をすくめてにっこり。\n\n04　6〜8秒　右・腰上。右のレンズへ身体を向け、片手を頬に添える。もう片方の手で小さく二度「おいで」。最初の手招きが水色の線を引き、二度目で線がちょうちょ結びになる。腰の揺れに合わせ、結んだリボンの先も弾む。\n\n05　8〜10秒　斜め後方・肩越し。ステップから肩越しに振り向き、目が合ったところで軽い投げキッス。唇の横から小さなピンクのハートが飛び、レンズの手前で一度跳ねる。ハートの脇に、思わず笑ってしまった本人の表情が見える。\n\n06　10〜12秒　正面・膝上。二度目の「きゅっ、ぱっ、きみにタッチ！」。今度は左右に弾む足取りまで見せる。「ぱっ」で背後に大きな花が開き、本人の両手がちょうど花びらの左右に重なる。「タッチ！」の一拍も正面・膝上の固定画角を保ち、指差しと背後に開く花で決める。\n\n07　12〜14秒　右・胸上。親指と人差し指で小さな指ハートを作り、頬の下からレンズの方へそっと差し出す。ベルの三音に合わせて、指先から桃色、水色、黄色のミニハートが階段状に跳ぶ。本人はレンズを見たまま口角を上げる。\n\n08　14〜16秒　斜め上・全身。見上げながら右のつま先を前へ出して戻し、次は左。踏んだ側の床にだけ、クレヨンのチェック柄が一枚ずつ現れる。最後に両腕を小さく広げてバランスを取り、二枚のチェックの間にぴたりと着地。\n\n09　16〜18秒　左・胸上。手拍子を一回。そのまま合わせた手を頬に寄せ、目を細めて一拍だけおやすみポーズ。頬の外側にラベンダー色の三日月が浮かぶ。ぱちっと目を開けてレンズを見る瞬間、三日月がくるりと回って星になる。\n\n10　18〜20秒　斜め後方・肩越し。小さなターンから肩越しに目を合わせ、「こっち！」と誘うように指を一度曲げる。指先から伸びたピンクのリボンが肩の外を通って画面左下へ抜ける。本人も同じ方向へ軽く踏み出す。\n\n11　20〜22秒　左・全身。前のカットのリボンが床すれすれに走ってくる。主人公はレンズに笑いかけたまま、その線をまたぐように小さくサイドジャンプ。足が着き、髪とフリルが遅れてふわりと戻る。リボンは両足の周りでハートを描く。\n\n12　22〜24秒　斜め上・胸上。あごの下に両手を寄せ、レンズを見上げながら花びらのように手のひらを開く。指が開く順番を追って、画面の四隅にもパステルの花が咲く。四輪目で鼻を少しくしゃっとさせて笑う。\n\n13　24〜26秒　右・腰上。肩を「右、左」と弾ませ、両頬の横でダブルピース。いったん決めてから片方のピースだけもう一度振る。左右に浮いた二つの星のうち、振った側だけが半拍遅れてぷるぷる揺れる。\n\n14　26〜28秒　斜め後方・肩越し。振り返った頬の横で片手ハート。肩越しのレンズに向けて手を開くと、ハートがピンク、水色、黄色の三本のリボンにほどける。その流れに乗って身体を正面へ返し、髪が弧を描いたところでカット。\n\n15　28〜30秒　カットの頭で正面・胸上の固定アップに切り替え、その画角のまま指差し、ウィンク、最後の笑顔まで見せる。ターンを受け、正面のレンズと目が合う。最後の「きゅっ、ぱっ、きみにタッチ！」。胸元のハート、頬の横に開く手、レンズへの指差し。「タッチ！」の「チ」でウィンク。ベルが一音鳴り、目尻の外に四芒星が光る。三色のリボンが画面の縁でハートを結び、最後の半拍は笑顔を見せて終わる。\n\n手描き演出と仕上げ\nハート、星、花、王冠、音符、リボン、チェック柄は、紙目が透けるクレヨンやオイルパステルで描いた平面の2Dアニメーション。ピンク、水色、黄色を主役に、ミント、白、ラベンダーを差し色にする。効果が生まれる位置を指先・つま先・肩の動きに合わせる。線は一筆で伸び、描き終わると少し弾んで落ち着く。輪郭と紙の質感をフレーム間で安定させる。\n盛り上がるほど画面の縁を華やかにし、中央には瞳、笑顔、指の形が読める余白を残す。出演は主人公ひとり。全編を通してフォトリアルな人物と教室に、手描きの装飾だけを重ねる。文字、字幕、ロゴ、透かし、強い点滅、カメラ揺れ、グリッチ、煙、炎、爆発は入れない。",
+    "promptLanguage": "ja",
+    "promptSources": [
+      "https://x.com/Naonekozamurai/status/2129529521321959835"
+    ],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/5c3a6fd15c29a636b780fa58c5fbee11ae245f58db2818b7ff1923c6d6eb3b3a.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/5aa4b55a9e70b0a6cf159bde7503e320de2757c5022f0e19e435a52cc589ec9e.webp"
+  },
+  {
+    "id": "santa-falcon",
+    "model": "Black Falcon",
+    "category": "animation",
+    "title": {
+      "en": "A falcon in a Santa hat",
+      "zh": "戴圣诞帽的猎隼",
+      "ja": "サンタ帽をかぶったハヤブサ"
+    },
+    "summary": {
+      "en": "A falcon in red and white flies over a moonlit landscape and between blue ice walls.",
+      "zh": "身着红白圣诞装的猎隼掠过月夜，又飞进冰蓝色峭壁之间。",
+      "ja": "赤と白のサンタ衣装を着たハヤブサが月明かりの中を飛び、青い氷壁の間を抜ける。"
+    },
+    "platform": "X",
+    "author": "@jAlpha_create",
+    "sourceUrl": "https://x.com/jAlpha_create/status/2129536176868704354",
+    "attachment": 1,
+    "publishedAt": "2026-12-06T11:19:24+00:00",
+    "durationSeconds": 50.35,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": null,
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/cecd98d445514144ea1455af30e612cf8793055c042486953bd1cd104b066d5a.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/45c898a0062ff2d943cab750ea327fb1ad5b2d099810792e4f2b7260c3983963.webp"
+  },
+  {
+    "id": "zombie-hair-salon",
+    "model": "Black Falcon",
+    "category": "everyday",
+    "title": {
+      "en": "The zombie hair salon",
+      "zh": "僵尸理发店",
+      "ja": "ゾンビの美容室"
+    },
+    "summary": {
+      "en": "The creator stages a bob cut and hair colouring at a zombie salon and credits Renoise for supporting the production.",
+      "zh": "作者把剪短发和染发拍成了一段僵尸理发店短片，并在原帖注明 Renoise 提供了制作支持。",
+      "ja": "ゾンビの美容室でボブカットとカラーリングをする短編。作者は制作にあたって Renoise の支援を受けたと明記している。"
+    },
+    "platform": "X",
+    "author": "@RootingTV",
+    "sourceUrl": "https://x.com/RootingTV/status/2129557995117809786",
+    "attachment": 1,
+    "publishedAt": "2026-12-06T12:46:05+00:00",
+    "durationSeconds": 71.08,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": null,
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/c911055b3b0d607a27fa0146c2c82f25db88821afdc119a99e29e8d5a3687917.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/2da27a0f4382e09fbdeca706572d34d85164c7739c7c63b10375574a89cf945f.webp"
+  },
+  {
+    "id": "tunnel-police-chase",
+    "model": "Black Falcon",
+    "category": "action",
+    "title": {
+      "en": "Police lights in the tunnel",
+      "zh": "隧道里的警灯",
+      "ja": "トンネル内を照らすパトカーの光"
+    },
+    "summary": {
+      "en": "A tunnel chase cuts from police cars to the driver's face lit by red and blue flashes. The creator breaks down the timing in the source post.",
+      "zh": "隧道追车从警车外景切进驾驶室，红蓝警灯交替照亮人脸。作者在原帖里按秒拆解了这段戏。",
+      "ja": "トンネルの追跡場面がパトカーの外観から運転席に切り替わり、赤と青の光が顔を照らす。原投稿には秒単位の解説がある。"
+    },
+    "platform": "X",
+    "author": "@AdrianPunk115",
+    "sourceUrl": "https://x.com/AdrianPunk115/status/2129550170434191821",
+    "attachment": 1,
+    "publishedAt": "2026-12-06T12:15:00+00:00",
+    "durationSeconds": 18.5,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": null,
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/56a454679dbc5773d7ab20181a112a6a4972b8eaa7b1ad1f490fab60ac9f4ddc.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/e419d6e502c5e97de5679a34f643421988cfa8717c53d02d9df69407dcf8a8d2.webp"
+  },
+  {
+    "id": "explorer-in-ravine",
+    "model": "Black Falcon",
+    "category": "everyday",
+    "title": {
+      "en": "A traveller in the narrow ravine",
+      "zh": "狭窄岩谷里的旅人",
+      "ja": "細い岩の谷間を歩く旅人"
+    },
+    "summary": {
+      "en": "A vertical view follows a traveller in a cap through a narrow rocky passage before moving close to her face.",
+      "zh": "竖画幅跟着戴帽子的旅人进入狭窄岩壁之间，随后切到她的面部近景。",
+      "ja": "縦長の画面が帽子をかぶった旅人を細い岩の通路へ追い、やがて顔のアップに切り替わる。"
+    },
+    "platform": "X",
+    "author": "@HuyLuongAI",
+    "sourceUrl": "https://x.com/HuyLuongAI/status/2129567622245265754",
+    "attachment": 1,
+    "publishedAt": "2026-12-06T13:24:21+00:00",
+    "durationSeconds": 15.06,
+    "width": 720,
+    "height": 1280,
+    "hasAudio": true,
+    "prompt": null,
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/16b3a567b7b7cdf07986810cdbf1f34e63e83e53d0fe124c35011fda004e5588.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/feffdaf8b1ca8b11e59a69c5a5b826c748171d6c7278b6aec3f3a19564527e9b.webp"
+  },
+  {
+    "id": "three-at-the-mic",
+    "model": "Black Falcon",
+    "category": "animation",
+    "title": {
+      "en": "Three characters at the stage microphone",
+      "zh": "三人在舞台麦克风前",
+      "ja": "舞台のマイクに集まる三人"
+    },
+    "summary": {
+      "en": "The first of the author's text-to-video experiments opens on a small stage. Three animated performers gather beneath a sign.",
+      "zh": "在作者发布的第一段文生视频测试里，三名动画角色走到小舞台的招牌下。",
+      "ja": "作者が投稿したテキストから動画を作るテストの1本目。小さな舞台の看板の下に、三人のアニメキャラクターが集まる。"
+    },
+    "platform": "X",
+    "author": "@x_nonotan",
+    "sourceUrl": "https://x.com/x_nonotan/status/2129489158993223805",
+    "attachment": 1,
+    "publishedAt": "2026-12-06T08:12:34+00:00",
+    "durationSeconds": 45.08,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": null,
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/9d06035b7e73d8bcd866ab0904a656853516e15efc86431c7507c0a2e82d401e.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/e2905f77e96fccf9a5f88d3cc9f9c7d652153e1edbb03b3a25e8770d6c551b0d.webp"
+  },
+  {
+    "id": "samurai-red-maples",
+    "model": "Black Falcon",
+    "category": "action",
+    "title": {
+      "en": "A samurai among red maple leaves",
+      "zh": "红枫下的武士",
+      "ja": "赤いもみじに囲まれた侍"
+    },
+    "summary": {
+      "en": "A quiet close-up gives way to an armoured figure surrounded by red leaves. The author identifies two 45-second generations in the posted edit.",
+      "zh": "静止的特写过后，镜头转向红叶环绕的铠甲人物。作者注明这段成片使用了两次 45 秒生成。",
+      "ja": "静かな接写のあと、赤い葉に囲まれた甲冑姿の人物が映る。作者によれば、公開版には45秒の生成を2回使っている。"
+    },
+    "platform": "X",
+    "author": "@aanggaamc",
+    "sourceUrl": "https://x.com/aanggaamc/status/2129510859600982325",
+    "attachment": 1,
+    "publishedAt": "2026-12-06T09:38:47+00:00",
+    "durationSeconds": 90.12,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": null,
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/fbe8b6978d82ab5499ee1cb31bda3428b68b7aff32d1188c9efe64ede89434ac.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/ece3eabd04e691f9d6e03bf8b5505e5edc236d18a9d3b694750fbb4882be5d12.webp"
+  },
+  {
+    "id": "dragon-in-the-woods",
+    "model": "Black Falcon",
+    "category": "scifi",
+    "title": {
+      "en": "Meeting a dragon in the woods",
+      "zh": "林中遇龙",
+      "ja": "森で竜と出会う"
+    },
+    "summary": {
+      "en": "The view moves from a moonlit forest to a dragon's face, then widens to show the figures gathered nearby.",
+      "zh": "镜头从月光下的树林移向龙的面部，再拉开呈现旁边聚集的人物。",
+      "ja": "月明かりの森から竜の顔に寄り、引きのカットで近くに集まった人物たちを映す。"
+    },
+    "platform": "X",
+    "author": "@keren_studio",
+    "sourceUrl": "https://x.com/keren_studio/status/2129501278342725824",
+    "attachment": 1,
+    "publishedAt": "2026-12-06T09:00:43+00:00",
+    "durationSeconds": 60.09,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": null,
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/217e02c15cd8f3f0ec3a8c555c6f3e192edd0cbf967dc29e18dab64b46edf6f6.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/5467d89109e12d8028e42af94e137c4a0e435d0ea1b15c2239338dbf5a243c5e.webp"
   }
 ]
