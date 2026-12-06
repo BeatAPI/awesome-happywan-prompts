@@ -1,0 +1,43 @@
+/**
+ * [INPUT]: Case and gallery manifests, generated READMEs, public CDN responses.
+ * [OUTPUT]: Failing exit status on stale or unequal README entries, invalid sources or media.
+ * [POS]: Local gallery acceptance, run with node scripts/validate.mjs.
+ * [PROTOCOL]: Keep the canonical host and content hash rules aligned with the site.
+ */
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {cases,filenames,gallery,read,render} from './build.mjs';
+const urls=new Set([gallery.hero]);
+const identities=new Set();
+const pattern=/^https:\/\/cdn\.beatapi\.io\/prompt-gallery\/happywan\/([a-f0-9]{64})\.(webp|mp4)$/;
+assert(cases.length>0);
+assert.equal(new Set(cases.map(c=>c.id)).size,cases.length);
+assert.equal(new Set(cases.map(c=>c.video)).size,cases.length);
+for(const c of cases){
+  assert.equal(c.model,'Black Falcon');
+  assert.match(c.sourceUrl,/^https:\/\/x\.com\/[\w]+\/status\/\d+$/);
+  assert.equal(c.author,'@'+new URL(c.sourceUrl).pathname.split('/')[1]);
+  assert(c.attachment>=1 && c.durationSeconds>0 && Date.parse(c.publishedAt)>0);
+  identities.add(c.sourceUrl+'#'+c.attachment);
+  assert.equal(Boolean(c.prompt),c.promptSources.length>0);
+  for(const lang of ['en','zh','ja'])assert(c.title[lang]?.trim() && c.summary[lang]?.trim());
+  assert.match(c.video,/\.mp4$/);assert.match(c.poster,/\.webp$/);
+  urls.add(c.video);urls.add(c.poster);
+}
+assert.equal(identities.size,cases.length);
+for(const [lang,file] of Object.entries(filenames)){
+  const raw=await read(file);
+  assert.equal(raw,render(lang),file+' differs from the manifest');
+  assert.deepEqual(Array.from(raw.matchAll(/<img width="100%" src="([^"]+)"/g),m=>m[1]),[gallery.hero,...cases.map(c=>c.poster)]);
+}
+const queue=[...urls];
+await Promise.all(Array.from({length:4},async()=>{
+  while(queue.length){
+    const url=queue.pop();const match=pattern.exec(url);assert(match,'Unexpected media URL: '+url);
+    const response=await fetch(url,{redirect:'error',signal:AbortSignal.timeout(120000)});
+    assert.equal(response.status,200,url);
+    assert.equal(response.headers.get('content-type')?.split(';')[0],match[2]==='mp4'?'video/mp4':'image/webp');
+    assert.equal(createHash('sha256').update(Buffer.from(await response.arrayBuffer())).digest('hex'),match[1],url);
+  }
+}));
+console.log(cases.length+' cases, two matching READMEs, '+urls.size+' owned assets returned HTTP 200 with the expected MIME type and SHA-256.');
