@@ -8,7 +8,7 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import {cases,filenames,gallery,read,render} from './build.mjs';
-const urls=new Set([gallery.hero]);
+const urls=new Set([gallery.hero,gallery.socialPreview]);
 const identities=new Set();
 const pattern=/^https:\/\/cdn\.beatapi\.io\/prompt-gallery\/happywan\/([a-f0-9]{64})\.(webp|mp4)$/;
 assert(cases.length>0);
@@ -20,7 +20,7 @@ assert.equal(socialPreview.readUInt32BE(20),640);
 assert.equal(new Set(cases.map(c=>c.id)).size,cases.length);
 assert.equal(new Set(cases.map(c=>c.video)).size,cases.length);
 for(const c of cases){
-  assert.equal(c.model,'Black Falcon');
+  assert.ok(['Black Falcon','HappyWan'].includes(c.model));
   assert.match(c.sourceUrl,/^https:\/\/x\.com\/[\w]+\/status\/\d+$/);
   assert.equal(c.author,'@'+new URL(c.sourceUrl).pathname.split('/')[1]);
   assert(c.attachment>=1 && c.durationSeconds>0 && Date.parse(c.publishedAt)>0);
@@ -36,8 +36,15 @@ for(const [lang,file] of Object.entries(filenames)){
   assert.equal(raw,render(lang),file+' differs from the manifest');
   const page = new URL(gallery.repository.homepage);
   if(lang === 'zh') page.pathname = '/zh' + page.pathname;
+  const utm='?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts';
+  for(const [,href] of raw.matchAll(/(https:\/\/beatapi\.io\/[^)"\s]+)/g)){
+    assert.equal(new URL(href).search,utm,href);
+  }
+  assert.ok(!/<a href="https:\/\/cdn\.beatapi\.io\/[^"]+\.mp4"/.test(raw));
+  const watchLinks=[...raw.matchAll(/<a href="([^"]+)">(?:Watch on BeatAPI →|在 BeatAPI 观看 →)<\/a>/g)].map(m=>m[1]);
+  assert.deepEqual(watchLinks,cases.map(item=>page.href+utm+'#'+item.id));
   const targets = [...raw.matchAll(/<td[^>]*><a href="([^"]+)">/g)].map(match => match[1]);
-  assert.deepEqual(targets, cases.map(item => page.href + '#' + item.id));
+  assert.deepEqual(targets, cases.map(item => page.href + utm + '#' + item.id));
   assert.ok(raw.indexOf('**[') < raw.indexOf('Coming Soon'), 'Gallery CTA must appear above the status note');
   assert.deepEqual(Array.from(raw.matchAll(/<img width="100%" src="([^"]+)"/g),m=>m[1]),[gallery.hero,...cases.map(c=>c.poster)]);
 }
