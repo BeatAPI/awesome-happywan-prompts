@@ -1,4 +1,4 @@
-<a href="https://beatapi.io/zh/happywan-prompts"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/bcdc652c82892a10086e20fc1f64ab1e3cca59035abad7a77514aecb4b3499fa.webp" alt="Awesome HappyWan / Black Falcon Prompts — BeatAPI video gallery"></a>
+<a href="https://beatapi.io/zh/happywan-prompts"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/8cdce15114ffebf85911b1b2e2e31c05dd4d2ad2d063d6a944f6b5615bf24daa.webp" alt="Awesome HappyWan / Black Falcon Prompts — BeatAPI video gallery"></a>
 
 # HappyWan / Black Falcon 视频提示词与实测画廊
 
