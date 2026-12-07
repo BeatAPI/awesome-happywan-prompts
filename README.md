@@ -1,4 +1,4 @@
-<a href="https://beatapi.io/happywan-prompts"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/8cdce15114ffebf85911b1b2e2e31c05dd4d2ad2d063d6a944f6b5615bf24daa.webp" alt="Awesome HappyWan / Black Falcon Prompts — BeatAPI video gallery"></a>
+<a href="https://beatapi.io/happywan-prompts"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/e02a662a7e08a7bf39f3dc441401bef6576f7347565c3ecfd4f646e151fd68c0.webp" alt="Awesome HappyWan / Black Falcon Prompts — BeatAPI video gallery"></a>
 
 # HappyWan / Black Falcon video prompts and examples
 
