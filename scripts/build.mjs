@@ -59,9 +59,11 @@ export function render(lang) {
     '## '+text('Frequently asked questions','常见问题'),
     '**'+text('What is HappyWan?','什么是 HappyWan？')+'** '+text('Creators have shared early video tests under the HappyWan (Happy Wan) name. This gallery links the posted files and the instructions their authors disclosed.','HappyWan（Happy Wan）是创作者发布早期视频测试时使用的名称。画廊提供对应成片、出处及作者公开的指令。'),
     '**'+text('Is Black Falcon the same as Wan 4.0?','Black Falcon 就是 Wan 4.0 吗？')+'** '+text('Black Falcon is the anonymous Arena label. A reported frontend mapping led to the Wan 4.0 and HappyWan attribution. Official confirmation is pending.','Black Falcon 是 Arena 的匿名模型代号。社区根据前端映射推测它与 Wan 4.0、HappyWan 有关，官方尚未确认这一对应关系。')+' ['+text('Arena and naming guide','Arena 与命名解读（英文）')+']('+link('blog/what-is-happywan',false)+')',
-    '**'+text('Is there a public HappyWan API on BeatAPI?','BeatAPI 已开放 HappyWan API 吗？')+'** '+text('The December 7 catalog listed no HappyWan model ID or price. Check the','截至 12 月 7 日，目录中尚无 HappyWan 模型 ID 和报价。最新进度见')+' [HappyWan API]('+link('happywan-api',false)+').',
-    '**'+text('Which video APIs can I use today?','目前可以调用哪些替代模型？')+'** '+modelLinks+'.',
-    '## '+text('More BeatAPI galleries','更多 BeatAPI 画廊'),pageLink+' · [Seedance 2.5]('+link('seedance-2-5-prompts')+') · [MAGI-2]('+link('magi-2-prompts')+') · '+links,
+    '**'+text('Is there a public HappyWan API on BeatAPI?','BeatAPI 已开放 HappyWan API 吗？')+'** '+text('The December 7 catalog listed no HappyWan model ID or price. Check the','截至 12 月 7 日，目录中尚无 HappyWan 模型 ID 和报价。最新进度见')+' [HappyWan API]('+link('happywan-api',false)+')'+text('.','。'),
+    '**'+text('Which video APIs can I use today?','目前可以调用哪些替代模型？')+'** '+modelLinks+text('.','。'),
+    '## '+text('More BeatAPI galleries','更多 BeatAPI 画廊'),
+    '**'+text('Watch on BeatAPI','在 BeatAPI 观看')+'** · '+pageLink+' · [Seedance 2.5]('+link('seedance-2-5-prompts')+') · [MAGI-2]('+link('magi-2-prompts')+')',
+    '**'+text('GitHub repositories','GitHub 开源仓库')+'** · '+links,
   ].join('\n\n')+'\n';
 }
 if(process.argv[1] && pathToFileURL(process.argv[1]).href===import.meta.url) {
