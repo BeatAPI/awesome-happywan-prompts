@@ -21,8 +21,17 @@ assert.equal(new Set(cases.map(c=>c.id)).size,cases.length);
 assert.equal(new Set(cases.map(c=>c.video)).size,cases.length);
 for(const c of cases){
   assert.ok(['Black Falcon','HappyWan'].includes(c.model));
-  assert.match(c.sourceUrl,/^https:\/\/x\.com\/[\w]+\/status\/\d+$/);
-  assert.equal(c.author,'@'+new URL(c.sourceUrl).pathname.split('/')[1]);
+  const source = new URL(c.sourceUrl);
+  assert.equal(source.protocol,'https:');
+  assert.equal(source.hostname,{X:'x.com',YouTube:'www.youtube.com',Bilibili:'www.bilibili.com',Douyin:'www.douyin.com'}[c.platform]);
+  assert(c.author.trim());
+  if(c.platform==='X'){
+    assert.match(source.pathname,/^\/[\w]+\/status\/\d+$/);
+    assert.equal(c.author,'@'+source.pathname.split('/')[1]);
+  }
+  if(c.platform==='YouTube')assert(source.pathname==='/watch' && source.searchParams.get('v'));
+  if(c.platform==='Douyin')assert.match(source.pathname,/^\/video\/\d+$/);
+  if(c.platform==='Bilibili')assert.match(source.pathname,/^\/video\/BV\w+\/$/);
   assert(c.attachment>=1 && c.durationSeconds>0 && Date.parse(c.publishedAt)>0);
   identities.add(c.sourceUrl+'#'+c.attachment);
   assert.equal(Boolean(c.prompt),c.promptSources.length>0);
