@@ -11,7 +11,7 @@ export const read = (path) => readFile(new URL(path, root),'utf8');
 export const cases = JSON.parse(await read('data/cases.json'));
 export const gallery = JSON.parse(await read('data/gallery.json'));
 export const filenames={en:'README.md',zh:'README.zh-CN.md'};
-const siblings = {'Seedance 3':'seedance-3','Seedance 2.5':'seedance-2-5','MAGI-2':'magi-2','FLUX 3.1':'flux-3-1','Wan 3.0':'wan-3-0'};
+const siblings = {'Nano Banana 3':'nano-banana-3','Seedance 3':'seedance-3','Seedance 2.5':'seedance-2-5','MAGI-2':'magi-2','FLUX 3.1':'flux-3-1','Wan 3.0':'wan-3-0'};
 const categories={scifi:['Science fiction','科幻'],animation:['Animation','动画'],action:['Action','动作'],everyday:['Everyday life','日常'],visual:['Visual effects','视觉特效']};
 const escape=(s)=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const tracking='?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts';
