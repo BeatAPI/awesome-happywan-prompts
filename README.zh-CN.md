@@ -10,6 +10,12 @@ HappyWan 曾在 Higgsfield Arena 以 Black Falcon 为代号匿名测试。阿里
 
 **[HappyWan API](https://beatapi.io/zh/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** — 在 BeatAPI 调用模型 `happywan` 可生成 480p、720p 和 1080p 视频。API 页面提供请求示例和当前报价。 [网关实时价格](https://api.beatapi.io/v1/pricing)
 
+## 开发者生态与集成
+
+[托管 MCP](https://beatapi.io/mcp) · [本地 MCP 服务](https://github.com/erickkkyt/happywan-mcp) · [Python / Node SDK](https://github.com/erickkkyt/happywan-api-sdk) · [n8n](https://github.com/erickkkyt/n8n-nodes-happywan) · [ComfyUI](https://github.com/erickkkyt/comfyui-happywan)
+
+**BeatAPI 单价速览（2026-12-08 核对网关价）。** 480p **$0.0353/秒** · 720p **$0.0706/秒** · 1080p **$0.1412/秒**，比阿里云新加坡常规价低约 29%。单次生成 4–45 秒同步音视频，最多可传 50 张图、10 段视频、10 段音频，共 70 份参考素材；参考视频时长计入费用。[HappyWan API 参数与价格](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)
+
 ## 浏览视频
 
 浏览 200+ 个可回溯到原帖的实片案例，涵盖 Renoise、Topview 和 Higgsfield Arena 的创作者实测。每张卡片都附原帖，作者公开了完整提示词的案例排在前面。

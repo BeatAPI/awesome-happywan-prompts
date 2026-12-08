@@ -10,6 +10,12 @@ Higgsfield introduced HappyWan under the anonymous Black Falcon label in its Are
 
 **[HappyWan API](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** — Use model ID `happywan` on BeatAPI for 480p, 720p and 1080p video. See the API page for a request example or check the current rates. [Live gateway rates](https://api.beatapi.io/v1/pricing)
 
+## Developer Ecosystem & Integrations
+
+[Hosted MCP](https://beatapi.io/mcp) · [MCP server](https://github.com/erickkkyt/happywan-mcp) · [Python / Node SDK](https://github.com/erickkkyt/happywan-api-sdk) · [n8n](https://github.com/erickkkyt/n8n-nodes-happywan) · [ComfyUI](https://github.com/erickkkyt/comfyui-happywan)
+
+**BeatAPI prices, December 8, 2026.** 480p **$0.0353/s** · 720p **$0.0706/s** · 1080p **$0.1412/s**. The gateway rates are about 29% below Alibaba Cloud's Singapore list. Generate 4–45 seconds with synced audio and up to 70 references (50 images, 10 videos and 10 audio clips). Reference video time also counts toward the bill. [HappyWan API and pricing](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)
+
 ## Watch the clips
 
 Explore 200+ source-verified clips, including creator tests on Renoise, Topview and Higgsfield Arena. Each card links the original post. Public prompts appear first and keep the author’s wording.
