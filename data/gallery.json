@@ -1,10 +1,10 @@
 {
   "hero": "https://cdn.beatapi.io/prompt-gallery/happywan/e02a662a7e08a7bf39f3dc441401bef6576f7347565c3ecfd4f646e151fd68c0.webp",
-  "checkedAt": "2026-12-07",
+  "checkedAt": "2026-12-08",
   "mappingSource": "https://x.com/aitrackerbot/status/2128994421127393520",
   "arenaSource": "https://higgsfield.ai/arena",
   "repository": {
-    "description": "150+ HappyWan and Black Falcon AI video examples with creator-published prompts, source posts and a playable BeatAPI gallery. Wan 4.0 naming remains unconfirmed.",
+    "description": "200+ HappyWan and Black Falcon AI video examples with creator-published prompts, source posts and a playable BeatAPI gallery. Wan 4.0 naming remains unconfirmed.",
     "homepage": "https://beatapi.io/happywan-prompts",
     "topics": [
       "happywan",
@@ -22,5 +22,6 @@
       "video-generation"
     ]
   },
-  "socialPreview": "https://cdn.beatapi.io/prompt-gallery/happywan/2da90e5ad03cfadd4766ca9b5f41532f5acaa2ebe983a85631159988f7dc51f0.webp"
+  "socialPreview": "https://cdn.beatapi.io/prompt-gallery/happywan/2da90e5ad03cfadd4766ca9b5f41532f5acaa2ebe983a85631159988f7dc51f0.webp",
+  "launchSource": "https://x.com/higgsfield/status/2129964158141775933"
 }

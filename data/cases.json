@@ -813,6 +813,380 @@
     "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/b126810a967a9064e7d71fca637a105a9ca6b79bdf692c299c3438b607b48123.webp"
   },
   {
+    "id": "giants-on-the-canal",
+    "model": "HappyWan",
+    "category": "scifi",
+    "title": {
+      "en": "Giants on the canal",
+      "zh": "运河边的巨影",
+      "ja": "運河越しの巨影"
+    },
+    "summary": {
+      "en": "From the far bank, a red mech and a horned creature tower over the waterfront offices.",
+      "zh": "隔着运河望去，红色机甲与带角巨兽高过岸边的办公楼。",
+      "ja": "運河の対岸から、オフィス街を見下ろす赤いメカと角のある怪物を捉える。"
+    },
+    "platform": "X",
+    "author": "@mi7_crypto",
+    "sourceUrl": "https://x.com/mi7_crypto/status/2130094570792997361",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T00:18:15+00:00",
+    "durationSeconds": 45.08,
+    "width": 966,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "曇天の架空の湾岸都心、運河沿いの高層オフィス街で、全45秒・16:9、9ショットをリアルタイムで撮影するシーケンス：縦長の胴と太い二脚を持ち、角張った肩の間に頭部が沈み、片腕に大きな丸盾を構える傷だらけの赤いメカ（主役）と、頭を低く突き出し、前脚が左右に張り出し、弓なりに盛り上がった背に沿って角が後ろへ流れる灰色の四足怪獣（敵）が、どちらも高さ180メートルで50階建てのビルの屋上と同じ高さにあり、高層ビルを突き破って運河から一本入った大交差点で対峙する。目撃映像として撮影し、運河の対岸からの手持ち望遠の揺れと、街路レベルやヘリコプターからの視点を交互に使い、カメラのあらゆる揺れに物理的な原因を持たせ、落下するコンクリート片、舞い上がる粉塵、圧力波でカットをまたいでもスケール感を伝える",
+    "promptLanguage": "ja",
+    "promptSources": [
+      "https://x.com/mi7_crypto/status/2130094573380911507"
+    ],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/015501c893bea9951378b773f7701421ce51556b974524bcea531947cff46f6f.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/74420fa6d10e2f9d4dba47a24516b4f2c6435396d9a14b63a334e8fee5102c6c.webp"
+  },
+  {
+    "id": "maternity-cover",
+    "model": "HappyWan",
+    "category": "everyday",
+    "title": {
+      "en": "Maternity cover",
+      "zh": "产假代班",
+      "ja": "産休の代役"
+    },
+    "summary": {
+      "en": "A police interview turns into a deadpan exchange across a bare metal table.",
+      "zh": "在只有一张铁桌的审讯室里，一场问话变成了冷面喜剧。",
+      "ja": "簡素な金属の机を挟んだ取り調べが、真顔の掛け合いに変わる。"
+    },
+    "platform": "X",
+    "author": "@TheRogueA1",
+    "sourceUrl": "https://x.com/TheRogueA1/status/2130048131639488541",
+    "attachment": 1,
+    "publishedAt": "2026-12-07T21:13:43+00:00",
+    "durationSeconds": 45.04,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "TITLE: Maternity Cover — 45s police interview comedy\n\nCHARACTER LOCK:\n- EVE: exactly as <<<Image1>>> . Good cop. Warm, patient, quietly amused. Voice from <<<Audio1>>> , soft and reassuring.\n- SEL: exactly as <<<Image2>>> . Bad cop. Intense, deadly serious, never blinks first. Voice from <<<Audio2>>> , New Zealand accent, low and clipped.\n- DARCY: exactly as <<<Image3>>> . The suspect. Genuinely baffled, polite, slightly nervous. Voice from <<<Audio3>>> , upbeat American accent that gets smaller and more confused as it goes.\nFaces, hair, outfits and proportions stay identical in every shot. Only Darcy sits on the far side of the table; Eve and Sel are on the near side.\n\nENVIRONMENT LOCK:\nPolice interview room exactly as <<<Image4>>> . Steel table, single caged lamp overhead, two-way mirror on the left wall, door on the right. Every wide shot matches <<<Image4>>> for layout and lighting. Hard top light, deep shadows, faint haze.\n\nSTYLE LOCK:\nGritty British crime-drama look, 35mm film grain, muted teal shadows, warm tungsten highlights, shallow depth of field. Mostly tight close-ups. Slow, subtle camera push-ins only. All acting is underplayed and naturalistic: comedy comes from deadpan faces, small eye movements and timing, never from big gestures.\n\nTIMELINE:\n[0:00–0:03] WIDE, matches <<<Image4>>> . Darcy sits alone at the table, hands folded. The door buzzes and opens; Eve and Sel walk in. Sel drops a thick case file on the table with a heavy thud. Darcy's eyes follow the file down.\n[0:03–0:07] CLOSE-UP SEL, leaning on her knuckles over the table, lamp light hard on her face. Jaw tight, one eyebrow slowly rising. SEL: \"Darcy. Where have you been for the last three weeks?\"\n[0:07–0:10] CLOSE-UP DARCY. She blinks twice, eyes flick from Sel to Eve and back, small uncertain half-smile. DARCY: \"...At work?\"\n[0:10–0:14] CLOSE-UP SEL. She flips the file open without looking down and slides a single printed page across, then taps it twice with one finger. SEL: \"Your channel. Zero posts. Twenty-one days.\"\n[0:14–0:18] CLOSE-UP EVE, sitting down gently. She slides a mug of tea across the table, tilts her head, soft reassuring smile that reaches her eyes. EVE: \"Nobody's angry, Darcy. We just want to understand.\"\n[0:18–0:23] CLOSE-UP DARCY. She wraps both hands around the mug, relieved, small nod, earnest. DARCY: \"I was covering someone's maternity leave.\"\n[0:23–0:26] EXTREME CLOSE-UP SEL. Eyes narrow a fraction. She leans in slowly until her face is half in shadow. SEL: \"Whose baby is it?\"\n[0:26–0:29] CLOSE-UP DARCY. Frozen mid-sip. Long beat. Her brow creases in total confusion. DARCY: \"...Janine's?\"\n[0:29–0:33] TWO-SHOT EVE AND SEL from Darcy's side. Eve turns her head towards Sel and speaks quietly out of the side of her mouth, patient. Sel does not break eye contact with Darcy for a second. EVE: \"That's not how maternity cover works, Sel.\"\n[0:33–0:37] CLOSE-UP SEL. She closes the file with one flat slap and stands up straight, still staring. SEL: \"Book her.\"\n[0:37–0:40] CLOSE-UP DARCY, eyes wide, mug halfway to her mouth. DARCY: \"For what?!\"\n[0:40–0:45] WIDE, matches <<<Image4>>> . Sel walks to the door and speaks without turning round. SEL: \"Posting. Nine a.m. tomorrow.\" The door shuts behind her. Eve stays seated, gives Darcy's hand two small pats, warm smile. EVE: \"Welcome back, love.\" Darcy stares at the closed door and takes one slow sip of tea.\n\nAUDIO:\nDry interview-room acoustics with a slight reverb. Constant low fluorescent hum and faint electrical buzz from the lamp. Door buzzer and heavy door clunk, the file thud, the page slide, the mug sliding on steel, the file slap. Under the scene, a very low tense crime-drama drone that never gets louder than the dialogue. Dialogue clear and upfront, one speaker at a time, no overlapping lines.\n\nAVOID:\nextra people, uniformed officers, characters swapping seats, faces changing between shots, outfit changes, morphing hands, extra fingers, mug or file appearing and disappearing, exaggerated cartoon expressions, big arm gestures, shouting, fast camera moves, whip pans, handheld shake, bright cheerful lighting, windows, music swelling, subtitles, on-screen text, watermarks, logos, distorted lips, out-of-sync dialogue",
+    "promptLanguage": "en",
+    "promptSources": [
+      "https://x.com/TheRogueA1/status/2130048223280546249"
+    ],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/a2a729e38a644cd7d214eca9221c52f2722e29aba405589fce3949aed3292350.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/eb8f4c5db16390aeab88bffebd77266e933049ae2483d9b0ec2215696d374504.webp"
+  },
+  {
+    "id": "beatbox-in-the-spray",
+    "model": "HappyWan",
+    "category": "visual",
+    "title": {
+      "en": "Beatbox in the spray",
+      "zh": "水花里的节拍",
+      "ja": "水しぶきのビートボックス"
+    },
+    "summary": {
+      "en": "Close-ups of the vocalist cut to a dancer moving through bursts of water.",
+      "zh": "主唱口部的特写与舞者踏起水花的动作交替出现。",
+      "ja": "ボーカルの口元のアップと、水しぶきを上げるダンサーの動きが交互に映る。"
+    },
+    "platform": "X",
+    "author": "@minmin_4410",
+    "sourceUrl": "https://x.com/minmin_4410/status/2130105660063060086",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T01:02:19+00:00",
+    "durationSeconds": 31.07,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "約31秒のミュージックビデオ。実写映画品質、24fps。コミカルでシュール、勢いと迫力に満ちたビートボックス・アンセム。高速カット割り、 @[Audio 1]に完全同期した映像編集、ダイナミックなカメラワーク、急激なズーム、ローアングル、極端な顔・口元・手足のクローズアップを多用する。\n【キャラクター設定】\n@[Image 1]：ボーカリスト。黒髪の切り揃えたボブヘア、青いクロップドトップス、黒いワイドパンツ、厚底シューズ。クールで美しいビジュアルを維持しながら、楽曲を全力で歌い上げる。口の動きを歌詞と完全に同期させる。\n@[Image 2](image_2)：ダンサー。緑色の三つ編み、目元のビスケット、頭上に広がる水しぶき、花柄ブラウスとチェック柄エプロン。ピンクの道具を持ったシュールなキャラクター。常識外れの激しいダンスを披露する。全身を大きく使い、表情も大胆に変化させる。\n【タイムライン】\n0〜4秒：「くちびるに 魂込めろ！」 @[Image 1](image_1) の顔と口元の超クローズアップ。カメラ目線で力強く歌い始める。最後の「ろ！」でカメラに向かって鋭く顔を突き出す。\n4〜8秒：「ビートに愛を！ココロを乗せて！」 @[Image 1](image_1)のミディアムショット。胸に手を当て、リズムに乗って歌う。カメラが素早く周回し、正面・斜め・ローアングルを切り替える。\n8〜15秒：「それ！ぶんつくぺ！ぶんつくぺ！（つくつく）ぶんつくぺ！ぶんつくぺ！（つくつく）」 @[Image 2](image_2) のダンスシーンに切り替え。ピンクの道具を振り回しながら、激しいステップ、腕振り、腰振り、ジャンプを連続で繰り出す。ビートに合わせて細かくカットを切り替える。合間に@[Image 1](image_1) の歌唱アップを挿入。\n15〜21秒：「それ！どんどんぺ！つかつかつっぺ！（つかつか）どんどんぺ！つかつかつっぺ！」ダンスの激しさがさらに加速。@[Image 2](image_2)が高速ステップ、全身を使った奇妙な振り付け、激しいターンを連発。水しぶきが頭上で大きく飛び散る。ローアングルや足元の超クローズアップも挿入。@[Image 1](image_1)も力強く歌い続ける。\n21〜27秒：「くちびるに魂！ビートに愛を！ぶんつくぺ！つかつかっぺ！」 @[Image 1](image_1)の口元の超接写から@[Image 2](image_2)の全身ダンスへ高速で切り替える。両者のパフォーマンスを交互に見せ、映像のテンションを最高潮へ引き上げる。\n27〜31秒：「どるるるぅーーーーぺい！びびびび びぃと魂っ！」 @[Image 1](image_1)が口元を大きく動かして渾身のシャウト。@[Image 2](image_2)が最後の力を振り絞って大暴れする。最後の「魂っ！」に合わせて両者の決めポーズを交互に映し、強烈なインパクトのあるフリーズフレームで終了。\n【音楽・編集】\n添付音源を唯一の音源として使用。歌詞、歌唱、リズム、テンポ、曲構成を一切変更しない。口の動きは実際の歌詞と完全にリップシンクさせる。追加のセリフ、ナレーション、別の歌声、効果音、BGMは入れない。音楽のビートやボーカルのアクセントに合わせてカット、ズーム、動作の切り替えを同期させる。\n【重要】\n@[Image 1](image_1)と@[Image 2](image_2)の顔、髪型、衣装、身体的特徴を厳密に維持する。二人の顔や衣装を混同しない。ボーカリストは歌唱に専念し、ダンサーはダンスに専念する。ダンサーの動きは激しく大胆に、しかし人体構造を破綻させない。全編を通して実写映画の質感を維持し、3Dアニメ調やイラスト調にしない。",
+    "promptLanguage": "ja",
+    "promptSources": [
+      "https://x.com/minmin_4410/status/2130105665486299531"
+    ],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/09a2532f770c89b2d38d5f2410b53fec33901b9b1157c8326664824dc3056b08.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/eaacd146d90b95f3f4895c2293cf7bea3a002e8bf484810484a522427c8f9f90.webp"
+  },
+  {
+    "id": "the-perfect-delivery",
+    "model": "HappyWan",
+    "category": "everyday",
+    "title": {
+      "en": "The perfect delivery",
+      "zh": "花园里的手袋",
+      "ja": "庭園に届くバッグ"
+    },
+    "summary": {
+      "en": "A wide-brimmed hat, sculpted hedges and a handbag anchor this fashion film.",
+      "zh": "宽檐帽、修剪整齐的绿篱和一只手袋串起这支时装短片。",
+      "ja": "つばの広い帽子、刈り込まれた生け垣、ハンドバッグが登場するファッション短編。"
+    },
+    "platform": "X",
+    "author": "@bmx_ai13",
+    "sourceUrl": "https://x.com/bmx_ai13/status/2130108955171172435",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T01:15:25+00:00",
+    "durationSeconds": 45.04,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "STYLE\nCreate an exceptionally photorealistic European luxury fashion commercial photographed with an ARRI Alexa 35 aesthetic, premium cinema lenses, natural optical imperfections, delicate film grain, creamy highlight roll-off, sophisticated editorial compositions and authentic physical movement.\n\nThe visual world resembles a high-budget French luxury fashion campaign set during an exclusive summer garden reception at a historic European countryside château.\n\nWarm ivory, champagne cream, rich chocolate brown, botanical green, polished gold and soft summer blue dominate the color palette.\n\nEvery frame should feel intentionally art-directed, expensive, elegant and effortlessly natural.\n\nNO ON-SCREEN TEXT\n\nNo dialogue, narration, subtitles, captions, typography, brand logos, watermarks or end cards.\n\nCRITICAL CONTINUITY\n\nThe woman, gentleman, handbag, apple, garden architecture, wardrobe, accessories, sunlight direction and geographical relationships remain identical throughout all 45 seconds.\n\nThe dark chocolate-brown handbag is the hero product.\n\nThe visual narrative builds anticipation through an archery-inspired fashion tableau, a fast cinematic journey through the garden and an unexpected luxury handbag reveal.\n\nKeep the archery imagery theatrical and symbolic. Use an editorial match cut to connect the garden sequence with the handbag display. No projectile approaches or strikes a person.\n\nCHARACTER AND PRODUCT ASSETS\n\nTHE WOMAN\n\nA sophisticated 27-year-old European woman with luminous natural skin, expressive blue eyes, refined cheekbones, softly defined lips and dark blonde hair gathered into a perfectly controlled low bun.\n\nShe wears a fitted ivory tailored couture dress with sculptural seams, a defined waist and elegant feminine silhouette.\n\nAn oversized circular natural straw hat creates a dramatic architectural silhouette around her face.\n\nLarge geometric polished gold statement earrings, minimal makeup, natural eyelashes and understated confidence.\n\nHer expression is composed, intelligent, slightly mischievous and effortlessly aristocratic.\n\nA traditional wooden recurve bow appears as a fashion prop in her portrait.\n\nTHE GENTLEMAN\n\nA handsome 34-year-old European gentleman with dark brown neatly combed hair, defined jawline, clean-shaven face and thin vintage optical glasses.\n\nHe wears a perfectly fitted dark chocolate-brown double-breasted pinstripe suit, crisp white shirt, understated silk tie, white pocket square and polished brown leather shoes.\n\nHe holds one partially eaten pale green apple in his right hand.\n\nHis personality is quietly sophisticated, slightly distracted and naturally humorous.\n\nTHE HERO HANDBAG\n\nA small structured dark chocolate-brown luxury leather top-handle handbag.\n\nSculptural trapezoidal silhouette.\nFine-grain calfskin leather.\nRich polished chocolate finish.\nPrecisely aligned tonal stitching.\nRounded architectural corners.\nShort structured leather handle.\nSubtle polished gold hardware.\nElegant minimal construction.\n\nMaintain exactly the same handbag dimensions, material, color, stitching, handle curvature and hardware throughout every appearance.\n\nENVIRONMENT AND GEOMETRY\n\nA grand historic European countryside château constructed from warm pale limestone.\n\nBeautiful symmetrical French formal gardens, meticulously maintained emerald lawns, tall rectangular hedges, white roses, gravel pathways, classical stone sculptures and elegant French doors.\n\nThe woman occupies the open garden lawn.\n\nTwo symmetrical tall hedges form a narrow central corridor connecting the lawn to the reception terrace.\n\nBeyond the hedge corridor is an elegant garden party with wrought-iron furniture, white linen tablecloths, champagne glasses and large cream parasols.\n\nThe gentleman stands beside the château's French doors.\n\nA discreet horizontal wooden handbag display rail is positioned against the cream limestone wall beside him, visually echoing the archery motif.\n\nPreserve this spatial arrangement throughout.\n\nFIRST FRAME\n\nAn oversized circular straw hat fills the upper foreground, its woven texture illuminated by warm afternoon sunlight.\n\nBeyond the brim, the symmetrical château gardens extend toward the distant mansion.\n\nA gentle summer breeze moves the surrounding foliage.\n\nThe camera begins an elegant reveal of the woman.\n\nCINEMATOGRAPHY\n\nARRI Alexa 35 cinematic image characteristics.\n35mm environmental compositions.\n50mm natural perspective portraits.\n85mm intimate facial close-ups.\n100mm macro product photography.\n\nControlled shallow depth of field.\nNatural lens breathing.\nSmooth stabilized tracking.\nPrecise editorial match cuts.\nRealistic directional motion blur.\nSubtle foreground occlusion.\nDeliberate focus transitions.\n\nMaintain elegant camera movement with a clear beginning and ending to every shot.\n\nLIGHTING AND ATMOSPHERE\n\nWarm late-afternoon European summer sunlight arriving consistently from camera-left.\n\nSoft reflected limestone illumination on faces.\n\nDelicate moving shadows from leaves and straw-hat weaving.\n\nNatural skin pores, individual hair strands, authentic fabric folds and subtle highlights across polished leather.\n\nA gentle breeze moves leaves, parasol edges and loose fabric.\n\nNo excessive bloom, artificial HDR, exaggerated saturation or plastic skin.\n\nACTION TIMING\n\nSHOT 01 — 00:00–00:04\nTHE ESTATE\n\n35mm cinematic establishing shot.\n\nBegin behind the oversized straw hat and slowly glide sideways, revealing the woman standing alone within the perfectly manicured formal garden.\n\nThe distant château appears between symmetrical hedges.\n\nWhite roses move gently in the foreground.\n\nSunlight travels across the woven texture of her hat as she turns slightly.\n\nThe composition establishes wealth, symmetry and quiet anticipation.\n\nAudio: distant birds, soft wind, rustling leaves and faint garden-party ambience.\n\nSHOT 02 — 00:04–00:08\nTHE WOMAN\n\n50mm medium portrait.\n\nThe camera performs a restrained forward dolly toward the woman.\n\nShe stands confidently with the curved wooden fashion prop beside her.\n\nHer ivory dress catches the sunlight.\n\nA geometric gold earring glints momentarily beneath the straw hat.\n\nShe raises her chin slightly and looks toward the distant terrace.\n\nHer expression remains completely composed.\n\nAudio: subtle fabric movement, delicate jewelry movement and the first quiet notes of playful pizzicato strings.\n\nSHOT 03 — 00:08–00:12\nTHE APPLE\n\n85mm intimate portrait beside the château terrace.\n\nIntroduce the gentleman standing comfortably beside the French doors.\n\nHe takes a small bite from a pale green apple.\n\nA gentle crunch breaks the peaceful garden atmosphere.\n\nHe casually observes the reception while chewing, completely absorbed in his surroundings.\n\nBehind him, elegant guests converse silently beneath cream parasols.\n\nHis glasses catch a soft reflection of the garden.\n\nEnd on the curved silhouette of the bitten green apple.\n\nSHOT 04 — 00:12–00:16\nTHE ANTICIPATION\n\n85mm extreme facial close-up.\n\nReturn to the woman beneath her oversized straw hat.\n\nThe shadow of the woven brim creates delicate patterns across her forehead.\n\nHer blue eyes become sharply focused.\n\nA curved wooden silhouette occupies the extreme foreground, softly out of focus.\n\nShe becomes perfectly still.\n\nOne corner of her lips lifts almost imperceptibly.\n\nThe surrounding garden ambience gradually recedes.\n\nA single crisp musical accent initiates the next sequence.\n\nSHOT 05 — 00:16–00:21\nTHE GARDEN RUSH\n\n35mm exhilarating low-angle forward tracking shot.\n\nThe camera suddenly accelerates across the sunlit emerald lawn.\n\nIndividual grass blades streak beneath the frame with natural motion blur.\n\nThe horizon remains stable while the symmetrical hedge corridor expands rapidly in the distance.\n\nThe camera enters between two perfectly trimmed walls of greenery.\n\nLeaves rush past both sides, producing powerful depth and speed.\n\nBrief flashes of sunlight pass through the foliage.\n\nMaintain uninterrupted forward movement and realistic cinematic perspective.\n\nAudio: elegant rushing air, rapidly passing foliage and accelerating orchestral percussion.\n\nSHOT 06 — 00:21–00:25\nTHE GARDEN PARTY\n\n35mm continuous forward-moving camera.\n\nEmerge naturally from the hedge corridor into the sophisticated outdoor reception.\n\nThe camera glides through an open passage between elegantly arranged garden tables.\n\nA distinguished silver-haired gentleman raises a champagne flute in the foreground.\n\nSunlight refracts through the champagne, creating a fleeting golden optical flare.\n\nThe camera passes the edge of a cream parasol.\n\nThe dark-haired gentleman becomes visible beside the French doors, holding his bitten green apple.\n\nThe moving edge of the cream parasol completely fills the frame for a seamless natural transition.\n\nAudio: champagne glass clink, distant laughter, moving linen and a sudden reduction in music.\n\nSHOT 07 — 00:25–00:30\nTHE UNEXPECTED DELIVERY\n\n50mm elegant profile product composition.\n\nTransition from the cream parasol directly into a matching cream limestone background.\n\nReveal the dark chocolate-brown handbag hanging by its structured handle from a slender horizontal wooden display rail.\n\nThe handbag moves through one small, graceful pendulum swing.\n\nIts weight feels substantial and physically grounded.\n\nThe leather handle remains securely supported.\n\nThe movement gradually diminishes until the handbag becomes almost completely still.\n\nA warm highlight travels across its curved leather surface.\n\nThe background remains clean and softly defocused.\n\nAllow the audience sufficient time to understand the unexpected reveal.\n\nAudio: a soft wooden tap, subtle leather movement and one delicate metallic hardware sound.\n\nSHOT 08 — 00:30–00:34\nTHE CRAFTSMANSHIP\n\n100mm cinematic macro product photography.\n\nBegin with an extreme close-up of the precisely stitched chocolate-brown leather.\n\nThe camera travels slowly along the curved edge of the handbag.\n\nRack focus toward the polished gold hardware.\n\nA soft rectangular reflection of the château's French windows moves naturally across the glossy surface.\n\nContinue upward toward the structured handle.\n\nEvery material displays authentic texture, subtle imperfections and genuine craftsmanship.\n\nFinish with the complete handbag sharply resolved against the warm limestone.\n\nAudio: restrained strings and delicate leather creaking.\n\nSHOT 09 — 00:34–00:38\nTHE CONFUSION\n\n85mm cinematic reaction close-up.\n\nThe gentleman pauses midway through bringing the apple toward his mouth.\n\nHis eyes move downward.\n\nHe lowers the apple slightly and studies the existing bite mark.\n\nHis eyebrows draw together almost imperceptibly.\n\nHe slowly turns toward the handbag beside him.\n\nHis expression evolves from mild confusion into quiet disbelief.\n\nHis performance remains restrained, sophisticated and naturally funny.\n\nAvoid exaggerated facial expressions.\n\nAudio: a brief musical pause, distant birds and soft suit fabric movement.\n\nSHOT 10 — 00:38–00:41\nTHE ANSWER\n\n85mm intimate portrait of the woman in the original garden position.\n\nShe stands beneath the same oversized straw hat.\n\nHer shoulders relax.\n\nThe wooden fashion prop rests quietly at her side.\n\nShe maintains eye contact toward the terrace.\n\nA subtle, knowing smile appears.\n\nOne gold earring moves gently in the breeze.\n\nThe camera pushes forward almost imperceptibly.\n\nAudio: a playful pizzicato musical response.\n\nSHOT 11 — 00:41–00:45\nTHE SIGNATURE FRAME\n\n50mm medium-wide luxury campaign composition.\n\nReturn to the gentleman beside the château's French doors.\n\nThe dark chocolate-brown handbag occupies the dominant foreground position on the right third of the frame.\n\nThe gentleman stands slightly behind it on the left, still holding his partially eaten green apple.\n\nHe looks at the handbag, then across the garden toward the woman.\n\nA small amused smile finally appears.\n\nPerform a slow, precise focus pull from his expression toward the handbag.\n\nThe gentleman dissolves into soft natural background blur.\n\nThe handbag becomes perfectly sharp.\n\nWarm sunlight defines its sculptural silhouette, polished hardware and fine leather grain.\n\nHold the final product composition completely steady for the last two seconds.\n\nEnd on the handbag with a refined orchestral resolution.\n\nNo text. No logo. No fade before the final frame.\n\nPHYSICS AND MATERIAL BEHAVIOR\n\nAll movement respects gravity, inertia and natural weight.\n\nThe handbag retains a rigid structured body while its handle responds subtly to weight.\n\nLeather highlights move according to the relationship between camera, sunlight and surface curvature.\n\nThe apple maintains exactly the same shape and bite mark after the initial bite.\n\nGuests move independently and naturally.\n\nFabric responds subtly to breathing, posture and wind.\n\nThe wooden display remains stationary and physically supports the handbag.\n\nPERFORMANCE DIRECTION\n\nThe woman communicates confidence through stillness, eye movement and an almost invisible smile.\n\nThe gentleman communicates humor through delayed recognition, a slight eyebrow movement and a restrained double take.\n\nBackground guests remain absorbed in their own conversations.\n\nNo one acknowledges the camera.\n\nAUDIO DESIGN\n\nOriginal sophisticated chamber-orchestra score featuring playful pizzicato strings, restrained woodwinds and delicate percussion.\n\n00:00–00:12 — Peaceful, elegant summer atmosphere.\n00:12–00:16 — Descending musical intensity and anticipation.\n00:16–00:25 — Accelerating rhythmic movement.\n00:25–00:34 — Refined product reveal with minimal instrumentation.\n00:34–00:41 — Playful musical pauses supporting facial reactions.\n00:41–00:45 — Elegant orchestral resolution.\n\nLayer natural birdsong, distant garden ambience, champagne glass clinks, apple crunch, rushing leaves, soft garment movement and subtle leather sounds.\n\nNo spoken words.\nNo narration.\nNo lyrical vocals.\n\nNEGATIVE CONSTRAINTS AND CONTINUITY LOCKS\n\nNo facial identity changes.\nNo changing hairstyles.\nNo wardrobe changes.\nNo inconsistent hat dimensions.\nNo duplicated accessories.\nNo changing apple color or bite marks.\nNo handbag redesign.\nNo changing handbag proportions.\nNo floating handbag.\nNo disconnected handle.\nNo morphing objects.\nNo object teleportation.\nNo deformed hands or fingers.\nNo unnatural eye movements.\nNo exaggerated comedy.\nNo injuries or bodily contact.\nNo projectile approaching any guest.\nNo inconsistent garden geography.\nNo reversed sunlight direction.\nNo unnecessary camera shake.\nNo random speed ramps.\nNo artificial transitions.\nNo distorted architecture.\nNo plastic skin.\nNo excessive beauty filters.\nNo cartoon appearance.\nNo visible CGI aesthetic.\nNo subtitles, typography, logos or watermarks.\n\nFINAL OUTPUT\n\nExactly 45 seconds of polished, photorealistic luxury fashion advertising with sophisticated visual humor, consistent character identity, premium product photography and an unforgettable final handbag composition.",
+    "promptLanguage": "en",
+    "promptSources": [
+      "https://x.com/bmx_ai13/status/2130108960581759201"
+    ],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/1506cc84a07a3ee4b1008aa0a6f85e645e62febff5cb6aab4a3d2bc413ebf215.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/3119538aa8be30101e7a0ba93e4485bf7afd8de10ed037288963fe7809284be3.webp"
+  },
+  {
+    "id": "sword-dance-at-kiyomizu",
+    "model": "HappyWan",
+    "category": "action",
+    "title": {
+      "en": "Sword dance at Kiyomizu",
+      "zh": "清水寺的雨中剑舞",
+      "ja": "清水寺の雨の剣舞"
+    },
+    "summary": {
+      "en": "Two figures meet with blades on a rain-lashed wooden temple stage.",
+      "zh": "暴雨打在寺院的木舞台上，两人持刃相向。",
+      "ja": "豪雨が打ちつける寺の木舞台で、二人が刀を手に向かい合う。"
+    },
+    "platform": "X",
+    "author": "@mi7_crypto",
+    "sourceUrl": "https://x.com/mi7_crypto/status/2130121079175934252",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T02:03:35+00:00",
+    "durationSeconds": 45.08,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "【舞台｜昔の京都・清水寺】\n江戸初期の京都、東山の中腹にある清水寺。本堂正面から、崖に張り出した檜板敷きの舞台が広がる。山の斜面から立ち上がる太い木柱と、縦横に渡した貫が舞台を支える。頭上の檜皮葺の大屋根は軒を深く張り出し、軒裏と本堂側の太い柱は暗い。谷側には低い木の欄干。その向こうの濃い木立と東山の斜面は、白く煙る豪雨の奥にかすかに見える。二人は本堂前の、屋根の外に張り出した板舞台に立つ。\n\n【登場人物1｜22歳の日本人女性・十二単】\n22歳の日本人女性。腰を越える黒髪を背に垂らす。顔まわりの濡れた髪が頬に貼りつき、背に落ちる髪の束は風で揺れる。臙脂の短い唐衣には、鈍く光る金糸で細い唐草を織り出す。その下に深紅の表着を重ねる。幅広い袖口と襟元に、濃い紅、朱、淡い桜色へと明るくなる五衣の縁が幾筋も見える。背後には生成りの裳が長く引かれ、濡れた檜板に沿う。身を回すと、重なった袖と裾が体の動きに少し遅れて弧を描き、赤い花が開くように広がる。衣の縁から大きな雨粒が一斉に飛ぶ。右手には細身の銀色の日本刀を持つ。\n\n【登場人物2｜27歳の日本人男性・片眼帯の武士】\n27歳の日本人男性。時代劇の柳生十兵衛を思わせる、片眼帯の武士。右目をつやのない黒い革の眼帯で覆い、細い黒紐をこめかみから後頭部に回す。左目は髪で隠さず、左頬まで見える。長い黒髪はうなじでひとつに束ねる。黒い小袖の上にゆとりのある墨黒の羽織を着て、腰を黒帯で締め、脚には黒に近い藍の馬乗袴。水を吸った羽織は黒が深まり、回転すると袴の折り目が一瞬ひらく。手には黒漆の鞘に納めた日本刀を持ち、最後まで抜かない。\n\n【天候・光・音｜大粒の雨と強風】\n大粒の雨が強風に押され、谷側から斜めに吹き込む。雲越しの白い天光が背後の雨を照らし、舞台の外は白い雨の幕になる。手前では一粒ずつ光り、濡れた檜板を叩いて飛沫を上げる。軒先からは雨水が何筋にも落ち、板目を伝う水と浅い水たまりの上で、踏み込みや刀が落ちるたびに水が跳ねる。本堂側の陰から見ると、二人の髪や肩の輪郭が白く光り、十二単の薄い袖口が深紅に透ける。音は大粒の雨が屋根と板を叩く轟き、軒から落ちる水、吹き抜ける風。足音に交じる水の跳ね、刀と鞘の澄んだ音、濡れた衣の音、二人の息と女が押し殺す泣き声が聞こえる。スローモーションでは、低くこもる雨音と二人の鼓動が残る。\n\n【カットへ反映する箇所】\n・カット1の望遠では檜皮葺の深い軒を画面上部に大きく入れ、画面左下の二人は5メートル離れて向かい合う。背景は白い雨の幕。\n・カット2・4・6・9・11・13の足元は、濡れた檜板と浅い雨水。プローブ撮影では手前の飛沫を大きく見せる。\n・カット5・8・10・12の白い背景は谷側の豪雨。カット7のカメラは本堂の深い軒の下から舞台へ急降下する。カット8で女が退くのは谷側の欄干の手前。向こう側の雨が突風で舞台へ吹き込み、女の輪郭を包む。\n・赤い長衣の動きは十二単の重ね袖と裾に引き継ぐ。男の左頬の細い傷はカット6、羽織の左袖の裂けはカット7で生じ、その後も画面に残る。\n・カット13の最後は、暗い木の軒と白い豪雨を背にして口づけを交わす二人のシルエット。風に持ち上がっていた十二単の重い裾が、濡れた板へゆっくり落ちる。",
+    "promptLanguage": "ja",
+    "promptSources": [
+      "https://x.com/mi7_crypto/status/2130121081835184296"
+    ],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/0dbfd81f6a16e0f06b8365df65b4f7532dc83505b7e2f06de8120bd13e14af39.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/0c8362ac539bc46c8efa1f5c5ed68d100b561839c38b0bd4c8c988771f7185f8.webp"
+  },
+  {
+    "id": "a-red-paper-boat",
+    "model": "HappyWan",
+    "category": "everyday",
+    "title": {
+      "en": "A red paper boat",
+      "zh": "雨沟里的红纸船",
+      "ja": "雨どいの赤い紙舟"
+    },
+    "summary": {
+      "en": "The camera follows a paper boat downstream through a market after a downpour.",
+      "zh": "暴雨过后，镜头跟随红纸船，沿市场旁的水沟向下游漂去。",
+      "ja": "土砂降りの後、市場の脇の水路を下る紙舟をカメラが追う。"
+    },
+    "platform": "X",
+    "author": "@morphedai",
+    "sourceUrl": "https://x.com/morphedai/status/2129986368831197639",
+    "attachment": 1,
+    "publishedAt": "2026-12-07T17:08:18+00:00",
+    "durationSeconds": 45.04,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "STYLE + CAMERA: 16:9. One continuous take, 45 seconds, no cuts. Photoreal documentary footage shot at ground level on a cinema camera with a 28mm lens, the lens a few centimetres above the wet cobblestones, moving alongside the gutter in real time. Overcast afternoon rain, true-to-life colour, wet reflections on stone, real water physics: water curls around obstacles, splashes have weight, wet paper sags and darkens.\n\nSETTING: an old European market street in heavy rain. A fruit stall with crates of oranges under a red-and-white striped canvas awning. A stone gutter runs along the kerb and ends in a shallow puddle beside an iron drain grate.\n\nCHARACTERS:\nThe vendor: Scandinavian woman, early 20s, damp blonde hair tied back, bright yellow rain jacket, green rubber boots.\nA delivery man pushing a rolling cart stacked with wooden crates.\nA cyclist in a dark rain cape on a black bicycle.\n\nPROP: one small red paper boat, folded from a single sheet. The same boat, the same red, from 0s to the end.\n\nTIMELINE:\n0-4s [Ground level, wide, the gutter in the foreground] Rain hammers the striped awning. Its canvas sags in a heavy, quivering belly of pooled water. The red paper boat sits stranded on the wet stone at the edge of the gutter.\n4-7s [Continuous] One corner of the awning tips. A thick sheet of water dumps into the gutter with a heavy slap. The surge lifts the red boat and launches it down the gutter.\n7-15s [Ground-level tracking alongside the gutter, moving left to right at water height] The boat rides the current, turning slowly. The water curls around a cobblestone, a bottle cap and a fallen leaf. Rain dimples the surface.\n15-19s [Continuous] The delivery cart rolls across between the camera and the gutter; for one full second its crates hide the boat completely. The boat reappears on the other side, still upright.\n19-25s [Continuous] Ahead, the bicycle rolls through the gutter water. Its bell rings once. Its wake sends a ripple that rocks the boat hard sideways; the wet paper sags at one corner, but the fold holds.\n25-33s [Ground level, wide] The gutter opens into a shallow puddle beside the iron drain grate. The current slows. The boat drifts, turning, toward the grate.\n33-39s [Close, at water height] The rain eases. A hand in a yellow sleeve reaches into frame and lifts the boat out of the shallow water a few centimetres from the grate, still folded, dripping.\n39-45s [The camera rises to eye level with her] The vendor stands up, shakes the water off the boat, and sets it on top of her crate of oranges under the awning. She smiles at it.\n\nAUDIO: steady rain drumming on canvas, the strained creak of the awning, one heavy slap of dumped water at 5 seconds, rushing gutter water, the cart's wheels rattling over cobblestones, bicycle tyres hissing through water, one bright bicycle bell ring at 21 seconds, water dripping from the boat as she lifts it, the rain easing. No music.\n\nCONSISTENCY: one red paper boat, folded, from 0s to the end. The awning stays red and white. The vendor's jacket stays bright yellow. The boat always travels left to right.\n\nCONSTRAINTS: no cuts, no music, no text on screen, no logos or brand marks.",
+    "promptLanguage": "en",
+    "promptSources": [
+      "https://x.com/morphedai/status/2129986566089289894"
+    ],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/39e7c42ba2d8f068bc3e633933aa68286e57c6ccf36c14bcb779d36c1a1aa986.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/adc98dfcdd93845e3d1db75f9a0c9430fbb2319898ad4136666dbdeb27906a35.webp"
+  },
+  {
+    "id": "gym-mirror-side-bends",
+    "model": "HappyWan",
+    "category": "everyday",
+    "title": {
+      "en": "Gym mirror side bends",
+      "zh": "健身房侧屈练习",
+      "ja": "ジムでのサイドベンド"
+    },
+    "summary": {
+      "en": "A vertical gym clip cuts from an athlete’s pose to a dumbbell side bend.",
+      "zh": "竖屏镜头先拍运动员的站姿，再切到持哑铃侧屈的动作。",
+      "ja": "縦長の画面がジムでのポーズから、ダンベルを持ったサイドベンドに切り替わる。"
+    },
+    "platform": "X",
+    "author": "@simonecanciello",
+    "sourceUrl": "https://x.com/simonecanciello/status/2129991220868813283",
+    "attachment": 1,
+    "publishedAt": "2026-12-07T17:27:35+00:00",
+    "durationSeconds": 10.03,
+    "width": 720,
+    "height": 1280,
+    "hasAudio": true,
+    "prompt": "Create a hyper-realistic 10-second vertical 9:16 fitness video featuring the woman from {image1}.\n\nUse {image1} as the exclusive reference for her identity, facial features, body proportions, skin texture, hairstyle and outfit.\n\nSetting: a real commercial gym with dark walls, black rubber flooring, silver exercise machines, mirrors and slightly harsh overhead lighting.\n\n0:00–0:03.7: Medium shot. She stands sideways, gradually rotates her torso toward the camera, slightly lifts her tank top and points toward her obliques while naturally contracting her abs.\n\n0:03.7–0:08.2: Hard cut. She holds a black dumbbell in one hand, raises her opposite arm above her head and performs controlled lateral bends with realistic muscle contractions and weight distribution.\n\n0:08.2–0:10: Hard cut to a wider shot. She places her free hand behind her head and performs another lateral bend. End naturally mid-movement.\n\nVisuals: authentic iPhone footage, natural skin pores, subtle perspiration, realistic muscle movement, imperfect framing, natural shadows and clothing deformation. Maintain consistent character identity across all shots.\n\nAudio: realistic gym ambience, distant machines, metallic weight clinking, ventilation, clothing rustling and natural breathing.\n\nNo dialogue, music, captions, beauty filters, cinematic effects or artificial skin smoothing.\n\nThe result must look like genuine smartphone footage of a real fitness influencer.",
+    "promptLanguage": "en",
+    "promptSources": [
+      "https://x.com/simonecanciello/status/2129991220868813283"
+    ],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/af193f11ff4b27d2e53ec9ef49a2c910f7b09e117ac8c4d83fb6869ccc1aa6fb.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/71de729253cde993fa978927baf089c09de745ce734c831e17d289c955ee7401.webp"
+  },
+  {
+    "id": "jogging-past-the-brownstones",
+    "model": "HappyWan",
+    "category": "everyday",
+    "title": {
+      "en": "Jogging past the brownstones",
+      "zh": "沿褐石街区慢跑",
+      "ja": "レンガ街をジョギング"
+    },
+    "summary": {
+      "en": "A runner speaks toward the camera as parked cars and brick homes slide by.",
+      "zh": "跑者边跑边对着镜头说话，街边停着的车和砖房从身后掠过。",
+      "ja": "走りながらカメラに語りかける女性の背後を、駐車中の車とレンガの家並みが流れていく。"
+    },
+    "platform": "X",
+    "author": "@Timmysofine",
+    "sourceUrl": "https://x.com/Timmysofine/status/2130077632926548439",
+    "attachment": 1,
+    "publishedAt": "2026-12-07T23:10:57+00:00",
+    "durationSeconds": 24.43,
+    "width": 846,
+    "height": 360,
+    "hasAudio": true,
+    "prompt": "A cinematic tracking shot in one continuous take, no cuts. The young woman in the reference image, wearing a light jacket and sneakers, jogs at an easy pace along a quiet city street at golden hour, with warm low sun, long soft shadows and a few cars parked along the road. The camera follows her from the front at a steady distance, moving backward smoothly as she jogs. Her stride is natural and her hair moves gently with the motion. After about twelve seconds she slows down, stops at a crosswalk, catches her breath and smiles into the camera. She says: \"This was made with HappyWan on Pika. One photo, one prompt, and I get a video of me talking. Pika is giving up to two weeks of unlimited HappyWan generations, so go try it.\" Realistic skin texture, natural motion at normal real-world speed, shallow depth of field, warm cinematic color. Her voice is clear. Soft ambient music plays at a very low volume, with footsteps and light city sound underneath.",
+    "promptLanguage": "en",
+    "promptSources": [
+      "https://x.com/Timmysofine/status/2130078284893290801"
+    ],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/339e49213b32396edf25b2a3fe368665a3eacb64018d92a9c694069a57527dd0.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/46f40a09f1f9db636dc2e5c3ff5e1b52af265c68cca7aff1646ff3d63697d703.webp"
+  },
+  {
+    "id": "the-day-before-the-wedding",
+    "model": "HappyWan",
+    "category": "everyday",
+    "title": {
+      "en": "The day before the wedding",
+      "zh": "婚礼前的理发事故",
+      "ja": "結婚前日の散髪"
+    },
+    "summary": {
+      "en": "A barber loses the clipper guard mid-cut. The groom checks the mirror.",
+      "zh": "理发时电推剪的限位梳脱落，准新郎转头照镜子。",
+      "ja": "散髪の途中でバリカンのアタッチメントが外れ、花婿が鏡をのぞく。"
+    },
+    "platform": "X",
+    "author": "@morphedai",
+    "sourceUrl": "https://x.com/morphedai/status/2129983974374298028",
+    "attachment": 1,
+    "publishedAt": "2026-12-07T16:58:47+00:00",
+    "durationSeconds": 15.04,
+    "width": 720,
+    "height": 1280,
+    "hasAudio": true,
+    "prompt": "STYLE + CAMERA: Vertical 9:16, 15 seconds, a short scene in five shots with hard cuts, handheld, real barbershop, soft daylight from the shop window, true-to-life colour, natural skin texture with pores, real hair. A small barbershop with a big mirror, a black leather chair, white tiles.\n\nCHARACTERS:\nThe customer: Scandinavian man, mid 20s, thick light-brown hair, black barber cape around his neck.\nThe barber: Scandinavian woman, mid 20s, dark hair in a high ponytail, black T-shirt, small tattoos on her forearms.\n\nTIMELINE:\n0-3s [Close, over his shoulder into the mirror] The clipper is already buzzing up the back of his head; cut hair falls onto the black cape. He grins at his reflection and says: \"She said yes.\"\n3-5s [Insert, extreme close-up of the clipper] The plastic guard pops off the clipper with a click and bounces onto the white tiles. The bare blade has already run up through his hair.\n5-7s [Close on the barber's eyes] She freezes. The buzzing stops.\n7-11s [Close, from behind his head] His fingers reach up and find a bald strip running straight up the back of his head. He rubs it slowly.\n11-15s [Mirror, both faces, held] Long, awkward silence. He says quietly: \"The wedding's tomorrow.\" She doesn't move.\n\nAUDIO: the clipper's buzz close to the mic, the click of the guard popping off, the plastic bouncing on tile, sudden silence when the buzzing stops, his fingertips on stubble, his two lines, the hum of the street outside. No music.\n\nCONSTRAINTS: no music, no narration, no text on screen, no logos or brand marks.",
+    "promptLanguage": "en",
+    "promptSources": [
+      "https://x.com/morphedai/status/2129984221297193156"
+    ],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/e620b14d08819523549d3f4b839050fda5e5033ba9d1665ad48737955d6b7d2c.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/1b23f4a9784e838b22b8eb852094edac0e5580b5f59c9821e21f5ec1a978929f.webp"
+  },
+  {
+    "id": "midnight-flame",
+    "model": "HappyWan",
+    "category": "animation",
+    "title": {
+      "en": "Midnight flame",
+      "zh": "午夜的火凤凰",
+      "ja": "真夜中の炎"
+    },
+    "summary": {
+      "en": "A rooftop performer conjures a tiny golden phoenix against a violet skyline.",
+      "zh": "紫色夜空下，屋顶上的女孩召出一只小小的金色凤凰。",
+      "ja": "紫色の夜景を背に、屋上の少女が小さな金色の不死鳥を呼び出す。"
+    },
+    "platform": "X",
+    "author": "@maell55",
+    "sourceUrl": "https://x.com/maell55/status/2130120520104284583",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T02:01:22+00:00",
+    "durationSeconds": 10.04,
+    "width": 854,
+    "height": 480,
+    "hasAudio": true,
+    "prompt": "Kaen Ignis — 10-Second Anime Scene: “Midnight Flame”**\n\n**Character details:** Kaen has long, wavy crimson-red hair with golden-orange streaks, ribbon-tied twin buns, glowing amber eyes, flame-shaped earrings, and a playful smile. She wears a black-and-crimson modern kimono with translucent sleeves, golden phoenix embroidery, a wide obi belt, fingerless rune gloves, and thigh-high boots.\n\n**0:00–0:03:** Kaen sits casually on a rooftop overlooking a futuristic city at midnight. Neon advertisements illuminate her flowing hair as the wind carries glowing embers past her.\n\n**0:03–0:06:** She stands, snaps her fingers, and creates a miniature golden phoenix that circles her shoulder before resting on her hand.\n\n**0:06–0:10:** The camera smoothly moves closer. Kaen leans forward with a mischievous smile as the phoenix dissolves into sparkling feathers.\n\n**Kaen:** *“The city's asleep, but my fire is just getting started.”*\n\n**Visual style:** Premium cinematic 2D anime, expressive facial animation, natural lip-sync, detailed flowing hair, neon city skyline, warm golden firelight against cool violet shadows, atmospheric wind, continuous single-shot camera movement, smooth animation, no text or subtitles.",
+    "promptLanguage": "en",
+    "promptSources": [
+      "https://x.com/maell55/status/2130120520104284583"
+    ],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/2920bf87b40fc8bb134524432384bd38d9ab3b4934773dd0a9e7afe8d865f1a6.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/48ce964bec66bedcb05d54feb6139208c9850f2f4b0df004e7178c08b4305108.webp"
+  },
+  {
+    "id": "death-on-the-dance-floor",
+    "model": "HappyWan",
+    "category": "everyday",
+    "title": {
+      "en": "Death on the dance floor",
+      "zh": "舞池里的死神",
+      "ja": "ダンスフロアの死神"
+    },
+    "summary": {
+      "en": "Jessie guides a hooded skeleton through a wedding dance under strings of lights.",
+      "zh": "杰茜牵着披斗篷的骷髅，在婚礼的串灯下跳舞。",
+      "ja": "ジェシーがフード姿の骸骨の手を取り、電飾のともる婚礼の会場で踊る。"
+    },
+    "platform": "X",
+    "author": "@PJaccetturo",
+    "sourceUrl": "https://x.com/PJaccetturo/status/2129977597060960366",
+    "attachment": 1,
+    "publishedAt": "2026-12-07T16:33:26+00:00",
+    "durationSeconds": 14.06,
+    "width": 838,
+    "height": 360,
+    "hasAudio": true,
+    "prompt": "[DEATH - SHOW ME - P2 SC4-C - EXT. GARDEN WEDDING DANCE FLOOR, NIGHT, STRING LIGHTS - LATE 20s WEDDING - 10s - 4 SHOTS, HANDHELD, ANAMORPHIC, 180 RULE, NEW ANGLE EVERY SHOT - v2]\n@Image1 - Death. Character appearance only. Ignore the grey background, split panels and the wooden staff; no staff or scythe in this scene.\n@Image2 - Jessie, late 20s, the bride. Character appearance only: exact face, long light brown hair half up, simple white lace wedding dress, short veil. Ignore the white background and split panels.\n@Image3 - Garden wedding venue at night. Environment and layout only, never copy framing: wooden dance floor under rows of warm string lights, trees and a white tent at the edges, deep night beyond.\n@Image4 - Lighting, grade and mood reference only, never copy framing or the people in it.\nLOOK: A frame from a large-budget live-action feature, photographed, never rendered, never CGI. Native 21:9, 2.39:1, vintage 2x anamorphic glass, wide open, shallow depth of field. Elongated VERTICAL oval bokeh on every string-light bulb behind them; edge falloff, gentle barrel curve, natural vignette, soft halation on the bulbs. Real 35mm film, tungsten-balanced 500-speed colour negative grain.\nLIGHTING: Grade of @Image3 and @Image4. Night. The only light is the warm string lights overhead and around the floor, a soft warm top light on faces, a warm rim on Jessie's veil and on the edge of Death's hood and skull, deep dark beyond the lights. Faces readable with catchlights. Never flat, never daylight.\nREALISM: Real skin, freckles, flushed happy cheeks, a few loose strands of hair. Real lace and tulle with weight. Guests are soft, dark, out of focus shapes dancing in the background, never sharp, never looking at camera. Death is real weathered bone and worn black velvet.\nGEOGRAPHY AND 180 LOCK: Jessie is always frame LEFT of Death, Death always frame RIGHT. He starts at the dark edge of the dance floor; she comes to him and pulls him into the light. The camera stays on the dance-floor side and never crosses: screen direction holds across every cut.\nCONTINUITY LOCK: Exactly ONE Jessie and ONE Death, never doubled. Background guests stay soft and anonymous; no one reacts to Death. Death's eye sockets stay dark; nothing glows. Death's skull is rigid bone: no jaw movement, no facial expression.\nCOSTUME LOCK: Jessie as @Image2. Death as @Image1, hood up.\nCAMERA, HANDHELD THROUGHOUT: Photoreal live-action cinema, native 21:9, 2.39:1, vintage 2x anamorphic. Real operator-held camera moving among the dancers like a wedding shooter: constant organic shake and breathing, a slight bob with the operator's steps, quick imperfect reframes that land a beat late, focus that hunts and breathes. Never locked off, never gimbal-smooth, never violent. Lenses: 35mm (63 degree FOV) wide, 50mm (47 degree) medium, 85mm (29 degree) close. Every shot a NEW perspective. HARD CUTS. No zoom. No cloning.\nBRIEF: Her wedding, late twenties. Death has been at every big moment of her life, always at the edge. Tonight she won't let him stay there. She drags him onto the dance floor, and he is terrible at it: he steps on her feet the whole song, and she doesn't care. Register: warm, romantic, gently comic, never horror.\nWHO IS WHO: Jessie, the bride in white, frame LEFT. Death, the hooded skeleton in the black robe, frame RIGHT.\nDIALOGUE: None. Nobody speaks.\nVOICE: Jessie only, never words: a delighted laugh when he steps on her foot.\nACTING TASK:Jessie - GOAL: get him into her life, properly, tonight. TACTIC: take both his hands and walk backwards, pulling, smiling at him until he gives in.\nDeath - GOAL: stay out of the way. OBSTACLE: she won't let go. TACTIC: lean back and resist politely, then give up and dance stiffly, watching his own feet, getting it wrong with great concentration.\nSHOT 1 (0-3s) - WIDE, 35mm, 63 degree, handheld at chest height from the edge of the crowd, only one soft out-of-focus shoulder at the very edge of frame, guests dancing with their backs mostly to camera. Everything visible in the first frame: the dance floor under the string lights, soft guests dancing, Death standing alone at the dark edge of the floor at frame RIGHT, half out of the light. Jessie, frame LEFT, in her dress, sees him and starts toward him.\nSHOT 2 (3-5.5s) - MEDIUM, 50mm, 47 degree, handheld at the edge of the floor, a new axis. Focus on their hands. Jessie takes both of his bony hands in hers and leans back, pulling. Death leans back the other way, resisting, then lets himself be pulled one stiff step into the light.\nSHOT 3 (5.5-7.5s) - CLOSE, 85mm, 29 degree, handheld at floor level among the feet, the wooden boards and string-light reflections in the soft foreground. Her white satin shoes and the hem of her dress; his heavy dark boot under the black robe lands squarely on top of her satin toes and presses down; her foot jerks and lifts.\nSHOT 4 (7.5-10s) - TWO-SHOT, MEDIUM CLOSE, 50mm, 47 degree, handheld from one side only with small drifts, never circling, string-light bokeh behind. Jessie stays frame LEFT and Death frame RIGHT for the whole shot. She winces, then bursts out laughing and keeps dancing with him, her hand on his shoulder. Death looks down at his feet, then at her, and keeps going stiffly. Hold.\nSOUND: <the murmur of a party>, <glasses clinking somewhere>, <shoes shuffling on wooden boards>, <a soft thud of his boot>, <her surprised laugh>, <velvet and tulle brushing>. No music, no score, no subtitles, no on-screen text.\nSTRICTLY EXCLUDE: no guest looking at Death or at camera; no sharp background faces; no words; no kiss; no scythe or staff; no readable signs; no repeated camera angle; no crossing the axis; no duplicated characters; no frozen opening frame.",
+    "promptLanguage": "en",
+    "promptSources": [
+      "https://x.com/PJaccetturo/status/2129977597060960366"
+    ],
+    "modelSource": "https://x.com/PJaccetturo/status/2129977577762894143",
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/959b88afc2c0b4a53c01cd0eb4dee4f87a6dbd9b359285a6a2f495788f9391c3.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/6e91e61701718b19a42e99d219944c79ac0b808ed1ab4f5125ca1ac3295b1450.webp"
+  },
+  {
+    "id": "a-daisy-for-death",
+    "model": "HappyWan",
+    "category": "everyday",
+    "title": {
+      "en": "A daisy for Death",
+      "zh": "送给死神的雏菊",
+      "ja": "死神に贈るヒナギク"
+    },
+    "summary": {
+      "en": "In the hospital garden, a child shows a single daisy to a hooded skeleton.",
+      "zh": "医院花园里，小女孩把一朵雏菊举到披着兜帽的骷髅面前。",
+      "ja": "病院の庭で、少女がフードをかぶった骸骨に一輪のヒナギクを見せる。"
+    },
+    "platform": "X",
+    "author": "@PJaccetturo",
+    "sourceUrl": "https://x.com/PJaccetturo/status/2129977593625784754",
+    "attachment": 1,
+    "publishedAt": "2026-12-07T16:33:26+00:00",
+    "durationSeconds": 15.06,
+    "width": 838,
+    "height": 360,
+    "hasAudio": true,
+    "prompt": "[DEATH - SHOW ME - P1 SC2-A - EXT. HOSPITAL GARDEN, LATE AFTERNOON, GOLDEN BACKLIGHT - THE FLOWER - 15s - 4 SHOTS, \nCAMERA B DOLLY AND SLIDER, ANAMORPHIC, 180 RULE, NEW ANGLE EVERY SHOT - v2]\n@Image1 - Death. Character appearance only. Ignore the grey background, split panels and the wooden staff.\n@Image2 - Jessie, age 7. Character appearance only: exact face, freckles, soft pink knit beanie, lavender pajamas with white piping, cream knit cardigan, white hospital wristband on her RIGHT wrist. Ignore the white background and split panels.\n@Image3 - Hospital garden. Environment and layout only, never copy framing: red-brick hospital wing, one big shade tree, a green park bench under it, mown lawn, flower beds.\n@Image4 - The daisy. Its exact look and setting only: a single daisy with pure white petals and a yellow centre on a thin stem, alone in the grass. The petals stay pure white in every shot, never tinted orange or gold by the sunlight.\n@Image5 - Lighting and grade reference only, never copy framing or the child in it: low warm sun behind the tree, rim light, glowing grass. Her hair in this image is not used; Jessie always wears the pink beanie.\n@Image6 - IV pole with a fluid bag. Prop appearance only. Ignore the white background and the figure.\n@Image7 - Scythe. Prop appearance only. Ignore the grey background and the figure.\nLOOK: Real 35mm film, daylight-balanced 250-speed colour negative grain; photographed, never rendered, never CGI. Native 21:9, 2.39:1, vintage 2x anamorphic, rectilinear, each lens locked for its whole shot, wide open. Elongated VERTICAL oval highlights on the sun glints through the leaves; edge falloff, gentle barrel curve, natural vignette, soft halation around the sun. \nFLARE LOCK: at most one faint thin warm-orange horizontal streak off the sun, SHOT 1 only, kept high in the leaves above both characters, never crossing a face, Death's skull or his hood. SHOTS 2, 3 and 4 have no flare at all.\nLIGHTING: Grade of @Image5. One source: the low late-afternoon sun just above the horizon, behind the tree and behind both characters. Contre-jour: warm rim light on the edge of Jessie's beanie, cardigan and cheek, and on the edge of Death's hood and skull; the sides of them facing camera sit in soft warm shade, faces still readable with catchlights. The grass glows backlit, pollen and dust float in the sun shafts. Never flat midday light, never overcast.\nREALISM: Real child's skin, pores, freckles, slightly pale, tired eyes that are brighter today. Real lawn with clover and uneven blades. Death is real weathered bone and worn, dusty black velvet that drags in the grass.\nGEOGRAPHY AND 180 LOCK: The daisy grows alone in the lawn between them. Jessie crouches on frame LEFT of the daisy, her IV pole standing beside her on her left, her left hand holding it. Death crouches on frame RIGHT of the daisy, facing her across it, his long frame folded awkwardly onto his heels, robe pooled on the grass. The tree and the sun are behind them, centred between them. The camera stays on the open-lawn side of the line between Jessie and Death for every shot and never crosses: Jessie always looks frame RIGHT, Death always looks frame LEFT. Nobody switches places.\nPROPS LOCK: Exactly ONE daisy, ONE IV pole, ONE scythe. The scythe from @Image7 lies flat in the grass behind Death, set down and forgotten, never held in this scene. The IV line runs from the bag down to the back of her right hand.\nCONTINUITY LOCK: Exactly ONE Jessie and ONE Death, never doubled, no other people, no nurses, no patients on the bench. Death's eye sockets stay dark; nothing glows. Death's skull is rigid bone: no jaw movement, no facial expression.\nCOSTUME LOCK: Jessie as @Image2 with the pink beanie on in every shot. Death as @Image1 with the hood up, every shot.\nCAMERA B, ABSOLUTE: Photoreal live-action cinema, native 21:9, 2.39:1, vintage 2x anamorphic. Coverage across focal lengths: 35mm (63 degree FOV) wide, 85mm (29 degree) close-ups, 50mm (47 degree) two-shot. Smooth dolly and slider, a gentle handheld breath, no shake. Every shot finds a NEW perspective, a different height, distance and axis, never a similar angle twice. 180 RULE as above; screen direction holds across every cut. Motivated rack focus. No zoom. HARD CUTS. No cloning.\nBRIEF: Jessie, 7, is finally well enough to go outside. Death has followed her out, the way he follows her everywhere now, still unsure why he hasn't taken her. She is showing him something; he doesn't know what a flower is for. When he copies her and smells it, it is the first thing he has ever smelled, and it stops him. The audience feels wonder, then warmth, with a small laugh at how seriously he does it. Register: gentle, sunlit, tender, lightly comic, never cute, never horror.\nWHO IS WHO: Jessie, the small girl in the pink beanie and cream cardigan, always frame LEFT. Death, the hooded skeleton in the black robe, always frame RIGHT.\nVOICES (text only): JESSIE: a small, clear seven-year-old voice, soft and a little hoarse from the hospital, bright and matter-of-fact, the way a child gives instructions; never precocious, never theatrical.\nDIALOGUE LOCK: this one line is the only speech in the clip, exactly as written, no ad-libs, spoken in SHOT 4:1. Jessie: English: {Come back tomorrow. We'll do another thing.}Death never speaks.\nACTING TASK:Jessie - GOAL: teach her visitor something good. OBSTACLE: he is stiff and doesn't get it. TACTIC: show him, then wait for him to copy her. Her eyes check his reaction the whole time. Natural blinking, small swallows, breath visible in her shoulders.\nDeath - GOAL: understand what she is doing. OBSTACLE: he has never had a body that feels anything. TACTIC: copy her exactly, slowly and seriously, like a student. His acting lives in posture, hesitation and his hands: a pause before he leans in, a small held stillness after. No skull turns except where written, no nods, no tilts.\nSHOT 1 (0-4s) - THE FLOWER - WIDE, 35mm, 63 degree, LOW at lawn level from the open-lawn side, three-quarter view toward the tree and the sun, a slow lateral slider drift. Everything visible in the very first frame: Jessie crouched on frame LEFT holding her IV pole, Death crouched on frame RIGHT facing her, the single daisy in the grass between them, the scythe lying in the grass behind Death, the tree, bench and brick hospital wing behind them, the sun low behind the tree. Focus locked on the daisy and Jessie, camera 3 m away; blades of grass in the foreground melt into soft blur. Jessie leans in toward the daisy and points at it with her free hand. Death looks down at it, uncertain.\nSHOT 2 (4-7s) - SHE SMELLS IT - CLOSE-UP, 85mm, 29 degree, at her eye level from slightly in front of her, a slow push on the slider. Focus locked on her face and the daisy, camera 1.2 m away; the sun behind her blooms into soft halation and vertical ovals in the leaves. In order, each step its own beat: she bends to the daisy; her eyes close; she takes one slow deep breath in through her nose; a small satisfied smile; her eyes open and flick frame RIGHT to Death, checking that he is watching.\nSHOT 3 (7-11s) - HE COPIES HER - MEDIUM CLOSE-UP, 85mm, 29 degree, LOW at flower height on the near side, looking slightly up at Death across the soft daisy in the foreground, a slow lateral dolly. Focus starts on the daisy, then racks to his skull as he leans in. A thin warm rim on the edge of his hood and cheekbone; the daisy's petals stay pure white. In order, each step its own beat: Death hesitates; he leans down, stiff and careful, his whole body folding toward the flower; his skull stops a few centimetres above it; his robe shoulders rise once, slowly, with an exaggerated inhale; then he goes completely still. A long held beat: the first thing he has ever smelled. His bony fingers on his knee curl very slightly. Pollen drifts across the backlight.\nSHOT 4 (11-15s) - COME BACK TOMORROW - TWO-SHOT, MEDIUM, 50mm, 47 degree, at their crouched height from a new axis further round on the open-lawn side, a very slow dolly push. Focus on both, camera 2.5 m away; the daisy sits soft in the low foreground between them, the sun flaring warm behind the tree. Death is still bent over the daisy, motionless; a thin warm rim of sun runs along the top of his skull and brow so the skull reads clearly inside the hood, never lost in shadow. Jessie watches him, delighted, then says line 1, bright and simple, as if it is obvious: English: {Come back tomorrow. We'll do another thing.} Death slowly lifts his skull from the flower and turns it a little toward her, frame LEFT. He does not answer. Hold on the two of them crouched in the grass.\nSOUND: <light breeze through the leaves>, <distant birdsong>, <faint hospital air-conditioning hum from the brick wing>, <grass brushing against velvet as Death folds down>, <her soft breathing and one deep sniff>, <his long slow inhale, dry and quiet>, <the IV bag tubing tapping the pole>. No music, no score, no subtitles, no on-screen text.\nSTRICTLY EXCLUDE: no other people; no Death speaking; no jaw or skull animation beyond the written head lift; no scythe in his hands; no beanie removed; no extra flowers picked or held; no second daisy; no readable text anywhere; no repeated camera angle; no crossing the axis; no duplicated characters; no frozen opening frame.",
+    "promptLanguage": "en",
+    "promptSources": [
+      "https://x.com/PJaccetturo/status/2129977593625784754"
+    ],
+    "modelSource": "https://x.com/PJaccetturo/status/2129977577762894143",
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/e8699ee8f350c1c6fdab25bf9c9e248b95ab28b814229f99121dacf0b1373bdd.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/083aa7daeaaf442240c6eeee88be6acf9581eec956427b6d6a8b8fc7dbdad1fd.webp"
+  },
+  {
     "id": "spider-at-the-port",
     "model": "Black Falcon",
     "category": "scifi",
@@ -4586,5 +4960,1339 @@
     "promptSources": [],
     "video": "https://cdn.beatapi.io/prompt-gallery/happywan/a76f968d94dfe6b4b51565adb8b10183146476fc6cb3391b240e9d8afccd081d.mp4",
     "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/14fedb04df78c6e631cf3cc5aeed707469aedd65099497eb2251013ea67ea55e.webp"
+  },
+  {
+    "id": "kael-in-the-dust",
+    "model": "HappyWan",
+    "category": "action",
+    "title": {
+      "en": "Kael in the dust",
+      "zh": "沙尘中的凯尔",
+      "ja": "砂煙の中のカエル"
+    },
+    "summary": {
+      "en": "A lone swordsman crosses the desert as winged creatures close in.",
+      "zh": "剑士穿过荒漠，带翼生物从四面逼近。",
+      "ja": "砂漠を歩く剣士に、翼のある怪物が迫る。"
+    },
+    "platform": "X",
+    "author": "@CharaspowerAI",
+    "sourceUrl": "https://x.com/CharaspowerAI/status/2130009043989397699",
+    "attachment": 1,
+    "publishedAt": "2026-12-07T18:38:24+00:00",
+    "durationSeconds": 45.04,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/e5044e7790c8f3bfb4c118041212634ec06b3a76c948c306360d8348e486fe2d.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/b739726587d8d3decf31d2ee54ee1825a19192675e56229716032c48ed402418.webp"
+  },
+  {
+    "id": "armor-in-the-rubble",
+    "model": "HappyWan",
+    "category": "scifi",
+    "title": {
+      "en": "Armor in the rubble",
+      "zh": "瓦砾中的重甲",
+      "ja": "瓦礫の中の重装甲"
+    },
+    "summary": {
+      "en": "An explosion tears through a stone street and an armored giant steps out of the dust.",
+      "zh": "爆炸掀翻石墙，一个装甲巨人从烟尘里走出来。",
+      "ja": "石造りの通りが爆発し、砂煙から装甲に覆われた巨人が現れる。"
+    },
+    "platform": "X",
+    "author": "@adilinthewild",
+    "sourceUrl": "https://x.com/adilinthewild/status/2129971025416958277",
+    "attachment": 1,
+    "publishedAt": "2026-12-07T16:07:20+00:00",
+    "durationSeconds": 45.04,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/da5bcee1365afff1c1657c7ebca40ef72fc6663348bbe8b3169a8ff9c4f362af.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/e8505d4b0bb5a54f72f591a1dd780a8b1bd3a7b2ef0b909610fd766b802e3a68.webp"
+  },
+  {
+    "id": "rhino-on-the-loose",
+    "model": "HappyWan",
+    "category": "animation",
+    "title": {
+      "en": "Rhino on the loose",
+      "zh": "犀牛闯进街区",
+      "ja": "街に飛び出したサイ"
+    },
+    "summary": {
+      "en": "A charging rhino sends debris through a brightly colored city street.",
+      "zh": "犀牛冲过色彩鲜艳的街区，碎片四处飞散。",
+      "ja": "色鮮やかな街をサイが突進し、あたりに破片が飛び散る。"
+    },
+    "platform": "X",
+    "author": "@liambraus",
+    "sourceUrl": "https://x.com/liambraus/status/2130002568294371779",
+    "attachment": 1,
+    "publishedAt": "2026-12-07T18:12:40+00:00",
+    "durationSeconds": 45.04,
+    "width": 838,
+    "height": 360,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/fd75517000a0318a3bbbd963b2d2dea49288c18f6ab3f27b09ad8ad9d2086587.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/7c5a5c7e6fcb7dcc9a369db33658137ba00a0e167309f3365f0b5fb9c37f1339.webp"
+  },
+  {
+    "id": "on-the-green-lit-mic",
+    "model": "HappyWan",
+    "category": "everyday",
+    "title": {
+      "en": "On the green-lit mic",
+      "zh": "绿光下的麦克风",
+      "ja": "緑の照明とマイク"
+    },
+    "summary": {
+      "en": "A performer in headphones sings into a microphone against a glowing green wall.",
+      "zh": "戴耳机的歌手站在发着绿光的墙前，对着麦克风演唱。",
+      "ja": "ヘッドホンを着けた歌手が、緑に光る壁の前でマイクに向かう。"
+    },
+    "platform": "X",
+    "author": "@varien",
+    "sourceUrl": "https://x.com/varien/status/2130025219825754277",
+    "attachment": 1,
+    "publishedAt": "2026-12-07T19:42:41+00:00",
+    "durationSeconds": 38.88,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/5bec8980405e9083df7ab2b7523815d52a0bd05d9fa33c0011a5f7bd08fe864b.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/0189edee1ea6712a8d1c9cf894954825f2c518ab66da9c4ba86ae62da30c1ea8.webp"
+  },
+  {
+    "id": "shattered-crystal-arena",
+    "model": "HappyWan",
+    "category": "animation",
+    "title": {
+      "en": "Shattered crystal arena",
+      "zh": "碎晶擂台",
+      "ja": "砕ける結晶の闘技場"
+    },
+    "summary": {
+      "en": "Two anime fighters trade blows among angular walls that splinter on impact.",
+      "zh": "两名战士在棱角分明的晶壁间交手，墙体被撞得粉碎。",
+      "ja": "二人の戦士が結晶に囲まれた空間で戦い、壁が衝撃で砕ける。"
+    },
+    "platform": "X",
+    "author": "@_3912657840",
+    "sourceUrl": "https://x.com/_3912657840/status/2129987120593076638",
+    "attachment": 1,
+    "publishedAt": "2026-12-07T17:11:17+00:00",
+    "durationSeconds": 30.04,
+    "width": 960,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/b058dee11d94d2cee007b9b6a8db469e6588e9b7aa9b31400f136e4a5c1839dc.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/1536c0431cce5ca0cf58faa3d0c37f948a985e42f8740df02644161b3db922a4.webp"
+  },
+  {
+    "id": "inside-the-star-factory",
+    "model": "Black Falcon",
+    "category": "visual",
+    "title": {
+      "en": "Inside the star factory",
+      "zh": "走进星星工厂",
+      "ja": "星を作る工場"
+    },
+    "summary": {
+      "en": "Molten light pours between giant gears before a worker steps onto a dark catwalk.",
+      "zh": "熔流般的光穿过巨大齿轮，工人走上昏暗的高架步道。",
+      "ja": "溶けた光が巨大な歯車の間を流れ、作業員が暗い通路を進む。"
+    },
+    "platform": "X",
+    "author": "@sunra_ai",
+    "sourceUrl": "https://x.com/sunra_ai/status/2129886136294060328",
+    "attachment": 1,
+    "publishedAt": "2026-12-07T10:30:00+00:00",
+    "durationSeconds": 45.08,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/2c61bb6a7dc84aabd4a14d5887dc7ded61ea0425d0ce9e506950330543ed5ce8.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/99bb4900f84d832d4c4765585fa3c36d842f9e36d9e5a2f95682cbe7d945883b.webp"
+  },
+  {
+    "id": "crossed-blades-in-bamboo",
+    "model": "HappyWan",
+    "category": "action",
+    "title": {
+      "en": "Crossed blades in bamboo",
+      "zh": "竹林双刀",
+      "ja": "竹林で交わる刃"
+    },
+    "summary": {
+      "en": "Two swordswomen in contrasting robes exchange blows between close-set bamboo trunks.",
+      "zh": "两名衣色一深一浅的剑客在密竹间交锋。",
+      "ja": "濃淡の異なる衣の剣士二人が、密生する竹の間で刃を交える。"
+    },
+    "platform": "X",
+    "author": "@viktorcarterr",
+    "sourceUrl": "https://x.com/viktorcarterr/status/2129969342636843340",
+    "attachment": 1,
+    "publishedAt": "2026-12-07T16:00:38+00:00",
+    "durationSeconds": 45.04,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/aca4a784b7c181bff1a1403000d401cb660cd9ba998dfb4a83c29c75fe15ed9c.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/63ceb48edd72ac3e95b0ecbe7b8c5e92b6e39f42396d9cb983ff729471024388.webp"
+  },
+  {
+    "id": "the-red-scarf-at-the-bus-stop",
+    "model": "HappyWan",
+    "category": "everyday",
+    "title": {
+      "en": "The red scarf at the bus stop",
+      "zh": "公交站的红围巾",
+      "ja": "冬のバス停と赤いスカーフ"
+    },
+    "summary": {
+      "en": "A gust lifts a red scarf from a passenger’s lap. The woman beside her raises a finger.",
+      "zh": "风吹走乘客膝上的红围巾，坐在旁边的年轻女子竖起一根手指。",
+      "ja": "乗客の膝から赤いスカーフが風に飛ばされ、隣の女性が指を一本立てる。"
+    },
+    "platform": "X",
+    "author": "@Takaftxl3",
+    "sourceUrl": "https://x.com/Takaftxl3/status/2130079042770735341",
+    "attachment": 1,
+    "publishedAt": "2026-12-07T23:16:33+00:00",
+    "durationSeconds": 32.04,
+    "width": 720,
+    "height": 1280,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/d3b559c0ad656f99e7cf419faab36f4e6692019d3de37a1ef6d09f3dccd54369.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/7c02b13fb11efc4f209c2acbe29bf715d3fb29f6422395db4142f69af20151b4.webp"
+  },
+  {
+    "id": "lamb-in-a-whiteout",
+    "model": "HappyWan",
+    "category": "everyday",
+    "title": {
+      "en": "Lamb in a whiteout",
+      "zh": "风雪中的羔羊",
+      "ja": "吹雪の中の子羊"
+    },
+    "summary": {
+      "en": "A shepherd gathers a lamb to his chest as the flock moves through the snow.",
+      "zh": "羊群穿过风雪，牧羊人把一只小羊抱到胸前。",
+      "ja": "雪の中を群れが進む。羊飼いが子羊を胸に抱き寄せる。"
+    },
+    "platform": "X",
+    "author": "@angeldot_",
+    "sourceUrl": "https://x.com/angeldot_/status/2129985495585390714",
+    "attachment": 1,
+    "publishedAt": "2026-12-07T17:04:50+00:00",
+    "durationSeconds": 33.04,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/690fcd5d50d28f4911772c553c7724e7f7d77b8556bb2ccc67413ed0d1c2d927.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/b9518dbe595a51d837f9b72bdac9cf4eb6ba5405bb8ee7f6fd9088d96ae2cc77.webp"
+  },
+  {
+    "id": "tea-on-the-moon",
+    "model": "HappyWan",
+    "category": "scifi",
+    "title": {
+      "en": "Tea on the moon",
+      "zh": "月面茶座",
+      "ja": "月面の茶店"
+    },
+    "summary": {
+      "en": "An astronaut discovers a brightly lit Turkish tea shop on the lunar surface.",
+      "zh": "宇航员在月面发现一间亮着灯的土耳其茶馆。",
+      "ja": "月面に降り立った宇宙飛行士が、明かりのついたトルコの茶店を見つける。"
+    },
+    "platform": "X",
+    "author": "@0xpromuroo",
+    "sourceUrl": "https://x.com/0xpromuroo/status/2130012164404789758",
+    "attachment": 1,
+    "publishedAt": "2026-12-07T18:50:48+00:00",
+    "durationSeconds": 45.07,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/7bcfcc5f66b14ff38b618ac7cb71f1cc9fa0e37d5b7accb000e0b338a401a3f0.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/52ce544e0ef4a6c2976e5791dcd3386ac66c80bc85146eaeeca4e648708f1d88.webp"
+  },
+  {
+    "id": "flare-over-the-refinery",
+    "model": "HappyWan",
+    "category": "scifi",
+    "title": {
+      "en": "Flare over the refinery",
+      "zh": "炼油厂上空的闪光",
+      "ja": "製油所を照らす閃光"
+    },
+    "summary": {
+      "en": "A figure in a hard hat watches an immense silhouette rise over refinery towers.",
+      "zh": "戴安全帽的人抬头望去，炼油厂的塔群上方浮现出巨大的身影。",
+      "ja": "ヘルメット姿の人物が見上げると、製油所の塔の向こうに巨大な影が現れる。"
+    },
+    "platform": "X",
+    "author": "@onofumi_AI",
+    "sourceUrl": "https://x.com/onofumi_AI/status/2130095814244757599",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T00:23:12+00:00",
+    "durationSeconds": 45.04,
+    "width": 854,
+    "height": 480,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/ac5cd4057177cba5149981f795ad0c5e186fb7bc2f60c435e0f87107577c8038.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/7722c243e15005d518ba29d4fc477448c377d6a776cf6ca5f5bf6c5d5d5c5196.webp"
+  },
+  {
+    "id": "machines-on-a-neon-street",
+    "model": "HappyWan",
+    "category": "animation",
+    "title": {
+      "en": "Machines on a neon street",
+      "zh": "霓虹街头的机器",
+      "ja": "ネオン街の機械兵"
+    },
+    "summary": {
+      "en": "Robots crowd a wet city street before a bright strike sends sparks across the frame.",
+      "zh": "机器人挤满雨后的街道，一记重击让火花横贯画面。",
+      "ja": "雨にぬれた街をロボットが埋め尽くし、一撃で火花が画面を横切る。"
+    },
+    "platform": "X",
+    "author": "@wakawakkachan",
+    "sourceUrl": "https://x.com/wakawakkachan/status/2130098591549342120",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T00:34:14+00:00",
+    "durationSeconds": 45.04,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/afc971f4d6a208d620ba7f36b96ee96f95852fa92f2a75049751fb1a0e656b67.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/39fe8b794f612b4af20b3ca9318755da4b591fcd2807b2236a2ad5e17cb5138b.webp"
+  },
+  {
+    "id": "the-ink-map",
+    "model": "HappyWan",
+    "category": "animation",
+    "title": {
+      "en": "The ink map",
+      "zh": "墨绘地图",
+      "ja": "インクで描く地図"
+    },
+    "summary": {
+      "en": "A stroke of ink winds through a paper landscape while its maker leans over the map.",
+      "zh": "一笔墨迹沿着纸上的山川延伸，绘图的人俯身看着它前行。",
+      "ja": "インクの線が紙の山河を縫って進み、地図を描く人が身を乗り出す。"
+    },
+    "platform": "X",
+    "author": "@airina_xyz",
+    "sourceUrl": "https://x.com/airina_xyz/status/2130060163768054113",
+    "attachment": 1,
+    "publishedAt": "2026-12-07T22:01:32+00:00",
+    "durationSeconds": 45.07,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/db3a5a4509312a6d71cd8bcda5da90488cfb11965389950c264d8de8c9820f1c.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/85b24a469cfed2d33ad1dd0c7c173590e04ae32a9117aa4f24b67769021ad572.webp"
+  },
+  {
+    "id": "hounds-made-of-thread",
+    "model": "HappyWan",
+    "category": "animation",
+    "title": {
+      "en": "Hounds made of thread",
+      "zh": "丝线猎犬",
+      "ja": "糸でできた猟犬"
+    },
+    "summary": {
+      "en": "Red hounds close in on a scythe wielder on a rain-soaked rooftop.",
+      "zh": "雨中的天台上，红线构成的猎犬逼近手持镰刀的女孩。",
+      "ja": "雨にぬれた屋上で、赤い糸の猟犬が大鎌を持つ少女に迫る。"
+    },
+    "platform": "X",
+    "author": "@noriyang_crypt",
+    "sourceUrl": "https://x.com/noriyang_crypt/status/2130108385014235490",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T01:13:09+00:00",
+    "durationSeconds": 30.06,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/9d12bb06f314f276b40a88633fa8d3c86072bcd60dae2f1ddb23af96a237a0ad.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/cb8d19858f3888738fa9e4cf73197af801936bedb40f78492f68e1fef5ea9476.webp"
+  },
+  {
+    "id": "downhill-in-tandem",
+    "model": "HappyWan",
+    "category": "action",
+    "title": {
+      "en": "Downhill in tandem",
+      "zh": "双人速降",
+      "ja": "二人の峠レース"
+    },
+    "summary": {
+      "en": "Two helmeted skateboarders carve along a winding mountain road and into a tunnel.",
+      "zh": "两名戴头盔的滑手沿山道压弯，冲进隧道。",
+      "ja": "ヘルメットをかぶった二人のスケーターが峠道を下り、トンネルに入る。"
+    },
+    "platform": "X",
+    "author": "@Bianca_AIart_mu",
+    "sourceUrl": "https://x.com/Bianca_AIart_mu/status/2130098784566735110",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T00:35:00+00:00",
+    "durationSeconds": 45.07,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/16354194d8f07fedb1930040bf124820cbb85928c40741abefa819daa537e261.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/bc3e52d7a958883716d496fb6413b74d7dfc52ca849cb339f66a2f4dddb976c0.webp"
+  },
+  {
+    "id": "three-against-doom",
+    "model": "HappyWan",
+    "category": "animation",
+    "title": {
+      "en": "Three against Doom",
+      "zh": "三人对阵毁灭博士",
+      "ja": "三人対ドゥーム"
+    },
+    "summary": {
+      "en": "Three Spider-Men converge as green and violet light floods the ruins.",
+      "zh": "三名蜘蛛侠在废墟中会合，绿色与紫色的光浪随即涌起。",
+      "ja": "廃墟に三人のスパイダーマンが集まり、緑と紫の光が広がる。"
+    },
+    "platform": "X",
+    "author": "@plottwistlab",
+    "sourceUrl": "https://x.com/plottwistlab/status/2130037883503624664",
+    "attachment": 1,
+    "publishedAt": "2026-12-07T20:33:00+00:00",
+    "durationSeconds": 30.07,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/eee44174a098798d4ad4f088af38b1c34ba07895456d2184b317367e7b1965fa.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/9bf0b5813976d00fd14da590489eaafef5127688ccba51be43f94b8d3da4da3b.webp"
+  },
+  {
+    "id": "the-silver-serpent-circle",
+    "model": "HappyWan",
+    "category": "animation",
+    "title": {
+      "en": "The silver serpent circle",
+      "zh": "银蛇与炼成阵",
+      "ja": "銀の大蛇と錬成陣"
+    },
+    "summary": {
+      "en": "A silvery creature circles the workshop while an alchemist traces a glowing ring.",
+      "zh": "银色生物在工坊间盘旋，炼金术师在地面画出发光的圆环。",
+      "ja": "銀色の生き物が工房を巡る中、錬金術師が床に光る円を描く。"
+    },
+    "platform": "X",
+    "author": "@noriyang_crypt",
+    "sourceUrl": "https://x.com/noriyang_crypt/status/2130098353686171785",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T00:33:17+00:00",
+    "durationSeconds": 45.06,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/6489a4ad42c1bfa069afbf3fe337c61526566f3306ef8194ae3e10ed07547aa1.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/6fd036f0ad009121e1acef10531ab5ebf2019bd3c60151822cd29ec6b48ad001.webp"
+  },
+  {
+    "id": "lights-in-the-forest",
+    "model": "HappyWan",
+    "category": "animation",
+    "title": {
+      "en": "Lights in the forest",
+      "zh": "林间引路灯",
+      "ja": "森の光をたどって"
+    },
+    "summary": {
+      "en": "A blonde figure follows points of blue light through a dark, illustrated forest.",
+      "zh": "金发女孩跟随点点蓝光，穿过手绘风格的幽暗森林。",
+      "ja": "金髪の少女が青い光を追って、絵本のような暗い森を歩く。"
+    },
+    "platform": "X",
+    "author": "@kattlatte",
+    "sourceUrl": "https://x.com/kattlatte/status/2130020339149308376",
+    "attachment": 1,
+    "publishedAt": "2026-12-07T19:23:17+00:00",
+    "durationSeconds": 44.73,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/54236d73ecfc0b52575de06f438358dbbf46aa3382fdec83571d56284072430a.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/5ea450720cbffa9c8bb0be790a426c0e40443b4e3a5e06fc1f1563a1ed221cc6.webp"
+  },
+  {
+    "id": "guts-meets-gojo",
+    "model": "HappyWan",
+    "category": "animation",
+    "title": {
+      "en": "Guts meets Gojo",
+      "zh": "格斯遇上五条悟",
+      "ja": "ガッツと五条悟"
+    },
+    "summary": {
+      "en": "Red light silhouettes a greatsword before the shot cuts to a blindfolded opponent.",
+      "zh": "红光勾勒出巨剑的轮廓，镜头转向蒙眼的对手。",
+      "ja": "赤い光が大剣の輪郭を照らし、目隠しをした相手へと画面が切り替わる。"
+    },
+    "platform": "X",
+    "author": "@jboogx_creative",
+    "sourceUrl": "https://x.com/jboogx_creative/status/2129879158838976655",
+    "attachment": 1,
+    "publishedAt": "2026-12-07T10:02:17+00:00",
+    "durationSeconds": 32.75,
+    "width": 1080,
+    "height": 1080,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/3ed5daca53748971bc801c5874f4e3a43481ad4f724865f8a60fcb90896f35b9.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/0812ab1c3a75781cc13566e878ac42ecbf77b9a1f3c71e0a4b34ebca6268e00a.webp"
+  },
+  {
+    "id": "blades-by-the-farmhouse",
+    "model": "HappyWan",
+    "category": "action",
+    "title": {
+      "en": "Blades by the farmhouse",
+      "zh": "农舍旁的刀锋",
+      "ja": "農家の軒先での剣戟"
+    },
+    "summary": {
+      "en": "Two swordsmen clash on muddy ground and carry the duel into a wooden building.",
+      "zh": "两名剑士从泥地上一路打进木屋。",
+      "ja": "ぬかるみで斬り結んだ二人が、木造の建物の中まで戦いを続ける。"
+    },
+    "platform": "X",
+    "author": "@jerrod_lew",
+    "sourceUrl": "https://x.com/jerrod_lew/status/2130014852651610225",
+    "attachment": 1,
+    "publishedAt": "2026-12-07T19:01:29+00:00",
+    "durationSeconds": 45.04,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/f94e26fc298b5fcf0ff445c74b461ba7df4f26b45681dcb8b3e291d49095eb7a.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/2556827a59b3027f1e613eb9a0995a1d3ae7d26348160b56ca74403ee8789ab2.webp"
+  },
+  {
+    "id": "an-ice-age-in-traffic",
+    "model": "Black Falcon",
+    "category": "visual",
+    "title": {
+      "en": "An ice age in traffic",
+      "zh": "街上的冰河时代",
+      "ja": "街を襲う氷河期"
+    },
+    "summary": {
+      "en": "A wall of ice follows a rider down a street lined with snow-covered cars.",
+      "zh": "骑手穿过停满覆雪车辆的街道，一道冰墙在身后逼近。",
+      "ja": "雪をかぶった車の間を走るライダーの背後に、巨大な氷の壁が迫る。"
+    },
+    "platform": "X",
+    "author": "@sunra_ai",
+    "sourceUrl": "https://x.com/sunra_ai/status/2129882359571030401",
+    "attachment": 1,
+    "publishedAt": "2026-12-07T10:15:00+00:00",
+    "durationSeconds": 45.08,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/99f5b9c2d7599583df8c9f70467fafdcb4b1b6dd3dc9c25a68f5db4acb02d025.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/0d83a98f4df682da63b22765b93f6e8e85432d945f56cf2fdeba147593a473ab.webp"
+  },
+  {
+    "id": "the-forest-party",
+    "model": "Black Falcon",
+    "category": "animation",
+    "title": {
+      "en": "The forest party",
+      "zh": "林间冒险小队",
+      "ja": "森の冒険者たち"
+    },
+    "summary": {
+      "en": "An anime party meets beneath enormous trees in a landscape of floating cliffs.",
+      "zh": "动画风格的冒险小队在巨树下会合，远处漂浮着断崖。",
+      "ja": "浮かぶ断崖を遠くに望む森で、冒険者たちが巨木の下に集まる。"
+    },
+    "platform": "X",
+    "author": "@alfariz220",
+    "sourceUrl": "https://x.com/alfariz220/status/2129879860000735396",
+    "attachment": 1,
+    "publishedAt": "2026-12-07T10:05:04+00:00",
+    "durationSeconds": 45.06,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/80a0ee41674614484231680bd92d01bb143ec51ca347d7a64693d7c3825ae12a.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/5b797f0f66708f5201edd66e0215cfcc5ef70eed6e3ff0aa3317729441cb54f4.webp"
+  },
+  {
+    "id": "the-glass-sphere",
+    "model": "HappyWan",
+    "category": "visual",
+    "title": {
+      "en": "The glass sphere",
+      "zh": "冰面上的玻璃球",
+      "ja": "氷上のガラス球"
+    },
+    "summary": {
+      "en": "A woman approaches a transparent sphere that distorts the icy landscape behind it.",
+      "zh": "女子走向冰面上的透明球体，远处的冰原在球中发生扭曲。",
+      "ja": "氷の上で女性が透明な球体に近づく。球の向こうの景色がゆがんで見える。"
+    },
+    "platform": "X",
+    "author": "@TeserDawn",
+    "sourceUrl": "https://x.com/TeserDawn/status/2130030277397557273",
+    "attachment": 1,
+    "publishedAt": "2026-12-07T20:02:46+00:00",
+    "durationSeconds": 30.04,
+    "width": 1080,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/fd5194be57676cf862f1afe8c13ec4e2941753e20e540b4733eb80a31fac7c90.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/467dcea81dc5b27695af9426cb3dbdc6d9926a94268b18f41f2b1a556e2ba62e.webp"
+  },
+  {
+    "id": "metal-through-the-high-rises",
+    "model": "HappyWan",
+    "category": "scifi",
+    "title": {
+      "en": "Metal through the high-rises",
+      "zh": "穿过楼群的钢铁巨人",
+      "ja": "ビル街の鋼鉄の巨体"
+    },
+    "summary": {
+      "en": "The camera closes in on a huge machine crashing between high-rise buildings.",
+      "zh": "镜头贴近在高楼间冲撞的巨型机器。",
+      "ja": "高層ビルの間に突っ込む巨大な機械に、カメラが肉薄する。"
+    },
+    "platform": "X",
+    "author": "@SamyazaSpeaks",
+    "sourceUrl": "https://x.com/SamyazaSpeaks/status/2130090045533192676",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T00:00:16+00:00",
+    "durationSeconds": 30.04,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/daa1e198a80175d0263253270ac068bffa58e727066267ced6302de6dea59141.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/5038072847846ff38397330bbc648ce7c3a752fbfd00bc4b3ce8937ecb95c825.webp"
+  },
+  {
+    "id": "the-snow-courtyard-duel",
+    "model": "HappyWan",
+    "category": "action",
+    "title": {
+      "en": "The snow courtyard duel",
+      "zh": "雪院决斗",
+      "ja": "雪の中庭の決闘"
+    },
+    "summary": {
+      "en": "Two fighters face each other in a snow-covered courtyard before a watching crowd.",
+      "zh": "积雪覆盖的庭院里，两位武士在众人注视下交手。",
+      "ja": "観衆に囲まれた雪の中庭で、二人の剣士が向かい合う。"
+    },
+    "platform": "X",
+    "author": "@aripratama293",
+    "sourceUrl": "https://x.com/aripratama293/status/2130091083812237582",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T00:04:24+00:00",
+    "durationSeconds": 39.57,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/7bbe69b914a27b0a2ddc89091de4df2866f1a507532565bceba7483d45fef5fb.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/b282aad9981ed3ad2e8397ffb72ba27089f8569e77795119ce2590878d529f52.webp"
+  },
+  {
+    "id": "cello-in-the-rising-rain",
+    "model": "HappyWan",
+    "category": "visual",
+    "title": {
+      "en": "Cello in the rising rain",
+      "zh": "大提琴与逆行的雨",
+      "ja": "逆さに降る雨とチェロ"
+    },
+    "summary": {
+      "en": "A cellist bows on a city rooftop as raindrops start moving upward.",
+      "zh": "大提琴手在楼顶拉动琴弓，雨滴开始向上飘。",
+      "ja": "ビルの屋上でチェリストが弓を引くと、雨粒が空へ昇り始める。"
+    },
+    "platform": "X",
+    "author": "@WolfRiccardo",
+    "sourceUrl": "https://x.com/WolfRiccardo/status/2130075399732310283",
+    "attachment": 1,
+    "publishedAt": "2026-12-07T23:02:04+00:00",
+    "durationSeconds": 30.05,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/739bc539e041a5dd36820f2dae10596d40d88fe18aa802bb5858e051381a99b6.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/28b3ae20e2de60141d90eb1ecdbc7e147bb5e135f6fbd36c8c3a420da7aebfcf.webp"
+  },
+  {
+    "id": "peach-soda",
+    "model": "HappyWan",
+    "category": "everyday",
+    "title": {
+      "en": "Peach Soda",
+      "zh": "蜜桃苏打",
+      "ja": "ピーチソーダ"
+    },
+    "summary": {
+      "en": "A pastel pop number cuts between a singer, cherries and a sparkling glass of soda.",
+      "zh": "粉彩色的流行乐短片在歌手、樱桃和冒泡的汽水之间切换。",
+      "ja": "パステルカラーのポップソングに合わせ、歌手、サクランボ、泡立つソーダが映る。"
+    },
+    "platform": "X",
+    "author": "@oden_ai_ai",
+    "sourceUrl": "https://x.com/oden_ai_ai/status/2130109638641349074",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T01:18:08+00:00",
+    "durationSeconds": 30.04,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/1ba1f0e00ff9782f74ae8aff99f47bb1e2e4e73543bdf3e913a5f3cdea8ab86d.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/e8d8ef4a3ad3dfca1f635ac5807431782a0ff89ed224a8e80b4331e62563ae4b.webp"
+  },
+  {
+    "id": "the-elf-at-the-arm-wrestling-table",
+    "model": "HappyWan",
+    "category": "animation",
+    "title": {
+      "en": "The elf at the arm-wrestling table",
+      "zh": "精灵的掰手腕比赛",
+      "ja": "エルフの腕相撲"
+    },
+    "summary": {
+      "en": "An elf and a brawny rival clasp hands across a tavern table.",
+      "zh": "精灵和壮实的对手隔着酒馆木桌握紧双手，准备较力。",
+      "ja": "酒場のテーブル越しにエルフと大男が手を組み、腕相撲を始める。"
+    },
+    "platform": "X",
+    "author": "@RyuPixelAi",
+    "sourceUrl": "https://x.com/RyuPixelAi/status/2130078290484293974",
+    "attachment": 1,
+    "publishedAt": "2026-12-07T23:13:34+00:00",
+    "durationSeconds": 30.0,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/54c810812b60a9553afa4c9cd0fa310b797d97835996ec464214973e83434ed4.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/521b110ff28b9e8055fd1acb82af601b49b412bc955946ef853465a1b468780d.webp"
+  },
+  {
+    "id": "a-day-out-in-the-city",
+    "model": "HappyWan",
+    "category": "everyday",
+    "title": {
+      "en": "A day out in the city",
+      "zh": "街头假日手记",
+      "ja": "街歩きの休日"
+    },
+    "summary": {
+      "en": "A selfie-style vlog follows a woman through shopping streets and cafés.",
+      "zh": "自拍视角跟随一名女子逛街、喝咖啡，记录她的一天。",
+      "ja": "自撮り風の映像で、買い物やカフェを楽しむ女性の休日を追う。"
+    },
+    "platform": "X",
+    "author": "@iX00AI",
+    "sourceUrl": "https://x.com/iX00AI/status/2130106167032779131",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T01:04:20+00:00",
+    "durationSeconds": 45.04,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/6e72c54c3d24a62c5a3f8ea3d3629e09793a1b61effb24bfea5a7d28dcd69611.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/3ae61f0df8632d253810f8dcc0e7e4ee9b1d7b7bea529733f6298e44fb3090a1.webp"
+  },
+  {
+    "id": "lessons-in-the-courtyard",
+    "model": "HappyWan",
+    "category": "everyday",
+    "title": {
+      "en": "Lessons in the courtyard",
+      "zh": "院子里的武术课",
+      "ja": "中庭での稽古"
+    },
+    "summary": {
+      "en": "A childhood film memory becomes a sequence of youngsters practicing moves in a courtyard.",
+      "zh": "作者把童年电影的记忆拍成一段孩子们在庭院练功的场景。",
+      "ja": "作者の子供時代の映画の記憶をもとに、中庭で技を練習する少年たちを描く。"
+    },
+    "platform": "X",
+    "author": "@manushak17",
+    "sourceUrl": "https://x.com/manushak17/status/2130109102537748724",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T01:16:00+00:00",
+    "durationSeconds": 31.05,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/e31a17f9f9a22b3c2d6b9a3cc4cfafecf2500f1a96b7f81296727c69c122ffc8.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/a381a0df3bc1076247c90b1301d4302b7e1ed534c37bb79060fec49bee3d5556.webp"
+  },
+  {
+    "id": "supper-by-the-lagoon",
+    "model": "HappyWan",
+    "category": "everyday",
+    "title": {
+      "en": "Supper by the lagoon",
+      "zh": "潟湖边的晚餐",
+      "ja": "ラグーンの夕食"
+    },
+    "summary": {
+      "en": "A chef tosses vegetables and rice in a hot pan against a sunlit lagoon.",
+      "zh": "潟湖被夕阳照亮，厨师在热锅中翻炒蔬菜与米饭。",
+      "ja": "夕日の差すラグーンを背に、料理人が熱い鍋で野菜と米をあおる。"
+    },
+    "platform": "X",
+    "author": "@Bianca_AIart_mu",
+    "sourceUrl": "https://x.com/Bianca_AIart_mu/status/2130116449067024645",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T01:45:11+00:00",
+    "durationSeconds": 45.07,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/3737b96561af4424e898052baf9abbbde7b251f2ce7845a35f4bbb932777ff9a.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/5e0222b6131b5f0a8c8cbe6944dbb4d21e97e8887b34dfa71eac223736503554.webp"
+  },
+  {
+    "id": "the-puppeteers-threads",
+    "model": "HappyWan",
+    "category": "animation",
+    "title": {
+      "en": "The puppeteer’s threads",
+      "zh": "傀儡师的丝线",
+      "ja": "人形遣いの糸"
+    },
+    "summary": {
+      "en": "A seated woman lifts a red thread while men in suits are pulled into the air.",
+      "zh": "坐着的女子提起红线，身穿西装的男人被牵到半空。",
+      "ja": "椅子に座った女性が赤い糸を持ち上げると、スーツ姿の男たちが宙に浮く。"
+    },
+    "platform": "X",
+    "author": "@neonnights11_11",
+    "sourceUrl": "https://x.com/neonnights11_11/status/2130101835415617916",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T00:47:07+00:00",
+    "durationSeconds": 30.07,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/e1dbdb9f07c461d87e306ed78d4526bd382175b809882c1de384c20376d40bfb.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/bb053a66e26e3915a9001fee38e1f07ca0c9dd1de7e6178fc9eb2b8308689ed5.webp"
+  },
+  {
+    "id": "beneath-the-big-top",
+    "model": "HappyWan",
+    "category": "visual",
+    "title": {
+      "en": "Beneath the big top",
+      "zh": "马戏棚顶之下",
+      "ja": "サーカスの大天幕"
+    },
+    "summary": {
+      "en": "An acrobat swings through hanging hoops high above the circus ring.",
+      "zh": "杂技演员在高悬的圆环间摆荡，脚下是马戏场。",
+      "ja": "曲芸師がリングのはるか上で、つり下げられた輪の間を渡る。"
+    },
+    "platform": "X",
+    "author": "@MO_IAI",
+    "sourceUrl": "https://x.com/MO_IAI/status/2130116245668393226",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T01:44:23+00:00",
+    "durationSeconds": 45.07,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/7a65f9c66e371a2c60b8370f97c7ccc4dd44cfef03d5f0050e88771dd9225a3e.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/bb5266d52a50be434ccff94a7deac071b8b9dafbb03d652978c98505578ec95d.webp"
+  },
+  {
+    "id": "fire-at-the-frozen-front",
+    "model": "HappyWan",
+    "category": "action",
+    "title": {
+      "en": "Fire at the frozen front",
+      "zh": "冰原上的火阵",
+      "ja": "凍てつく戦線の炎"
+    },
+    "summary": {
+      "en": "A line of soldiers faces a fiery charge across a snow-covered battlefield.",
+      "zh": "士兵在雪原上列阵，迎向裹着火光的冲锋。",
+      "ja": "雪に覆われた戦場で、隊列を組んだ兵士たちに炎をまとった突撃が迫る。"
+    },
+    "platform": "X",
+    "author": "@musitsune",
+    "sourceUrl": "https://x.com/musitsune/status/2130115142407066064",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T01:40:00+00:00",
+    "durationSeconds": 45.04,
+    "width": 854,
+    "height": 480,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/1021056ad7e2a4e570a597ac513efdcad9d6d8a84591648530aaa7a5504e4fd4.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/a46e9f33174313f67c8f6e7fb8ea850412bc8d53f5e803cf668a93304768dffa.webp"
+  },
+  {
+    "id": "christmas-above-the-clouds",
+    "model": "HappyWan",
+    "category": "visual",
+    "title": {
+      "en": "Christmas above the clouds",
+      "zh": "云海上的圣诞树",
+      "ja": "雲の上のクリスマス"
+    },
+    "summary": {
+      "en": "A decorated tree rises over a snowy garden of roses and stone steps.",
+      "zh": "装饰一新的圣诞树高过玫瑰园与覆雪的石阶。",
+      "ja": "雪をかぶった石段とバラの庭の向こうに、飾りをつけたクリスマスツリーがそびえる。"
+    },
+    "platform": "X",
+    "author": "@Reina_Bunny_ai",
+    "sourceUrl": "https://x.com/Reina_Bunny_ai/status/2130117004501864462",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T01:47:24+00:00",
+    "durationSeconds": 45.04,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/a192eb0e222910943d57b9aef2b30ee71ae10a338d076dd1aec8947966642922.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/044c9dd8d4226a02caa439113223cd6f7ca4eb59d3a304df676e19cbecb7c1b0.webp"
+  },
+  {
+    "id": "fried-chicken-ambush",
+    "model": "HappyWan",
+    "category": "animation",
+    "title": {
+      "en": "Fried chicken ambush",
+      "zh": "炸鸡突袭",
+      "ja": "急襲フライドチキン"
+    },
+    "summary": {
+      "en": "A rooster fills the vertical frame as an ordinary street erupts in a flash.",
+      "zh": "公鸡的脸占满竖屏，身后的街道突然闪起强光。",
+      "ja": "雄鶏の顔が縦長の画面いっぱいに映り、街路に突然まばゆい光が走る。"
+    },
+    "platform": "X",
+    "author": "@Kashiko_AIart",
+    "sourceUrl": "https://x.com/Kashiko_AIart/status/2130120177320906804",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T02:00:00+00:00",
+    "durationSeconds": 45.06,
+    "width": 720,
+    "height": 1280,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/8da444d2568f5067ccc658d1c1bfc922557614651d0181d55fa1c44c14d26db7.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/161be3a7b2af90ba9fe3338ef8c021f89709c55c539c56364fd261c5e81e780c.webp"
+  },
+  {
+    "id": "the-runaway-clockwork-horse",
+    "model": "HappyWan",
+    "category": "animation",
+    "title": {
+      "en": "The runaway clockwork horse",
+      "zh": "失控的发条木马",
+      "ja": "暴走するぜんまいの木馬"
+    },
+    "summary": {
+      "en": "A girl leaves her cocoa behind to catch a mechanical horse at a Christmas market.",
+      "zh": "女孩放下热可可，追赶在圣诞市集里失控的机械木马。",
+      "ja": "少女がココアを置き、クリスマスマーケットを駆け抜ける機械の木馬を追う。"
+    },
+    "platform": "X",
+    "author": "@szounft",
+    "sourceUrl": "https://x.com/szounft/status/2130117490848190873",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T01:49:20+00:00",
+    "durationSeconds": 30.04,
+    "width": 854,
+    "height": 480,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/572e799f5127b7db604d0e5602f8af7123c85158b042c5501df5ccbab6317a1d.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/63462dac12ee4e754cf2f2f96094284f54f6d81aca3b33e7389daf213aadd1ed.webp"
+  },
+  {
+    "id": "a-ball-of-red-yarn",
+    "model": "HappyWan",
+    "category": "animation",
+    "title": {
+      "en": "A ball of red yarn",
+      "zh": "一团红毛线",
+      "ja": "赤い毛糸玉"
+    },
+    "summary": {
+      "en": "A striped kitten bats at a ball of yarn and winds up wearing it.",
+      "zh": "虎斑小猫拨弄着毛线球，最后把红线缠成了自己的毛衣。",
+      "ja": "しま模様の子猫が毛糸玉にじゃれつき、いつの間にか赤いセーター姿になる。"
+    },
+    "platform": "X",
+    "author": "@whorange__",
+    "sourceUrl": "https://x.com/whorange__/status/2130116400949723591",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T01:45:00+00:00",
+    "durationSeconds": 30.16,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/3f1fae848e865a7280ccfc9792771ab775269d171433774f2d637c6bcba7dcb1.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/b8d01c8de93fe082f7e2bdaa72833444b0a5a3847f66cc1ea0d805d4ff6c0d4a.webp"
+  },
+  {
+    "id": "tokyo-folds-at-the-crossing",
+    "model": "HappyWan",
+    "category": "animation",
+    "title": {
+      "en": "Tokyo folds at the crossing",
+      "zh": "折叠的东京路口",
+      "ja": "折れ曲がる東京の交差点"
+    },
+    "summary": {
+      "en": "A schoolgirl crosses a Tokyo street just as the road tilts upright.",
+      "zh": "女孩正穿过东京街头的人行横道，整条街突然向上折起。",
+      "ja": "少女が東京の横断歩道を渡ると、通り全体が垂直に折れ曲がる。"
+    },
+    "platform": "X",
+    "author": "@IwayanLeonardo",
+    "sourceUrl": "https://x.com/IwayanLeonardo/status/2130115774882934828",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T01:42:31+00:00",
+    "durationSeconds": 45.07,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/b579668bc91ac06f2b3259ed669abd1dca069bfce792d1604573b8a88e368c99.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/48dd7b17d62dc800ae9b9184b79e6996b71ec964739ea0c0a5cc7b40710d9770.webp"
+  },
+  {
+    "id": "mayhem-at-reception",
+    "model": "HappyWan",
+    "category": "action",
+    "title": {
+      "en": "Mayhem at reception",
+      "zh": "酒店前台大混乱",
+      "ja": "ホテルのフロントで大騒動"
+    },
+    "summary": {
+      "en": "A tiny visitor races across a polished hotel lobby in search of a room key.",
+      "zh": "小小的客人穿过地面锃亮的酒店大堂，只为找一把房间钥匙。",
+      "ja": "部屋の鍵を探す小さな客が、床の光るホテルのロビーを走り回る。"
+    },
+    "platform": "X",
+    "author": "@Ankit_patel211",
+    "sourceUrl": "https://x.com/Ankit_patel211/status/2130120877731971083",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T02:02:47+00:00",
+    "durationSeconds": 35.06,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/a4568243a622c42d24f2e3ea93800e963d7b86744b7d1d14fff8e0616c8e8046.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/ef46426b92c3f10a3f5e1a02fece583f83763e08eb03851c2e346379f2c57803.webp"
+  },
+  {
+    "id": "ribbon-in-the-night-fog",
+    "model": "HappyWan",
+    "category": "everyday",
+    "title": {
+      "en": "Ribbon in the night fog",
+      "zh": "夜雾中的缎带",
+      "ja": "夜霧のリボン"
+    },
+    "summary": {
+      "en": "Two hosts introduce a singer on a stage framed by golden trees and mist.",
+      "zh": "两位主持人介绍歌手登场，金色树影与薄雾围绕着舞台。",
+      "ja": "二人の司会者が歌手を紹介し、金色の木と霧に包まれたステージに明かりが灯る。"
+    },
+    "platform": "X",
+    "author": "@oden_ai_ai",
+    "sourceUrl": "https://x.com/oden_ai_ai/status/2130118512962355282",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T01:53:23+00:00",
+    "durationSeconds": 30.07,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/a52add152a63384f9c1b95d3559595f7c0d677b765d37839aabe6866e5e623e7.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/1691bb43582c92e43a25b56f68e87310ee6e5c156cc41c2929cd53369bd61be8.webp"
+  },
+  {
+    "id": "the-witch-and-the-spellbook",
+    "model": "HappyWan",
+    "category": "animation",
+    "title": {
+      "en": "The witch and the spellbook",
+      "zh": "女巫与闹脾气的魔法书",
+      "ja": "魔女と気難しい魔法書"
+    },
+    "summary": {
+      "en": "A young witch argues with a flying book amid the roots of an enormous tree.",
+      "zh": "年轻女巫站在巨树的根系间，与一本会飞的书争执。",
+      "ja": "巨大な木の根の間で、若い魔女が宙に浮く本と言い争う。"
+    },
+    "platform": "X",
+    "author": "@VirgowatiShema",
+    "sourceUrl": "https://x.com/VirgowatiShema/status/2130117580505616803",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T01:49:41+00:00",
+    "durationSeconds": 37.15,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/b2d498202f40b9f00eeacf8498b76f43d3722c6ad329ef24af7fdbbed1735c24.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/5a8f9c408fa9adfd2e5241d1bfab8f029ced8a71af0ca8d3c618921dff954601.webp"
+  },
+  {
+    "id": "an-airship-in-the-storm",
+    "model": "HappyWan",
+    "category": "scifi",
+    "title": {
+      "en": "An airship in the storm",
+      "zh": "暴风雪中的飞艇",
+      "ja": "吹雪の飛行船"
+    },
+    "summary": {
+      "en": "An old engineer watches a younger climber take the rope to a stricken airship.",
+      "zh": "老技师看着年轻人接过绳索，爬向暴风雪中的飞艇。",
+      "ja": "老技師からロープを受け取った若者が、吹雪に流される飛行船へと登る。"
+    },
+    "platform": "X",
+    "author": "@szounft",
+    "sourceUrl": "https://x.com/szounft/status/2130117117458710728",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T01:47:51+00:00",
+    "durationSeconds": 30.04,
+    "width": 854,
+    "height": 480,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/f4fec91b86edf3bdbda5b60f380281a5174901ccdbe4911b7649cf67736803df.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/aff00e8d6c8f84446fbc88e03814f458a495c101bfb10887dd0409b4bf028f05.webp"
+  },
+  {
+    "id": "horn-for-the-northern-lights",
+    "model": "HappyWan",
+    "category": "animation",
+    "title": {
+      "en": "Horn for the northern lights",
+      "zh": "唤回极光的号角",
+      "ja": "オーロラを呼ぶホルン"
+    },
+    "summary": {
+      "en": "A horn player climbs above a dark northern village as green light returns to the sky.",
+      "zh": "号手登上北方村庄的高处，绿色的极光重新出现在夜空。",
+      "ja": "北の村を見下ろす高台で少女がホルンを吹き、夜空に緑の光が戻る。"
+    },
+    "platform": "X",
+    "author": "@szounft",
+    "sourceUrl": "https://x.com/szounft/status/2130116122234306854",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T01:43:53+00:00",
+    "durationSeconds": 30.04,
+    "width": 854,
+    "height": 480,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/a8b99a0fd49e514ef44204a6392685b421f5bb1ad7760e14a1101913d5adbc4a.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/660aa7d965201d7b62d7a4962126be81fc6debed7420ca352a09b315a0878ee4.webp"
+  },
+  {
+    "id": "the-apprentices-first-swing",
+    "model": "HappyWan",
+    "category": "animation",
+    "title": {
+      "en": "The apprentice’s first swing",
+      "zh": "学徒的第一刀",
+      "ja": "弟子の最初の一振り"
+    },
+    "summary": {
+      "en": "A boy takes a practice swing at a straw target. The cut reaches a distant mountain.",
+      "zh": "男孩对着草靶挥出练习的一刀，刀痕一直延伸到远处的山峰。",
+      "ja": "少年がわらの標的に向かって刀を振ると、遠くの山まで切れ目が走る。"
+    },
+    "platform": "X",
+    "author": "@TechTalkNAVI",
+    "sourceUrl": "https://x.com/TechTalkNAVI/status/2130120175433515274",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T02:00:00+00:00",
+    "durationSeconds": 45.04,
+    "width": 854,
+    "height": 480,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/877a38423a74d54cd138e260a929e85e31156e235ee41fb1d5b1eb9fc744e0ee.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/19784a0fb7bd2c159d06a12e0f2d4199b1901d13b6fbb38dc41af0cc87232033.webp"
+  },
+  {
+    "id": "lanterns-at-the-night-market",
+    "model": "HappyWan",
+    "category": "everyday",
+    "title": {
+      "en": "Lanterns at the night market",
+      "zh": "夜市里的天灯",
+      "ja": "夜市のランタン"
+    },
+    "summary": {
+      "en": "A woman carries a paper lantern through a market glowing with red lights.",
+      "zh": "女子提着纸灯，走过被一排排红灯笼照亮的夜市。",
+      "ja": "女性が紙のランタンを手に、赤い灯りが並ぶ夜市を進む。"
+    },
+    "platform": "X",
+    "author": "@SOUTSULab",
+    "sourceUrl": "https://x.com/SOUTSULab/status/2130120680318628324",
+    "attachment": 1,
+    "publishedAt": "2026-12-08T02:02:00+00:00",
+    "durationSeconds": 32.04,
+    "width": 1280,
+    "height": 720,
+    "hasAudio": true,
+    "prompt": "",
+    "promptLanguage": null,
+    "promptSources": [],
+    "video": "https://cdn.beatapi.io/prompt-gallery/happywan/3b21f583208147bdeeead53dd4a014a2b22a7dc5aeb29d88f29bffa13cb73b2c.mp4",
+    "poster": "https://cdn.beatapi.io/prompt-gallery/happywan/2a1f8b896c81ec6a439f984e9a70becf9afc0820cd7360a1180287cded9983a7.webp"
   }
 ]

@@ -54,7 +54,9 @@ for(const [lang,file] of Object.entries(filenames)){
   assert.deepEqual(watchLinks,cases.map(item=>page.href+utm+'#'+item.id));
   const targets = [...raw.matchAll(/<td[^>]*><a href="([^"]+)">/g)].map(match => match[1]);
   assert.deepEqual(targets, cases.map(item => page.href + utm + '#' + item.id));
-  assert.ok(raw.indexOf('**[') < raw.indexOf('Coming Soon'), 'Gallery CTA must appear above the status note');
+  const galleryCta = raw.indexOf(lang === 'zh' ? '**[前往 BeatAPI 观看' : '**[Watch all ');
+  const modelCta = raw.indexOf('**[HappyWan API](');
+  assert.ok(galleryCta >= 0 && modelCta > galleryCta, 'Gallery CTA must appear above the live model API link');
   assert.deepEqual(Array.from(raw.matchAll(/<img width="100%" src="([^"]+)"/g),m=>m[1]),[gallery.hero,...cases.map(c=>c.poster)]);
 }
 const queue=[...urls];

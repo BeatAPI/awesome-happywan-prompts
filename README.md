@@ -1,18 +1,18 @@
 <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/e02a662a7e08a7bf39f3dc441401bef6576f7347565c3ecfd4f646e151fd68c0.webp" alt="Awesome HappyWan / Black Falcon Prompts — BeatAPI video gallery"></a>
 
-# HappyWan / Black Falcon prompts and 150+ video examples
+# HappyWan / Black Falcon prompts and 200+ video examples
 
-**[Watch all 150+ videos on BeatAPI →](https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)**
+**[Watch all 200+ videos on BeatAPI →](https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)**
 
 [English](README.md) · [简体中文](README.zh-CN.md)
 
-Black Falcon appeared anonymously in Higgsfield Arena. A reported frontend mapping to `VIDEO_WAN_40` led observers to link it to Alibaba’s Wan and HappyHorse teams and the names **HappyWan**, **Happy Wan** and **Wan 4.0**. Alibaba has yet to confirm that identification. [Arena](https://higgsfield.ai/arena) · [Mapping report](https://x.com/aitrackerbot/status/2128994421127393520)
+Higgsfield introduced HappyWan under the anonymous Black Falcon label in its Arena. Alibaba released the model as **HappyWan**. **Wan 4.0** is a community name. [Higgsfield](https://x.com/higgsfield/status/2129964158141775933) · [Arena](https://higgsfield.ai/arena)
 
-**[HappyWan API · Coming Soon](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** — On December 7, 2026, HappyWan was absent from BeatAPI’s pricing catalog. One BeatAPI key works with the following listed video models. [Seedance 2.5](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [Seedance 2.5 Flash](https://beatapi.io/seedance-2.5-flash-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [MAGI-2](https://beatapi.io/magi-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [Wan 3.0](https://beatapi.io/wan-3-0-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [Live gateway rates](https://api.beatapi.io/v1/pricing)
+**[HappyWan API](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** — Use model ID `happywan` on BeatAPI for 480p, 720p and 1080p video. See the API page for a request example or check the current rates. [Live gateway rates](https://api.beatapi.io/v1/pricing)
 
 ## Watch the clips
 
-Explore 150+ source-verified clips, including creator tests on Renoise, Topview and Higgsfield Arena. Each card links the original post. Public prompts appear first and keep the author’s wording.
+Explore 200+ source-verified clips, including creator tests on Renoise, Topview and Higgsfield Arena. Each card links the original post. Public prompts appear first and keep the author’s wording.
 
 <table>
 <tr>
@@ -58,6 +58,26 @@ Explore 150+ source-verified clips, including creator tests on Renoise, Topview 
 <tr>
 <td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#alpine-ski-run"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/0c7f492306c77435ae61aff9ead05478b68fa2a43f9abf1ca373ec5e7b569506.webp" alt="Four references for an alpine ski run"></a><br><strong>Four references for an alpine ski run</strong><br><sub>Black Falcon · Action · 45.06 s · Audio</sub><br>The creator used four stills for a 45-second ski sequence that moves from an open slope to blue ice.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#alpine-ski-run">Watch on BeatAPI →</a> · <a href="https://x.com/wquguru/status/2129784212362264751">@wquguru · X ↗</a><br><sub>2026-12-07 UTC</sub><br><a href="#prompt-alpine-ski-run">Read &amp; copy prompt</a></td>
 <td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cast-interview"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/b126810a967a9064e7d71fca637a105a9ca6b79bdf692c299c3438b607b48123.webp" alt="A film cast answers the interviewer"></a><br><strong>A film cast answers the interviewer</strong><br><sub>Black Falcon · Everyday life · 47.55 s · Audio</sub><br>Two performers sit facing an off-camera interviewer. The creator edited the generated sequence into a TV segment.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cast-interview">Watch on BeatAPI →</a> · <a href="https://x.com/pan_dot_hironi3/status/2129489337427567012">@pan_dot_hironi3 · X ↗</a><br><sub>2026-12-06 UTC</sub><br><a href="#prompt-cast-interview">Read &amp; copy prompt</a></td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#giants-on-the-canal"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/74420fa6d10e2f9d4dba47a24516b4f2c6435396d9a14b63a334e8fee5102c6c.webp" alt="Giants on the canal"></a><br><strong>Giants on the canal</strong><br><sub>HappyWan · Science fiction · 45.08 s · Audio</sub><br>From the far bank, a red mech and a horned creature tower over the waterfront offices.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#giants-on-the-canal">Watch on BeatAPI →</a> · <a href="https://x.com/mi7_crypto/status/2130094570792997361">@mi7_crypto · X ↗</a><br><sub>2026-12-08 UTC</sub><br><a href="#prompt-giants-on-the-canal">Read &amp; copy prompt</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#maternity-cover"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/eb8f4c5db16390aeab88bffebd77266e933049ae2483d9b0ec2215696d374504.webp" alt="Maternity cover"></a><br><strong>Maternity cover</strong><br><sub>HappyWan · Everyday life · 45.04 s · Audio</sub><br>A police interview turns into a deadpan exchange across a bare metal table.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#maternity-cover">Watch on BeatAPI →</a> · <a href="https://x.com/TheRogueA1/status/2130048131639488541">@TheRogueA1 · X ↗</a><br><sub>2026-12-07 UTC</sub><br><a href="#prompt-maternity-cover">Read &amp; copy prompt</a></td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#beatbox-in-the-spray"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/eaacd146d90b95f3f4895c2293cf7bea3a002e8bf484810484a522427c8f9f90.webp" alt="Beatbox in the spray"></a><br><strong>Beatbox in the spray</strong><br><sub>HappyWan · Visual effects · 31.07 s · Audio</sub><br>Close-ups of the vocalist cut to a dancer moving through bursts of water.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#beatbox-in-the-spray">Watch on BeatAPI →</a> · <a href="https://x.com/minmin_4410/status/2130105660063060086">@minmin_4410 · X ↗</a><br><sub>2026-12-08 UTC</sub><br><a href="#prompt-beatbox-in-the-spray">Read &amp; copy prompt</a></td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-perfect-delivery"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/3119538aa8be30101e7a0ba93e4485bf7afd8de10ed037288963fe7809284be3.webp" alt="The perfect delivery"></a><br><strong>The perfect delivery</strong><br><sub>HappyWan · Everyday life · 45.04 s · Audio</sub><br>A wide-brimmed hat, sculpted hedges and a handbag anchor this fashion film.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-perfect-delivery">Watch on BeatAPI →</a> · <a href="https://x.com/bmx_ai13/status/2130108955171172435">@bmx_ai13 · X ↗</a><br><sub>2026-12-08 UTC</sub><br><a href="#prompt-the-perfect-delivery">Read &amp; copy prompt</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#sword-dance-at-kiyomizu"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/0c8362ac539bc46c8efa1f5c5ed68d100b561839c38b0bd4c8c988771f7185f8.webp" alt="Sword dance at Kiyomizu"></a><br><strong>Sword dance at Kiyomizu</strong><br><sub>HappyWan · Action · 45.08 s · Audio</sub><br>Two figures meet with blades on a rain-lashed wooden temple stage.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#sword-dance-at-kiyomizu">Watch on BeatAPI →</a> · <a href="https://x.com/mi7_crypto/status/2130121079175934252">@mi7_crypto · X ↗</a><br><sub>2026-12-08 UTC</sub><br><a href="#prompt-sword-dance-at-kiyomizu">Read &amp; copy prompt</a></td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-red-paper-boat"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/adc98dfcdd93845e3d1db75f9a0c9430fbb2319898ad4136666dbdeb27906a35.webp" alt="A red paper boat"></a><br><strong>A red paper boat</strong><br><sub>HappyWan · Everyday life · 45.04 s · Audio</sub><br>The camera follows a paper boat downstream through a market after a downpour.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-red-paper-boat">Watch on BeatAPI →</a> · <a href="https://x.com/morphedai/status/2129986368831197639">@morphedai · X ↗</a><br><sub>2026-12-07 UTC</sub><br><a href="#prompt-a-red-paper-boat">Read &amp; copy prompt</a></td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#gym-mirror-side-bends"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/71de729253cde993fa978927baf089c09de745ce734c831e17d289c955ee7401.webp" alt="Gym mirror side bends"></a><br><strong>Gym mirror side bends</strong><br><sub>HappyWan · Everyday life · 10.03 s · Audio</sub><br>A vertical gym clip cuts from an athlete’s pose to a dumbbell side bend.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#gym-mirror-side-bends">Watch on BeatAPI →</a> · <a href="https://x.com/simonecanciello/status/2129991220868813283">@simonecanciello · X ↗</a><br><sub>2026-12-07 UTC</sub><br><a href="#prompt-gym-mirror-side-bends">Read &amp; copy prompt</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#jogging-past-the-brownstones"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/46f40a09f1f9db636dc2e5c3ff5e1b52af265c68cca7aff1646ff3d63697d703.webp" alt="Jogging past the brownstones"></a><br><strong>Jogging past the brownstones</strong><br><sub>HappyWan · Everyday life · 24.43 s · Audio</sub><br>A runner speaks toward the camera as parked cars and brick homes slide by.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#jogging-past-the-brownstones">Watch on BeatAPI →</a> · <a href="https://x.com/Timmysofine/status/2130077632926548439">@Timmysofine · X ↗</a><br><sub>2026-12-07 UTC</sub><br><a href="#prompt-jogging-past-the-brownstones">Read &amp; copy prompt</a></td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-day-before-the-wedding"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/1b23f4a9784e838b22b8eb852094edac0e5580b5f59c9821e21f5ec1a978929f.webp" alt="The day before the wedding"></a><br><strong>The day before the wedding</strong><br><sub>HappyWan · Everyday life · 15.04 s · Audio</sub><br>A barber loses the clipper guard mid-cut. The groom checks the mirror.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-day-before-the-wedding">Watch on BeatAPI →</a> · <a href="https://x.com/morphedai/status/2129983974374298028">@morphedai · X ↗</a><br><sub>2026-12-07 UTC</sub><br><a href="#prompt-the-day-before-the-wedding">Read &amp; copy prompt</a></td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#midnight-flame"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/48ce964bec66bedcb05d54feb6139208c9850f2f4b0df004e7178c08b4305108.webp" alt="Midnight flame"></a><br><strong>Midnight flame</strong><br><sub>HappyWan · Animation · 10.04 s · Audio</sub><br>A rooftop performer conjures a tiny golden phoenix against a violet skyline.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#midnight-flame">Watch on BeatAPI →</a> · <a href="https://x.com/maell55/status/2130120520104284583">@maell55 · X ↗</a><br><sub>2026-12-08 UTC</sub><br><a href="#prompt-midnight-flame">Read &amp; copy prompt</a></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#death-on-the-dance-floor"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/6e91e61701718b19a42e99d219944c79ac0b808ed1ab4f5125ca1ac3295b1450.webp" alt="Death on the dance floor"></a><br><strong>Death on the dance floor</strong><br><sub>HappyWan · Everyday life · 14.06 s · Audio</sub><br>Jessie guides a hooded skeleton through a wedding dance under strings of lights.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#death-on-the-dance-floor">Watch on BeatAPI →</a> · <a href="https://x.com/PJaccetturo/status/2129977597060960366">@PJaccetturo · X ↗</a> · <a href="https://x.com/PJaccetturo/status/2129977577762894143">Creator’s model attribution ↗</a><br><sub>2026-12-07 UTC</sub><br><a href="#prompt-death-on-the-dance-floor">Read &amp; copy prompt</a></td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-daisy-for-death"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/083aa7daeaaf442240c6eeee88be6acf9581eec956427b6d6a8b8fc7dbdad1fd.webp" alt="A daisy for Death"></a><br><strong>A daisy for Death</strong><br><sub>HappyWan · Everyday life · 15.06 s · Audio</sub><br>In the hospital garden, a child shows a single daisy to a hooded skeleton.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-daisy-for-death">Watch on BeatAPI →</a> · <a href="https://x.com/PJaccetturo/status/2129977593625784754">@PJaccetturo · X ↗</a> · <a href="https://x.com/PJaccetturo/status/2129977577762894143">Creator’s model attribution ↗</a><br><sub>2026-12-07 UTC</sub><br><a href="#prompt-a-daisy-for-death">Read &amp; copy prompt</a></td>
 <td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#spider-at-the-port"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/9003933b00efa985901d1ed2c54a932971decb742cb876f5af65f32afbeb2134.webp" alt="Giant spider at the container port"></a><br><strong>Giant spider at the container port</strong><br><sub>Black Falcon · Science fiction · 21.06 s · Audio</sub><br>Flames light the cranes as the camera cuts between the spider and the port below.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#spider-at-the-port">Watch on BeatAPI →</a> · <a href="https://x.com/chetaslua/status/2128974830699749835">@chetaslua · X ↗</a><br><sub>2026-12-04 UTC</sub><br>Prompt not publicly disclosed in source post</td>
 </tr>
 <tr>
@@ -274,6 +294,84 @@ Explore 150+ source-verified clips, including creator tests on Renoise, Topview 
 <td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#two-friends-on-the-sofa"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/1d7dcd55a3c3891c750147e7d487e5edb851a8e596f47ff80fc105304eff76aa.webp" alt="Two friends on the sofa"></a><br><strong>Two friends on the sofa</strong><br><sub>Black Falcon · Everyday life · 26.08 s · Audio</sub><br>The camera moves between two friends on a sofa. The creator used a still image and a reference video to recreate the conversation.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#two-friends-on-the-sofa">Watch on BeatAPI →</a> · <a href="https://x.com/Delroy715/status/2129561390046384198">@Delroy715 · X ↗</a><br><sub>2026-12-06 UTC</sub><br>Prompt not publicly disclosed in source post</td>
 <td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woodland-friends-red-noses"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/fe82b34f8f52d30fa7276d90db0e2f73839d5c8879abfb359e7e6e17c77d2989.webp" alt="Red noses in the autumn woods"></a><br><strong>Red noses in the autumn woods</strong><br><sub>Black Falcon · Animation · 55.34 s · Audio</sub><br>A raccoon and its pale-furred friend meet under a tree. Red noses are the running joke in the first part of the creator’s second episode.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woodland-friends-red-noses">Watch on BeatAPI →</a> · <a href="https://x.com/ModengSir/status/2129253108073087125">@ModengSir · X ↗</a><br><sub>2026-12-05 UTC</sub><br>Prompt not publicly disclosed in source post</td>
 <td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-empanada-chorus"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/14fedb04df78c6e631cf3cc5aeed707469aedd65099497eb2251013ea67ea55e.webp" alt="An empanada interrupts the chorus"></a><br><strong>An empanada interrupts the chorus</strong><br><sub>HappyWan · Animation · 33.05 s · Audio</sub><br>Two cats share a plate of empanadas. One asks for another chorus in Spanish and the other offers a less musical answer.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-empanada-chorus">Watch on BeatAPI →</a> · <a href="https://x.com/marco_a_b_c/status/2129660752692920754">@marco_a_b_c · X ↗</a><br><sub>2026-12-06 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#kael-in-the-dust"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/b739726587d8d3decf31d2ee54ee1825a19192675e56229716032c48ed402418.webp" alt="Kael in the dust"></a><br><strong>Kael in the dust</strong><br><sub>HappyWan · Action · 45.04 s · Audio</sub><br>A lone swordsman crosses the desert as winged creatures close in.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#kael-in-the-dust">Watch on BeatAPI →</a> · <a href="https://x.com/CharaspowerAI/status/2130009043989397699">@CharaspowerAI · X ↗</a><br><sub>2026-12-07 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#armor-in-the-rubble"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/e8505d4b0bb5a54f72f591a1dd780a8b1bd3a7b2ef0b909610fd766b802e3a68.webp" alt="Armor in the rubble"></a><br><strong>Armor in the rubble</strong><br><sub>HappyWan · Science fiction · 45.04 s · Audio</sub><br>An explosion tears through a stone street and an armored giant steps out of the dust.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#armor-in-the-rubble">Watch on BeatAPI →</a> · <a href="https://x.com/adilinthewild/status/2129971025416958277">@adilinthewild · X ↗</a><br><sub>2026-12-07 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rhino-on-the-loose"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/7c5a5c7e6fcb7dcc9a369db33658137ba00a0e167309f3365f0b5fb9c37f1339.webp" alt="Rhino on the loose"></a><br><strong>Rhino on the loose</strong><br><sub>HappyWan · Animation · 45.04 s · Audio</sub><br>A charging rhino sends debris through a brightly colored city street.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rhino-on-the-loose">Watch on BeatAPI →</a> · <a href="https://x.com/liambraus/status/2130002568294371779">@liambraus · X ↗</a><br><sub>2026-12-07 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#on-the-green-lit-mic"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/0189edee1ea6712a8d1c9cf894954825f2c518ab66da9c4ba86ae62da30c1ea8.webp" alt="On the green-lit mic"></a><br><strong>On the green-lit mic</strong><br><sub>HappyWan · Everyday life · 38.88 s · Audio</sub><br>A performer in headphones sings into a microphone against a glowing green wall.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#on-the-green-lit-mic">Watch on BeatAPI →</a> · <a href="https://x.com/varien/status/2130025219825754277">@varien · X ↗</a><br><sub>2026-12-07 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#shattered-crystal-arena"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/1536c0431cce5ca0cf58faa3d0c37f948a985e42f8740df02644161b3db922a4.webp" alt="Shattered crystal arena"></a><br><strong>Shattered crystal arena</strong><br><sub>HappyWan · Animation · 30.04 s · Audio</sub><br>Two anime fighters trade blows among angular walls that splinter on impact.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#shattered-crystal-arena">Watch on BeatAPI →</a> · <a href="https://x.com/_3912657840/status/2129987120593076638">@_3912657840 · X ↗</a><br><sub>2026-12-07 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#inside-the-star-factory"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/99bb4900f84d832d4c4765585fa3c36d842f9e36d9e5a2f95682cbe7d945883b.webp" alt="Inside the star factory"></a><br><strong>Inside the star factory</strong><br><sub>Black Falcon · Visual effects · 45.08 s · Audio</sub><br>Molten light pours between giant gears before a worker steps onto a dark catwalk.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#inside-the-star-factory">Watch on BeatAPI →</a> · <a href="https://x.com/sunra_ai/status/2129886136294060328">@sunra_ai · X ↗</a><br><sub>2026-12-07 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crossed-blades-in-bamboo"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/63ceb48edd72ac3e95b0ecbe7b8c5e92b6e39f42396d9cb983ff729471024388.webp" alt="Crossed blades in bamboo"></a><br><strong>Crossed blades in bamboo</strong><br><sub>HappyWan · Action · 45.04 s · Audio</sub><br>Two swordswomen in contrasting robes exchange blows between close-set bamboo trunks.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crossed-blades-in-bamboo">Watch on BeatAPI →</a> · <a href="https://x.com/viktorcarterr/status/2129969342636843340">@viktorcarterr · X ↗</a><br><sub>2026-12-07 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-red-scarf-at-the-bus-stop"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/7c02b13fb11efc4f209c2acbe29bf715d3fb29f6422395db4142f69af20151b4.webp" alt="The red scarf at the bus stop"></a><br><strong>The red scarf at the bus stop</strong><br><sub>HappyWan · Everyday life · 32.04 s · Audio</sub><br>A gust lifts a red scarf from a passenger’s lap. The woman beside her raises a finger.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-red-scarf-at-the-bus-stop">Watch on BeatAPI →</a> · <a href="https://x.com/Takaftxl3/status/2130079042770735341">@Takaftxl3 · X ↗</a><br><sub>2026-12-07 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lamb-in-a-whiteout"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/b9518dbe595a51d837f9b72bdac9cf4eb6ba5405bb8ee7f6fd9088d96ae2cc77.webp" alt="Lamb in a whiteout"></a><br><strong>Lamb in a whiteout</strong><br><sub>HappyWan · Everyday life · 33.04 s · Audio</sub><br>A shepherd gathers a lamb to his chest as the flock moves through the snow.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lamb-in-a-whiteout">Watch on BeatAPI →</a> · <a href="https://x.com/angeldot_/status/2129985495585390714">@angeldot_ · X ↗</a><br><sub>2026-12-07 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tea-on-the-moon"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/52ce544e0ef4a6c2976e5791dcd3386ac66c80bc85146eaeeca4e648708f1d88.webp" alt="Tea on the moon"></a><br><strong>Tea on the moon</strong><br><sub>HappyWan · Science fiction · 45.07 s · Audio</sub><br>An astronaut discovers a brightly lit Turkish tea shop on the lunar surface.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tea-on-the-moon">Watch on BeatAPI →</a> · <a href="https://x.com/0xpromuroo/status/2130012164404789758">@0xpromuroo · X ↗</a><br><sub>2026-12-07 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#flare-over-the-refinery"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/7722c243e15005d518ba29d4fc477448c377d6a776cf6ca5f5bf6c5d5d5c5196.webp" alt="Flare over the refinery"></a><br><strong>Flare over the refinery</strong><br><sub>HappyWan · Science fiction · 45.04 s · Audio</sub><br>A figure in a hard hat watches an immense silhouette rise over refinery towers.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#flare-over-the-refinery">Watch on BeatAPI →</a> · <a href="https://x.com/onofumi_AI/status/2130095814244757599">@onofumi_AI · X ↗</a><br><sub>2026-12-08 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#machines-on-a-neon-street"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/39fe8b794f612b4af20b3ca9318755da4b591fcd2807b2236a2ad5e17cb5138b.webp" alt="Machines on a neon street"></a><br><strong>Machines on a neon street</strong><br><sub>HappyWan · Animation · 45.04 s · Audio</sub><br>Robots crowd a wet city street before a bright strike sends sparks across the frame.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#machines-on-a-neon-street">Watch on BeatAPI →</a> · <a href="https://x.com/wakawakkachan/status/2130098591549342120">@wakawakkachan · X ↗</a><br><sub>2026-12-08 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-ink-map"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/85b24a469cfed2d33ad1dd0c7c173590e04ae32a9117aa4f24b67769021ad572.webp" alt="The ink map"></a><br><strong>The ink map</strong><br><sub>HappyWan · Animation · 45.07 s · Audio</sub><br>A stroke of ink winds through a paper landscape while its maker leans over the map.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-ink-map">Watch on BeatAPI →</a> · <a href="https://x.com/airina_xyz/status/2130060163768054113">@airina_xyz · X ↗</a><br><sub>2026-12-07 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#hounds-made-of-thread"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/cb8d19858f3888738fa9e4cf73197af801936bedb40f78492f68e1fef5ea9476.webp" alt="Hounds made of thread"></a><br><strong>Hounds made of thread</strong><br><sub>HappyWan · Animation · 30.06 s · Audio</sub><br>Red hounds close in on a scythe wielder on a rain-soaked rooftop.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#hounds-made-of-thread">Watch on BeatAPI →</a> · <a href="https://x.com/noriyang_crypt/status/2130108385014235490">@noriyang_crypt · X ↗</a><br><sub>2026-12-08 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#downhill-in-tandem"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/bc3e52d7a958883716d496fb6413b74d7dfc52ca849cb339f66a2f4dddb976c0.webp" alt="Downhill in tandem"></a><br><strong>Downhill in tandem</strong><br><sub>HappyWan · Action · 45.07 s · Audio</sub><br>Two helmeted skateboarders carve along a winding mountain road and into a tunnel.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#downhill-in-tandem">Watch on BeatAPI →</a> · <a href="https://x.com/Bianca_AIart_mu/status/2130098784566735110">@Bianca_AIart_mu · X ↗</a><br><sub>2026-12-08 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#three-against-doom"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/9bf0b5813976d00fd14da590489eaafef5127688ccba51be43f94b8d3da4da3b.webp" alt="Three against Doom"></a><br><strong>Three against Doom</strong><br><sub>HappyWan · Animation · 30.07 s · Audio</sub><br>Three Spider-Men converge as green and violet light floods the ruins.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#three-against-doom">Watch on BeatAPI →</a> · <a href="https://x.com/plottwistlab/status/2130037883503624664">@plottwistlab · X ↗</a><br><sub>2026-12-07 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-silver-serpent-circle"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/6fd036f0ad009121e1acef10531ab5ebf2019bd3c60151822cd29ec6b48ad001.webp" alt="The silver serpent circle"></a><br><strong>The silver serpent circle</strong><br><sub>HappyWan · Animation · 45.06 s · Audio</sub><br>A silvery creature circles the workshop while an alchemist traces a glowing ring.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-silver-serpent-circle">Watch on BeatAPI →</a> · <a href="https://x.com/noriyang_crypt/status/2130098353686171785">@noriyang_crypt · X ↗</a><br><sub>2026-12-08 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lights-in-the-forest"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/5ea450720cbffa9c8bb0be790a426c0e40443b4e3a5e06fc1f1563a1ed221cc6.webp" alt="Lights in the forest"></a><br><strong>Lights in the forest</strong><br><sub>HappyWan · Animation · 44.73 s · Audio</sub><br>A blonde figure follows points of blue light through a dark, illustrated forest.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lights-in-the-forest">Watch on BeatAPI →</a> · <a href="https://x.com/kattlatte/status/2130020339149308376">@kattlatte · X ↗</a><br><sub>2026-12-07 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#guts-meets-gojo"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/0812ab1c3a75781cc13566e878ac42ecbf77b9a1f3c71e0a4b34ebca6268e00a.webp" alt="Guts meets Gojo"></a><br><strong>Guts meets Gojo</strong><br><sub>HappyWan · Animation · 32.75 s · Audio</sub><br>Red light silhouettes a greatsword before the shot cuts to a blindfolded opponent.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#guts-meets-gojo">Watch on BeatAPI →</a> · <a href="https://x.com/jboogx_creative/status/2129879158838976655">@jboogx_creative · X ↗</a><br><sub>2026-12-07 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#blades-by-the-farmhouse"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/2556827a59b3027f1e613eb9a0995a1d3ae7d26348160b56ca74403ee8789ab2.webp" alt="Blades by the farmhouse"></a><br><strong>Blades by the farmhouse</strong><br><sub>HappyWan · Action · 45.04 s · Audio</sub><br>Two swordsmen clash on muddy ground and carry the duel into a wooden building.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#blades-by-the-farmhouse">Watch on BeatAPI →</a> · <a href="https://x.com/jerrod_lew/status/2130014852651610225">@jerrod_lew · X ↗</a><br><sub>2026-12-07 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#an-ice-age-in-traffic"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/0d83a98f4df682da63b22765b93f6e8e85432d945f56cf2fdeba147593a473ab.webp" alt="An ice age in traffic"></a><br><strong>An ice age in traffic</strong><br><sub>Black Falcon · Visual effects · 45.08 s · Audio</sub><br>A wall of ice follows a rider down a street lined with snow-covered cars.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#an-ice-age-in-traffic">Watch on BeatAPI →</a> · <a href="https://x.com/sunra_ai/status/2129882359571030401">@sunra_ai · X ↗</a><br><sub>2026-12-07 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-forest-party"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/5b797f0f66708f5201edd66e0215cfcc5ef70eed6e3ff0aa3317729441cb54f4.webp" alt="The forest party"></a><br><strong>The forest party</strong><br><sub>Black Falcon · Animation · 45.06 s · Audio</sub><br>An anime party meets beneath enormous trees in a landscape of floating cliffs.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-forest-party">Watch on BeatAPI →</a> · <a href="https://x.com/alfariz220/status/2129879860000735396">@alfariz220 · X ↗</a><br><sub>2026-12-07 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-glass-sphere"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/467dcea81dc5b27695af9426cb3dbdc6d9926a94268b18f41f2b1a556e2ba62e.webp" alt="The glass sphere"></a><br><strong>The glass sphere</strong><br><sub>HappyWan · Visual effects · 30.04 s · Audio</sub><br>A woman approaches a transparent sphere that distorts the icy landscape behind it.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-glass-sphere">Watch on BeatAPI →</a> · <a href="https://x.com/TeserDawn/status/2130030277397557273">@TeserDawn · X ↗</a><br><sub>2026-12-07 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#metal-through-the-high-rises"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/5038072847846ff38397330bbc648ce7c3a752fbfd00bc4b3ce8937ecb95c825.webp" alt="Metal through the high-rises"></a><br><strong>Metal through the high-rises</strong><br><sub>HappyWan · Science fiction · 30.04 s · Audio</sub><br>The camera closes in on a huge machine crashing between high-rise buildings.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#metal-through-the-high-rises">Watch on BeatAPI →</a> · <a href="https://x.com/SamyazaSpeaks/status/2130090045533192676">@SamyazaSpeaks · X ↗</a><br><sub>2026-12-08 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-snow-courtyard-duel"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/b282aad9981ed3ad2e8397ffb72ba27089f8569e77795119ce2590878d529f52.webp" alt="The snow courtyard duel"></a><br><strong>The snow courtyard duel</strong><br><sub>HappyWan · Action · 39.57 s · Audio</sub><br>Two fighters face each other in a snow-covered courtyard before a watching crowd.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-snow-courtyard-duel">Watch on BeatAPI →</a> · <a href="https://x.com/aripratama293/status/2130091083812237582">@aripratama293 · X ↗</a><br><sub>2026-12-08 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cello-in-the-rising-rain"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/28b3ae20e2de60141d90eb1ecdbc7e147bb5e135f6fbd36c8c3a420da7aebfcf.webp" alt="Cello in the rising rain"></a><br><strong>Cello in the rising rain</strong><br><sub>HappyWan · Visual effects · 30.05 s · Audio</sub><br>A cellist bows on a city rooftop as raindrops start moving upward.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cello-in-the-rising-rain">Watch on BeatAPI →</a> · <a href="https://x.com/WolfRiccardo/status/2130075399732310283">@WolfRiccardo · X ↗</a><br><sub>2026-12-07 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#peach-soda"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/e8d8ef4a3ad3dfca1f635ac5807431782a0ff89ed224a8e80b4331e62563ae4b.webp" alt="Peach Soda"></a><br><strong>Peach Soda</strong><br><sub>HappyWan · Everyday life · 30.04 s · Audio</sub><br>A pastel pop number cuts between a singer, cherries and a sparkling glass of soda.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#peach-soda">Watch on BeatAPI →</a> · <a href="https://x.com/oden_ai_ai/status/2130109638641349074">@oden_ai_ai · X ↗</a><br><sub>2026-12-08 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-elf-at-the-arm-wrestling-table"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/521b110ff28b9e8055fd1acb82af601b49b412bc955946ef853465a1b468780d.webp" alt="The elf at the arm-wrestling table"></a><br><strong>The elf at the arm-wrestling table</strong><br><sub>HappyWan · Animation · 30 s · Audio</sub><br>An elf and a brawny rival clasp hands across a tavern table.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-elf-at-the-arm-wrestling-table">Watch on BeatAPI →</a> · <a href="https://x.com/RyuPixelAi/status/2130078290484293974">@RyuPixelAi · X ↗</a><br><sub>2026-12-07 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-day-out-in-the-city"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/3ae61f0df8632d253810f8dcc0e7e4ee9b1d7b7bea529733f6298e44fb3090a1.webp" alt="A day out in the city"></a><br><strong>A day out in the city</strong><br><sub>HappyWan · Everyday life · 45.04 s · Audio</sub><br>A selfie-style vlog follows a woman through shopping streets and cafés.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-day-out-in-the-city">Watch on BeatAPI →</a> · <a href="https://x.com/iX00AI/status/2130106167032779131">@iX00AI · X ↗</a><br><sub>2026-12-08 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lessons-in-the-courtyard"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/a381a0df3bc1076247c90b1301d4302b7e1ed534c37bb79060fec49bee3d5556.webp" alt="Lessons in the courtyard"></a><br><strong>Lessons in the courtyard</strong><br><sub>HappyWan · Everyday life · 31.05 s · Audio</sub><br>A childhood film memory becomes a sequence of youngsters practicing moves in a courtyard.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lessons-in-the-courtyard">Watch on BeatAPI →</a> · <a href="https://x.com/manushak17/status/2130109102537748724">@manushak17 · X ↗</a><br><sub>2026-12-08 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#supper-by-the-lagoon"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/5e0222b6131b5f0a8c8cbe6944dbb4d21e97e8887b34dfa71eac223736503554.webp" alt="Supper by the lagoon"></a><br><strong>Supper by the lagoon</strong><br><sub>HappyWan · Everyday life · 45.07 s · Audio</sub><br>A chef tosses vegetables and rice in a hot pan against a sunlit lagoon.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#supper-by-the-lagoon">Watch on BeatAPI →</a> · <a href="https://x.com/Bianca_AIart_mu/status/2130116449067024645">@Bianca_AIart_mu · X ↗</a><br><sub>2026-12-08 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-puppeteers-threads"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/bb053a66e26e3915a9001fee38e1f07ca0c9dd1de7e6178fc9eb2b8308689ed5.webp" alt="The puppeteer’s threads"></a><br><strong>The puppeteer’s threads</strong><br><sub>HappyWan · Animation · 30.07 s · Audio</sub><br>A seated woman lifts a red thread while men in suits are pulled into the air.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-puppeteers-threads">Watch on BeatAPI →</a> · <a href="https://x.com/neonnights11_11/status/2130101835415617916">@neonnights11_11 · X ↗</a><br><sub>2026-12-08 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#beneath-the-big-top"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/bb5266d52a50be434ccff94a7deac071b8b9dafbb03d652978c98505578ec95d.webp" alt="Beneath the big top"></a><br><strong>Beneath the big top</strong><br><sub>HappyWan · Visual effects · 45.07 s · Audio</sub><br>An acrobat swings through hanging hoops high above the circus ring.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#beneath-the-big-top">Watch on BeatAPI →</a> · <a href="https://x.com/MO_IAI/status/2130116245668393226">@MO_IAI · X ↗</a><br><sub>2026-12-08 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#fire-at-the-frozen-front"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/a46e9f33174313f67c8f6e7fb8ea850412bc8d53f5e803cf668a93304768dffa.webp" alt="Fire at the frozen front"></a><br><strong>Fire at the frozen front</strong><br><sub>HappyWan · Action · 45.04 s · Audio</sub><br>A line of soldiers faces a fiery charge across a snow-covered battlefield.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#fire-at-the-frozen-front">Watch on BeatAPI →</a> · <a href="https://x.com/musitsune/status/2130115142407066064">@musitsune · X ↗</a><br><sub>2026-12-08 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#christmas-above-the-clouds"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/044c9dd8d4226a02caa439113223cd6f7ca4eb59d3a304df676e19cbecb7c1b0.webp" alt="Christmas above the clouds"></a><br><strong>Christmas above the clouds</strong><br><sub>HappyWan · Visual effects · 45.04 s · Audio</sub><br>A decorated tree rises over a snowy garden of roses and stone steps.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#christmas-above-the-clouds">Watch on BeatAPI →</a> · <a href="https://x.com/Reina_Bunny_ai/status/2130117004501864462">@Reina_Bunny_ai · X ↗</a><br><sub>2026-12-08 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#fried-chicken-ambush"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/161be3a7b2af90ba9fe3338ef8c021f89709c55c539c56364fd261c5e81e780c.webp" alt="Fried chicken ambush"></a><br><strong>Fried chicken ambush</strong><br><sub>HappyWan · Animation · 45.06 s · Audio</sub><br>A rooster fills the vertical frame as an ordinary street erupts in a flash.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#fried-chicken-ambush">Watch on BeatAPI →</a> · <a href="https://x.com/Kashiko_AIart/status/2130120177320906804">@Kashiko_AIart · X ↗</a><br><sub>2026-12-08 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-runaway-clockwork-horse"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/63462dac12ee4e754cf2f2f96094284f54f6d81aca3b33e7389daf213aadd1ed.webp" alt="The runaway clockwork horse"></a><br><strong>The runaway clockwork horse</strong><br><sub>HappyWan · Animation · 30.04 s · Audio</sub><br>A girl leaves her cocoa behind to catch a mechanical horse at a Christmas market.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-runaway-clockwork-horse">Watch on BeatAPI →</a> · <a href="https://x.com/szounft/status/2130117490848190873">@szounft · X ↗</a><br><sub>2026-12-08 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-ball-of-red-yarn"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/b8d01c8de93fe082f7e2bdaa72833444b0a5a3847f66cc1ea0d805d4ff6c0d4a.webp" alt="A ball of red yarn"></a><br><strong>A ball of red yarn</strong><br><sub>HappyWan · Animation · 30.16 s · Audio</sub><br>A striped kitten bats at a ball of yarn and winds up wearing it.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-ball-of-red-yarn">Watch on BeatAPI →</a> · <a href="https://x.com/whorange__/status/2130116400949723591">@whorange__ · X ↗</a><br><sub>2026-12-08 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tokyo-folds-at-the-crossing"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/48dd7b17d62dc800ae9b9184b79e6996b71ec964739ea0c0a5cc7b40710d9770.webp" alt="Tokyo folds at the crossing"></a><br><strong>Tokyo folds at the crossing</strong><br><sub>HappyWan · Animation · 45.07 s · Audio</sub><br>A schoolgirl crosses a Tokyo street just as the road tilts upright.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tokyo-folds-at-the-crossing">Watch on BeatAPI →</a> · <a href="https://x.com/IwayanLeonardo/status/2130115774882934828">@IwayanLeonardo · X ↗</a><br><sub>2026-12-08 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mayhem-at-reception"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/ef46426b92c3f10a3f5e1a02fece583f83763e08eb03851c2e346379f2c57803.webp" alt="Mayhem at reception"></a><br><strong>Mayhem at reception</strong><br><sub>HappyWan · Action · 35.06 s · Audio</sub><br>A tiny visitor races across a polished hotel lobby in search of a room key.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mayhem-at-reception">Watch on BeatAPI →</a> · <a href="https://x.com/Ankit_patel211/status/2130120877731971083">@Ankit_patel211 · X ↗</a><br><sub>2026-12-08 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ribbon-in-the-night-fog"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/1691bb43582c92e43a25b56f68e87310ee6e5c156cc41c2929cd53369bd61be8.webp" alt="Ribbon in the night fog"></a><br><strong>Ribbon in the night fog</strong><br><sub>HappyWan · Everyday life · 30.07 s · Audio</sub><br>Two hosts introduce a singer on a stage framed by golden trees and mist.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ribbon-in-the-night-fog">Watch on BeatAPI →</a> · <a href="https://x.com/oden_ai_ai/status/2130118512962355282">@oden_ai_ai · X ↗</a><br><sub>2026-12-08 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-witch-and-the-spellbook"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/5a8f9c408fa9adfd2e5241d1bfab8f029ced8a71af0ca8d3c618921dff954601.webp" alt="The witch and the spellbook"></a><br><strong>The witch and the spellbook</strong><br><sub>HappyWan · Animation · 37.15 s · Audio</sub><br>A young witch argues with a flying book amid the roots of an enormous tree.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-witch-and-the-spellbook">Watch on BeatAPI →</a> · <a href="https://x.com/VirgowatiShema/status/2130117580505616803">@VirgowatiShema · X ↗</a><br><sub>2026-12-08 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#an-airship-in-the-storm"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/aff00e8d6c8f84446fbc88e03814f458a495c101bfb10887dd0409b4bf028f05.webp" alt="An airship in the storm"></a><br><strong>An airship in the storm</strong><br><sub>HappyWan · Science fiction · 30.04 s · Audio</sub><br>An old engineer watches a younger climber take the rope to a stricken airship.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#an-airship-in-the-storm">Watch on BeatAPI →</a> · <a href="https://x.com/szounft/status/2130117117458710728">@szounft · X ↗</a><br><sub>2026-12-08 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#horn-for-the-northern-lights"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/660aa7d965201d7b62d7a4962126be81fc6debed7420ca352a09b315a0878ee4.webp" alt="Horn for the northern lights"></a><br><strong>Horn for the northern lights</strong><br><sub>HappyWan · Animation · 30.04 s · Audio</sub><br>A horn player climbs above a dark northern village as green light returns to the sky.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#horn-for-the-northern-lights">Watch on BeatAPI →</a> · <a href="https://x.com/szounft/status/2130116122234306854">@szounft · X ↗</a><br><sub>2026-12-08 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-apprentices-first-swing"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/19784a0fb7bd2c159d06a12e0f2d4199b1901d13b6fbb38dc41af0cc87232033.webp" alt="The apprentice’s first swing"></a><br><strong>The apprentice’s first swing</strong><br><sub>HappyWan · Animation · 45.04 s · Audio</sub><br>A boy takes a practice swing at a straw target. The cut reaches a distant mountain.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-apprentices-first-swing">Watch on BeatAPI →</a> · <a href="https://x.com/TechTalkNAVI/status/2130120175433515274">@TechTalkNAVI · X ↗</a><br><sub>2026-12-08 UTC</sub><br>Prompt not publicly disclosed in source post</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lanterns-at-the-night-market"><img width="100%" src="https://cdn.beatapi.io/prompt-gallery/happywan/2a1f8b896c81ec6a439f984e9a70becf9afc0820cd7360a1180287cded9983a7.webp" alt="Lanterns at the night market"></a><br><strong>Lanterns at the night market</strong><br><sub>HappyWan · Everyday life · 32.04 s · Audio</sub><br>A woman carries a paper lantern through a market glowing with red lights.<br><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lanterns-at-the-night-market">Watch on BeatAPI →</a> · <a href="https://x.com/SOUTSULab/status/2130120680318628324">@SOUTSULab · X ↗</a><br><sub>2026-12-08 UTC</sub><br>Prompt not publicly disclosed in source post</td>
 </tr>
 </table>
 
@@ -1237,26 +1335,770 @@ Sound: no background score. Studio room tone and the Presenter's cheerful Englis
 顔が映るのは2人だけ。インタビュアーは画面外で、姿も手も映さない。座る位置は全編で固定：魔女役の女優は画面左、アイドルは画面右。入れ替わらない、立ち上がらない。2人の顔・髪色・衣装を混ぜない（アイドルは帽子をかぶらない、魔女役の女優にヘアピンを付けない）。台詞は指定した人物だけが口を動かし、もう1人は口を閉じて聞く。2人が同時に話さない。杖は魔女役の女優が全編で右手に持ったまま、アイドルには持たせない。マイクは画面に映さない。光の演出は26〜36秒の間だけ。画面内に文字・ロゴ・字幕・テロップを出さない。
 ````
 
+<a id="prompt-giants-on-the-canal"></a>
+
+### Giants on the canal
+
+[@mi7_crypto](https://x.com/mi7_crypto/status/2130094570792997361) · [Prompt source 1](https://x.com/mi7_crypto/status/2130094573380911507)
+
+````text
+曇天の架空の湾岸都心、運河沿いの高層オフィス街で、全45秒・16:9、9ショットをリアルタイムで撮影するシーケンス：縦長の胴と太い二脚を持ち、角張った肩の間に頭部が沈み、片腕に大きな丸盾を構える傷だらけの赤いメカ（主役）と、頭を低く突き出し、前脚が左右に張り出し、弓なりに盛り上がった背に沿って角が後ろへ流れる灰色の四足怪獣（敵）が、どちらも高さ180メートルで50階建てのビルの屋上と同じ高さにあり、高層ビルを突き破って運河から一本入った大交差点で対峙する。目撃映像として撮影し、運河の対岸からの手持ち望遠の揺れと、街路レベルやヘリコプターからの視点を交互に使い、カメラのあらゆる揺れに物理的な原因を持たせ、落下するコンクリート片、舞い上がる粉塵、圧力波でカットをまたいでもスケール感を伝える
+````
+
+<a id="prompt-maternity-cover"></a>
+
+### Maternity cover
+
+[@TheRogueA1](https://x.com/TheRogueA1/status/2130048131639488541) · [Prompt source 1](https://x.com/TheRogueA1/status/2130048223280546249)
+
+````text
+TITLE: Maternity Cover — 45s police interview comedy
+
+CHARACTER LOCK:
+- EVE: exactly as <<<Image1>>> . Good cop. Warm, patient, quietly amused. Voice from <<<Audio1>>> , soft and reassuring.
+- SEL: exactly as <<<Image2>>> . Bad cop. Intense, deadly serious, never blinks first. Voice from <<<Audio2>>> , New Zealand accent, low and clipped.
+- DARCY: exactly as <<<Image3>>> . The suspect. Genuinely baffled, polite, slightly nervous. Voice from <<<Audio3>>> , upbeat American accent that gets smaller and more confused as it goes.
+Faces, hair, outfits and proportions stay identical in every shot. Only Darcy sits on the far side of the table; Eve and Sel are on the near side.
+
+ENVIRONMENT LOCK:
+Police interview room exactly as <<<Image4>>> . Steel table, single caged lamp overhead, two-way mirror on the left wall, door on the right. Every wide shot matches <<<Image4>>> for layout and lighting. Hard top light, deep shadows, faint haze.
+
+STYLE LOCK:
+Gritty British crime-drama look, 35mm film grain, muted teal shadows, warm tungsten highlights, shallow depth of field. Mostly tight close-ups. Slow, subtle camera push-ins only. All acting is underplayed and naturalistic: comedy comes from deadpan faces, small eye movements and timing, never from big gestures.
+
+TIMELINE:
+[0:00–0:03] WIDE, matches <<<Image4>>> . Darcy sits alone at the table, hands folded. The door buzzes and opens; Eve and Sel walk in. Sel drops a thick case file on the table with a heavy thud. Darcy's eyes follow the file down.
+[0:03–0:07] CLOSE-UP SEL, leaning on her knuckles over the table, lamp light hard on her face. Jaw tight, one eyebrow slowly rising. SEL: "Darcy. Where have you been for the last three weeks?"
+[0:07–0:10] CLOSE-UP DARCY. She blinks twice, eyes flick from Sel to Eve and back, small uncertain half-smile. DARCY: "...At work?"
+[0:10–0:14] CLOSE-UP SEL. She flips the file open without looking down and slides a single printed page across, then taps it twice with one finger. SEL: "Your channel. Zero posts. Twenty-one days."
+[0:14–0:18] CLOSE-UP EVE, sitting down gently. She slides a mug of tea across the table, tilts her head, soft reassuring smile that reaches her eyes. EVE: "Nobody's angry, Darcy. We just want to understand."
+[0:18–0:23] CLOSE-UP DARCY. She wraps both hands around the mug, relieved, small nod, earnest. DARCY: "I was covering someone's maternity leave."
+[0:23–0:26] EXTREME CLOSE-UP SEL. Eyes narrow a fraction. She leans in slowly until her face is half in shadow. SEL: "Whose baby is it?"
+[0:26–0:29] CLOSE-UP DARCY. Frozen mid-sip. Long beat. Her brow creases in total confusion. DARCY: "...Janine's?"
+[0:29–0:33] TWO-SHOT EVE AND SEL from Darcy's side. Eve turns her head towards Sel and speaks quietly out of the side of her mouth, patient. Sel does not break eye contact with Darcy for a second. EVE: "That's not how maternity cover works, Sel."
+[0:33–0:37] CLOSE-UP SEL. She closes the file with one flat slap and stands up straight, still staring. SEL: "Book her."
+[0:37–0:40] CLOSE-UP DARCY, eyes wide, mug halfway to her mouth. DARCY: "For what?!"
+[0:40–0:45] WIDE, matches <<<Image4>>> . Sel walks to the door and speaks without turning round. SEL: "Posting. Nine a.m. tomorrow." The door shuts behind her. Eve stays seated, gives Darcy's hand two small pats, warm smile. EVE: "Welcome back, love." Darcy stares at the closed door and takes one slow sip of tea.
+
+AUDIO:
+Dry interview-room acoustics with a slight reverb. Constant low fluorescent hum and faint electrical buzz from the lamp. Door buzzer and heavy door clunk, the file thud, the page slide, the mug sliding on steel, the file slap. Under the scene, a very low tense crime-drama drone that never gets louder than the dialogue. Dialogue clear and upfront, one speaker at a time, no overlapping lines.
+
+AVOID:
+extra people, uniformed officers, characters swapping seats, faces changing between shots, outfit changes, morphing hands, extra fingers, mug or file appearing and disappearing, exaggerated cartoon expressions, big arm gestures, shouting, fast camera moves, whip pans, handheld shake, bright cheerful lighting, windows, music swelling, subtitles, on-screen text, watermarks, logos, distorted lips, out-of-sync dialogue
+````
+
+<a id="prompt-beatbox-in-the-spray"></a>
+
+### Beatbox in the spray
+
+[@minmin_4410](https://x.com/minmin_4410/status/2130105660063060086) · [Prompt source 1](https://x.com/minmin_4410/status/2130105665486299531)
+
+````text
+約31秒のミュージックビデオ。実写映画品質、24fps。コミカルでシュール、勢いと迫力に満ちたビートボックス・アンセム。高速カット割り、 @[Audio 1]に完全同期した映像編集、ダイナミックなカメラワーク、急激なズーム、ローアングル、極端な顔・口元・手足のクローズアップを多用する。
+【キャラクター設定】
+@[Image 1]：ボーカリスト。黒髪の切り揃えたボブヘア、青いクロップドトップス、黒いワイドパンツ、厚底シューズ。クールで美しいビジュアルを維持しながら、楽曲を全力で歌い上げる。口の動きを歌詞と完全に同期させる。
+@[Image 2](image_2)：ダンサー。緑色の三つ編み、目元のビスケット、頭上に広がる水しぶき、花柄ブラウスとチェック柄エプロン。ピンクの道具を持ったシュールなキャラクター。常識外れの激しいダンスを披露する。全身を大きく使い、表情も大胆に変化させる。
+【タイムライン】
+0〜4秒：「くちびるに 魂込めろ！」 @[Image 1](image_1) の顔と口元の超クローズアップ。カメラ目線で力強く歌い始める。最後の「ろ！」でカメラに向かって鋭く顔を突き出す。
+4〜8秒：「ビートに愛を！ココロを乗せて！」 @[Image 1](image_1)のミディアムショット。胸に手を当て、リズムに乗って歌う。カメラが素早く周回し、正面・斜め・ローアングルを切り替える。
+8〜15秒：「それ！ぶんつくぺ！ぶんつくぺ！（つくつく）ぶんつくぺ！ぶんつくぺ！（つくつく）」 @[Image 2](image_2) のダンスシーンに切り替え。ピンクの道具を振り回しながら、激しいステップ、腕振り、腰振り、ジャンプを連続で繰り出す。ビートに合わせて細かくカットを切り替える。合間に@[Image 1](image_1) の歌唱アップを挿入。
+15〜21秒：「それ！どんどんぺ！つかつかつっぺ！（つかつか）どんどんぺ！つかつかつっぺ！」ダンスの激しさがさらに加速。@[Image 2](image_2)が高速ステップ、全身を使った奇妙な振り付け、激しいターンを連発。水しぶきが頭上で大きく飛び散る。ローアングルや足元の超クローズアップも挿入。@[Image 1](image_1)も力強く歌い続ける。
+21〜27秒：「くちびるに魂！ビートに愛を！ぶんつくぺ！つかつかっぺ！」 @[Image 1](image_1)の口元の超接写から@[Image 2](image_2)の全身ダンスへ高速で切り替える。両者のパフォーマンスを交互に見せ、映像のテンションを最高潮へ引き上げる。
+27〜31秒：「どるるるぅーーーーぺい！びびびび びぃと魂っ！」 @[Image 1](image_1)が口元を大きく動かして渾身のシャウト。@[Image 2](image_2)が最後の力を振り絞って大暴れする。最後の「魂っ！」に合わせて両者の決めポーズを交互に映し、強烈なインパクトのあるフリーズフレームで終了。
+【音楽・編集】
+添付音源を唯一の音源として使用。歌詞、歌唱、リズム、テンポ、曲構成を一切変更しない。口の動きは実際の歌詞と完全にリップシンクさせる。追加のセリフ、ナレーション、別の歌声、効果音、BGMは入れない。音楽のビートやボーカルのアクセントに合わせてカット、ズーム、動作の切り替えを同期させる。
+【重要】
+@[Image 1](image_1)と@[Image 2](image_2)の顔、髪型、衣装、身体的特徴を厳密に維持する。二人の顔や衣装を混同しない。ボーカリストは歌唱に専念し、ダンサーはダンスに専念する。ダンサーの動きは激しく大胆に、しかし人体構造を破綻させない。全編を通して実写映画の質感を維持し、3Dアニメ調やイラスト調にしない。
+````
+
+<a id="prompt-the-perfect-delivery"></a>
+
+### The perfect delivery
+
+[@bmx_ai13](https://x.com/bmx_ai13/status/2130108955171172435) · [Prompt source 1](https://x.com/bmx_ai13/status/2130108960581759201)
+
+````text
+STYLE
+Create an exceptionally photorealistic European luxury fashion commercial photographed with an ARRI Alexa 35 aesthetic, premium cinema lenses, natural optical imperfections, delicate film grain, creamy highlight roll-off, sophisticated editorial compositions and authentic physical movement.
+
+The visual world resembles a high-budget French luxury fashion campaign set during an exclusive summer garden reception at a historic European countryside château.
+
+Warm ivory, champagne cream, rich chocolate brown, botanical green, polished gold and soft summer blue dominate the color palette.
+
+Every frame should feel intentionally art-directed, expensive, elegant and effortlessly natural.
+
+NO ON-SCREEN TEXT
+
+No dialogue, narration, subtitles, captions, typography, brand logos, watermarks or end cards.
+
+CRITICAL CONTINUITY
+
+The woman, gentleman, handbag, apple, garden architecture, wardrobe, accessories, sunlight direction and geographical relationships remain identical throughout all 45 seconds.
+
+The dark chocolate-brown handbag is the hero product.
+
+The visual narrative builds anticipation through an archery-inspired fashion tableau, a fast cinematic journey through the garden and an unexpected luxury handbag reveal.
+
+Keep the archery imagery theatrical and symbolic. Use an editorial match cut to connect the garden sequence with the handbag display. No projectile approaches or strikes a person.
+
+CHARACTER AND PRODUCT ASSETS
+
+THE WOMAN
+
+A sophisticated 27-year-old European woman with luminous natural skin, expressive blue eyes, refined cheekbones, softly defined lips and dark blonde hair gathered into a perfectly controlled low bun.
+
+She wears a fitted ivory tailored couture dress with sculptural seams, a defined waist and elegant feminine silhouette.
+
+An oversized circular natural straw hat creates a dramatic architectural silhouette around her face.
+
+Large geometric polished gold statement earrings, minimal makeup, natural eyelashes and understated confidence.
+
+Her expression is composed, intelligent, slightly mischievous and effortlessly aristocratic.
+
+A traditional wooden recurve bow appears as a fashion prop in her portrait.
+
+THE GENTLEMAN
+
+A handsome 34-year-old European gentleman with dark brown neatly combed hair, defined jawline, clean-shaven face and thin vintage optical glasses.
+
+He wears a perfectly fitted dark chocolate-brown double-breasted pinstripe suit, crisp white shirt, understated silk tie, white pocket square and polished brown leather shoes.
+
+He holds one partially eaten pale green apple in his right hand.
+
+His personality is quietly sophisticated, slightly distracted and naturally humorous.
+
+THE HERO HANDBAG
+
+A small structured dark chocolate-brown luxury leather top-handle handbag.
+
+Sculptural trapezoidal silhouette.
+Fine-grain calfskin leather.
+Rich polished chocolate finish.
+Precisely aligned tonal stitching.
+Rounded architectural corners.
+Short structured leather handle.
+Subtle polished gold hardware.
+Elegant minimal construction.
+
+Maintain exactly the same handbag dimensions, material, color, stitching, handle curvature and hardware throughout every appearance.
+
+ENVIRONMENT AND GEOMETRY
+
+A grand historic European countryside château constructed from warm pale limestone.
+
+Beautiful symmetrical French formal gardens, meticulously maintained emerald lawns, tall rectangular hedges, white roses, gravel pathways, classical stone sculptures and elegant French doors.
+
+The woman occupies the open garden lawn.
+
+Two symmetrical tall hedges form a narrow central corridor connecting the lawn to the reception terrace.
+
+Beyond the hedge corridor is an elegant garden party with wrought-iron furniture, white linen tablecloths, champagne glasses and large cream parasols.
+
+The gentleman stands beside the château's French doors.
+
+A discreet horizontal wooden handbag display rail is positioned against the cream limestone wall beside him, visually echoing the archery motif.
+
+Preserve this spatial arrangement throughout.
+
+FIRST FRAME
+
+An oversized circular straw hat fills the upper foreground, its woven texture illuminated by warm afternoon sunlight.
+
+Beyond the brim, the symmetrical château gardens extend toward the distant mansion.
+
+A gentle summer breeze moves the surrounding foliage.
+
+The camera begins an elegant reveal of the woman.
+
+CINEMATOGRAPHY
+
+ARRI Alexa 35 cinematic image characteristics.
+35mm environmental compositions.
+50mm natural perspective portraits.
+85mm intimate facial close-ups.
+100mm macro product photography.
+
+Controlled shallow depth of field.
+Natural lens breathing.
+Smooth stabilized tracking.
+Precise editorial match cuts.
+Realistic directional motion blur.
+Subtle foreground occlusion.
+Deliberate focus transitions.
+
+Maintain elegant camera movement with a clear beginning and ending to every shot.
+
+LIGHTING AND ATMOSPHERE
+
+Warm late-afternoon European summer sunlight arriving consistently from camera-left.
+
+Soft reflected limestone illumination on faces.
+
+Delicate moving shadows from leaves and straw-hat weaving.
+
+Natural skin pores, individual hair strands, authentic fabric folds and subtle highlights across polished leather.
+
+A gentle breeze moves leaves, parasol edges and loose fabric.
+
+No excessive bloom, artificial HDR, exaggerated saturation or plastic skin.
+
+ACTION TIMING
+
+SHOT 01 — 00:00–00:04
+THE ESTATE
+
+35mm cinematic establishing shot.
+
+Begin behind the oversized straw hat and slowly glide sideways, revealing the woman standing alone within the perfectly manicured formal garden.
+
+The distant château appears between symmetrical hedges.
+
+White roses move gently in the foreground.
+
+Sunlight travels across the woven texture of her hat as she turns slightly.
+
+The composition establishes wealth, symmetry and quiet anticipation.
+
+Audio: distant birds, soft wind, rustling leaves and faint garden-party ambience.
+
+SHOT 02 — 00:04–00:08
+THE WOMAN
+
+50mm medium portrait.
+
+The camera performs a restrained forward dolly toward the woman.
+
+She stands confidently with the curved wooden fashion prop beside her.
+
+Her ivory dress catches the sunlight.
+
+A geometric gold earring glints momentarily beneath the straw hat.
+
+She raises her chin slightly and looks toward the distant terrace.
+
+Her expression remains completely composed.
+
+Audio: subtle fabric movement, delicate jewelry movement and the first quiet notes of playful pizzicato strings.
+
+SHOT 03 — 00:08–00:12
+THE APPLE
+
+85mm intimate portrait beside the château terrace.
+
+Introduce the gentleman standing comfortably beside the French doors.
+
+He takes a small bite from a pale green apple.
+
+A gentle crunch breaks the peaceful garden atmosphere.
+
+He casually observes the reception while chewing, completely absorbed in his surroundings.
+
+Behind him, elegant guests converse silently beneath cream parasols.
+
+His glasses catch a soft reflection of the garden.
+
+End on the curved silhouette of the bitten green apple.
+
+SHOT 04 — 00:12–00:16
+THE ANTICIPATION
+
+85mm extreme facial close-up.
+
+Return to the woman beneath her oversized straw hat.
+
+The shadow of the woven brim creates delicate patterns across her forehead.
+
+Her blue eyes become sharply focused.
+
+A curved wooden silhouette occupies the extreme foreground, softly out of focus.
+
+She becomes perfectly still.
+
+One corner of her lips lifts almost imperceptibly.
+
+The surrounding garden ambience gradually recedes.
+
+A single crisp musical accent initiates the next sequence.
+
+SHOT 05 — 00:16–00:21
+THE GARDEN RUSH
+
+35mm exhilarating low-angle forward tracking shot.
+
+The camera suddenly accelerates across the sunlit emerald lawn.
+
+Individual grass blades streak beneath the frame with natural motion blur.
+
+The horizon remains stable while the symmetrical hedge corridor expands rapidly in the distance.
+
+The camera enters between two perfectly trimmed walls of greenery.
+
+Leaves rush past both sides, producing powerful depth and speed.
+
+Brief flashes of sunlight pass through the foliage.
+
+Maintain uninterrupted forward movement and realistic cinematic perspective.
+
+Audio: elegant rushing air, rapidly passing foliage and accelerating orchestral percussion.
+
+SHOT 06 — 00:21–00:25
+THE GARDEN PARTY
+
+35mm continuous forward-moving camera.
+
+Emerge naturally from the hedge corridor into the sophisticated outdoor reception.
+
+The camera glides through an open passage between elegantly arranged garden tables.
+
+A distinguished silver-haired gentleman raises a champagne flute in the foreground.
+
+Sunlight refracts through the champagne, creating a fleeting golden optical flare.
+
+The camera passes the edge of a cream parasol.
+
+The dark-haired gentleman becomes visible beside the French doors, holding his bitten green apple.
+
+The moving edge of the cream parasol completely fills the frame for a seamless natural transition.
+
+Audio: champagne glass clink, distant laughter, moving linen and a sudden reduction in music.
+
+SHOT 07 — 00:25–00:30
+THE UNEXPECTED DELIVERY
+
+50mm elegant profile product composition.
+
+Transition from the cream parasol directly into a matching cream limestone background.
+
+Reveal the dark chocolate-brown handbag hanging by its structured handle from a slender horizontal wooden display rail.
+
+The handbag moves through one small, graceful pendulum swing.
+
+Its weight feels substantial and physically grounded.
+
+The leather handle remains securely supported.
+
+The movement gradually diminishes until the handbag becomes almost completely still.
+
+A warm highlight travels across its curved leather surface.
+
+The background remains clean and softly defocused.
+
+Allow the audience sufficient time to understand the unexpected reveal.
+
+Audio: a soft wooden tap, subtle leather movement and one delicate metallic hardware sound.
+
+SHOT 08 — 00:30–00:34
+THE CRAFTSMANSHIP
+
+100mm cinematic macro product photography.
+
+Begin with an extreme close-up of the precisely stitched chocolate-brown leather.
+
+The camera travels slowly along the curved edge of the handbag.
+
+Rack focus toward the polished gold hardware.
+
+A soft rectangular reflection of the château's French windows moves naturally across the glossy surface.
+
+Continue upward toward the structured handle.
+
+Every material displays authentic texture, subtle imperfections and genuine craftsmanship.
+
+Finish with the complete handbag sharply resolved against the warm limestone.
+
+Audio: restrained strings and delicate leather creaking.
+
+SHOT 09 — 00:34–00:38
+THE CONFUSION
+
+85mm cinematic reaction close-up.
+
+The gentleman pauses midway through bringing the apple toward his mouth.
+
+His eyes move downward.
+
+He lowers the apple slightly and studies the existing bite mark.
+
+His eyebrows draw together almost imperceptibly.
+
+He slowly turns toward the handbag beside him.
+
+His expression evolves from mild confusion into quiet disbelief.
+
+His performance remains restrained, sophisticated and naturally funny.
+
+Avoid exaggerated facial expressions.
+
+Audio: a brief musical pause, distant birds and soft suit fabric movement.
+
+SHOT 10 — 00:38–00:41
+THE ANSWER
+
+85mm intimate portrait of the woman in the original garden position.
+
+She stands beneath the same oversized straw hat.
+
+Her shoulders relax.
+
+The wooden fashion prop rests quietly at her side.
+
+She maintains eye contact toward the terrace.
+
+A subtle, knowing smile appears.
+
+One gold earring moves gently in the breeze.
+
+The camera pushes forward almost imperceptibly.
+
+Audio: a playful pizzicato musical response.
+
+SHOT 11 — 00:41–00:45
+THE SIGNATURE FRAME
+
+50mm medium-wide luxury campaign composition.
+
+Return to the gentleman beside the château's French doors.
+
+The dark chocolate-brown handbag occupies the dominant foreground position on the right third of the frame.
+
+The gentleman stands slightly behind it on the left, still holding his partially eaten green apple.
+
+He looks at the handbag, then across the garden toward the woman.
+
+A small amused smile finally appears.
+
+Perform a slow, precise focus pull from his expression toward the handbag.
+
+The gentleman dissolves into soft natural background blur.
+
+The handbag becomes perfectly sharp.
+
+Warm sunlight defines its sculptural silhouette, polished hardware and fine leather grain.
+
+Hold the final product composition completely steady for the last two seconds.
+
+End on the handbag with a refined orchestral resolution.
+
+No text. No logo. No fade before the final frame.
+
+PHYSICS AND MATERIAL BEHAVIOR
+
+All movement respects gravity, inertia and natural weight.
+
+The handbag retains a rigid structured body while its handle responds subtly to weight.
+
+Leather highlights move according to the relationship between camera, sunlight and surface curvature.
+
+The apple maintains exactly the same shape and bite mark after the initial bite.
+
+Guests move independently and naturally.
+
+Fabric responds subtly to breathing, posture and wind.
+
+The wooden display remains stationary and physically supports the handbag.
+
+PERFORMANCE DIRECTION
+
+The woman communicates confidence through stillness, eye movement and an almost invisible smile.
+
+The gentleman communicates humor through delayed recognition, a slight eyebrow movement and a restrained double take.
+
+Background guests remain absorbed in their own conversations.
+
+No one acknowledges the camera.
+
+AUDIO DESIGN
+
+Original sophisticated chamber-orchestra score featuring playful pizzicato strings, restrained woodwinds and delicate percussion.
+
+00:00–00:12 — Peaceful, elegant summer atmosphere.
+00:12–00:16 — Descending musical intensity and anticipation.
+00:16–00:25 — Accelerating rhythmic movement.
+00:25–00:34 — Refined product reveal with minimal instrumentation.
+00:34–00:41 — Playful musical pauses supporting facial reactions.
+00:41–00:45 — Elegant orchestral resolution.
+
+Layer natural birdsong, distant garden ambience, champagne glass clinks, apple crunch, rushing leaves, soft garment movement and subtle leather sounds.
+
+No spoken words.
+No narration.
+No lyrical vocals.
+
+NEGATIVE CONSTRAINTS AND CONTINUITY LOCKS
+
+No facial identity changes.
+No changing hairstyles.
+No wardrobe changes.
+No inconsistent hat dimensions.
+No duplicated accessories.
+No changing apple color or bite marks.
+No handbag redesign.
+No changing handbag proportions.
+No floating handbag.
+No disconnected handle.
+No morphing objects.
+No object teleportation.
+No deformed hands or fingers.
+No unnatural eye movements.
+No exaggerated comedy.
+No injuries or bodily contact.
+No projectile approaching any guest.
+No inconsistent garden geography.
+No reversed sunlight direction.
+No unnecessary camera shake.
+No random speed ramps.
+No artificial transitions.
+No distorted architecture.
+No plastic skin.
+No excessive beauty filters.
+No cartoon appearance.
+No visible CGI aesthetic.
+No subtitles, typography, logos or watermarks.
+
+FINAL OUTPUT
+
+Exactly 45 seconds of polished, photorealistic luxury fashion advertising with sophisticated visual humor, consistent character identity, premium product photography and an unforgettable final handbag composition.
+````
+
+<a id="prompt-sword-dance-at-kiyomizu"></a>
+
+### Sword dance at Kiyomizu
+
+[@mi7_crypto](https://x.com/mi7_crypto/status/2130121079175934252) · [Prompt source 1](https://x.com/mi7_crypto/status/2130121081835184296)
+
+````text
+【舞台｜昔の京都・清水寺】
+江戸初期の京都、東山の中腹にある清水寺。本堂正面から、崖に張り出した檜板敷きの舞台が広がる。山の斜面から立ち上がる太い木柱と、縦横に渡した貫が舞台を支える。頭上の檜皮葺の大屋根は軒を深く張り出し、軒裏と本堂側の太い柱は暗い。谷側には低い木の欄干。その向こうの濃い木立と東山の斜面は、白く煙る豪雨の奥にかすかに見える。二人は本堂前の、屋根の外に張り出した板舞台に立つ。
+
+【登場人物1｜22歳の日本人女性・十二単】
+22歳の日本人女性。腰を越える黒髪を背に垂らす。顔まわりの濡れた髪が頬に貼りつき、背に落ちる髪の束は風で揺れる。臙脂の短い唐衣には、鈍く光る金糸で細い唐草を織り出す。その下に深紅の表着を重ねる。幅広い袖口と襟元に、濃い紅、朱、淡い桜色へと明るくなる五衣の縁が幾筋も見える。背後には生成りの裳が長く引かれ、濡れた檜板に沿う。身を回すと、重なった袖と裾が体の動きに少し遅れて弧を描き、赤い花が開くように広がる。衣の縁から大きな雨粒が一斉に飛ぶ。右手には細身の銀色の日本刀を持つ。
+
+【登場人物2｜27歳の日本人男性・片眼帯の武士】
+27歳の日本人男性。時代劇の柳生十兵衛を思わせる、片眼帯の武士。右目をつやのない黒い革の眼帯で覆い、細い黒紐をこめかみから後頭部に回す。左目は髪で隠さず、左頬まで見える。長い黒髪はうなじでひとつに束ねる。黒い小袖の上にゆとりのある墨黒の羽織を着て、腰を黒帯で締め、脚には黒に近い藍の馬乗袴。水を吸った羽織は黒が深まり、回転すると袴の折り目が一瞬ひらく。手には黒漆の鞘に納めた日本刀を持ち、最後まで抜かない。
+
+【天候・光・音｜大粒の雨と強風】
+大粒の雨が強風に押され、谷側から斜めに吹き込む。雲越しの白い天光が背後の雨を照らし、舞台の外は白い雨の幕になる。手前では一粒ずつ光り、濡れた檜板を叩いて飛沫を上げる。軒先からは雨水が何筋にも落ち、板目を伝う水と浅い水たまりの上で、踏み込みや刀が落ちるたびに水が跳ねる。本堂側の陰から見ると、二人の髪や肩の輪郭が白く光り、十二単の薄い袖口が深紅に透ける。音は大粒の雨が屋根と板を叩く轟き、軒から落ちる水、吹き抜ける風。足音に交じる水の跳ね、刀と鞘の澄んだ音、濡れた衣の音、二人の息と女が押し殺す泣き声が聞こえる。スローモーションでは、低くこもる雨音と二人の鼓動が残る。
+
+【カットへ反映する箇所】
+・カット1の望遠では檜皮葺の深い軒を画面上部に大きく入れ、画面左下の二人は5メートル離れて向かい合う。背景は白い雨の幕。
+・カット2・4・6・9・11・13の足元は、濡れた檜板と浅い雨水。プローブ撮影では手前の飛沫を大きく見せる。
+・カット5・8・10・12の白い背景は谷側の豪雨。カット7のカメラは本堂の深い軒の下から舞台へ急降下する。カット8で女が退くのは谷側の欄干の手前。向こう側の雨が突風で舞台へ吹き込み、女の輪郭を包む。
+・赤い長衣の動きは十二単の重ね袖と裾に引き継ぐ。男の左頬の細い傷はカット6、羽織の左袖の裂けはカット7で生じ、その後も画面に残る。
+・カット13の最後は、暗い木の軒と白い豪雨を背にして口づけを交わす二人のシルエット。風に持ち上がっていた十二単の重い裾が、濡れた板へゆっくり落ちる。
+````
+
+<a id="prompt-a-red-paper-boat"></a>
+
+### A red paper boat
+
+[@morphedai](https://x.com/morphedai/status/2129986368831197639) · [Prompt source 1](https://x.com/morphedai/status/2129986566089289894)
+
+````text
+STYLE + CAMERA: 16:9. One continuous take, 45 seconds, no cuts. Photoreal documentary footage shot at ground level on a cinema camera with a 28mm lens, the lens a few centimetres above the wet cobblestones, moving alongside the gutter in real time. Overcast afternoon rain, true-to-life colour, wet reflections on stone, real water physics: water curls around obstacles, splashes have weight, wet paper sags and darkens.
+
+SETTING: an old European market street in heavy rain. A fruit stall with crates of oranges under a red-and-white striped canvas awning. A stone gutter runs along the kerb and ends in a shallow puddle beside an iron drain grate.
+
+CHARACTERS:
+The vendor: Scandinavian woman, early 20s, damp blonde hair tied back, bright yellow rain jacket, green rubber boots.
+A delivery man pushing a rolling cart stacked with wooden crates.
+A cyclist in a dark rain cape on a black bicycle.
+
+PROP: one small red paper boat, folded from a single sheet. The same boat, the same red, from 0s to the end.
+
+TIMELINE:
+0-4s [Ground level, wide, the gutter in the foreground] Rain hammers the striped awning. Its canvas sags in a heavy, quivering belly of pooled water. The red paper boat sits stranded on the wet stone at the edge of the gutter.
+4-7s [Continuous] One corner of the awning tips. A thick sheet of water dumps into the gutter with a heavy slap. The surge lifts the red boat and launches it down the gutter.
+7-15s [Ground-level tracking alongside the gutter, moving left to right at water height] The boat rides the current, turning slowly. The water curls around a cobblestone, a bottle cap and a fallen leaf. Rain dimples the surface.
+15-19s [Continuous] The delivery cart rolls across between the camera and the gutter; for one full second its crates hide the boat completely. The boat reappears on the other side, still upright.
+19-25s [Continuous] Ahead, the bicycle rolls through the gutter water. Its bell rings once. Its wake sends a ripple that rocks the boat hard sideways; the wet paper sags at one corner, but the fold holds.
+25-33s [Ground level, wide] The gutter opens into a shallow puddle beside the iron drain grate. The current slows. The boat drifts, turning, toward the grate.
+33-39s [Close, at water height] The rain eases. A hand in a yellow sleeve reaches into frame and lifts the boat out of the shallow water a few centimetres from the grate, still folded, dripping.
+39-45s [The camera rises to eye level with her] The vendor stands up, shakes the water off the boat, and sets it on top of her crate of oranges under the awning. She smiles at it.
+
+AUDIO: steady rain drumming on canvas, the strained creak of the awning, one heavy slap of dumped water at 5 seconds, rushing gutter water, the cart's wheels rattling over cobblestones, bicycle tyres hissing through water, one bright bicycle bell ring at 21 seconds, water dripping from the boat as she lifts it, the rain easing. No music.
+
+CONSISTENCY: one red paper boat, folded, from 0s to the end. The awning stays red and white. The vendor's jacket stays bright yellow. The boat always travels left to right.
+
+CONSTRAINTS: no cuts, no music, no text on screen, no logos or brand marks.
+````
+
+<a id="prompt-gym-mirror-side-bends"></a>
+
+### Gym mirror side bends
+
+[@simonecanciello](https://x.com/simonecanciello/status/2129991220868813283) · [Prompt source 1](https://x.com/simonecanciello/status/2129991220868813283)
+
+````text
+Create a hyper-realistic 10-second vertical 9:16 fitness video featuring the woman from {image1}.
+
+Use {image1} as the exclusive reference for her identity, facial features, body proportions, skin texture, hairstyle and outfit.
+
+Setting: a real commercial gym with dark walls, black rubber flooring, silver exercise machines, mirrors and slightly harsh overhead lighting.
+
+0:00–0:03.7: Medium shot. She stands sideways, gradually rotates her torso toward the camera, slightly lifts her tank top and points toward her obliques while naturally contracting her abs.
+
+0:03.7–0:08.2: Hard cut. She holds a black dumbbell in one hand, raises her opposite arm above her head and performs controlled lateral bends with realistic muscle contractions and weight distribution.
+
+0:08.2–0:10: Hard cut to a wider shot. She places her free hand behind her head and performs another lateral bend. End naturally mid-movement.
+
+Visuals: authentic iPhone footage, natural skin pores, subtle perspiration, realistic muscle movement, imperfect framing, natural shadows and clothing deformation. Maintain consistent character identity across all shots.
+
+Audio: realistic gym ambience, distant machines, metallic weight clinking, ventilation, clothing rustling and natural breathing.
+
+No dialogue, music, captions, beauty filters, cinematic effects or artificial skin smoothing.
+
+The result must look like genuine smartphone footage of a real fitness influencer.
+````
+
+<a id="prompt-jogging-past-the-brownstones"></a>
+
+### Jogging past the brownstones
+
+[@Timmysofine](https://x.com/Timmysofine/status/2130077632926548439) · [Prompt source 1](https://x.com/Timmysofine/status/2130078284893290801)
+
+````text
+A cinematic tracking shot in one continuous take, no cuts. The young woman in the reference image, wearing a light jacket and sneakers, jogs at an easy pace along a quiet city street at golden hour, with warm low sun, long soft shadows and a few cars parked along the road. The camera follows her from the front at a steady distance, moving backward smoothly as she jogs. Her stride is natural and her hair moves gently with the motion. After about twelve seconds she slows down, stops at a crosswalk, catches her breath and smiles into the camera. She says: "This was made with HappyWan on Pika. One photo, one prompt, and I get a video of me talking. Pika is giving up to two weeks of unlimited HappyWan generations, so go try it." Realistic skin texture, natural motion at normal real-world speed, shallow depth of field, warm cinematic color. Her voice is clear. Soft ambient music plays at a very low volume, with footsteps and light city sound underneath.
+````
+
+<a id="prompt-the-day-before-the-wedding"></a>
+
+### The day before the wedding
+
+[@morphedai](https://x.com/morphedai/status/2129983974374298028) · [Prompt source 1](https://x.com/morphedai/status/2129984221297193156)
+
+````text
+STYLE + CAMERA: Vertical 9:16, 15 seconds, a short scene in five shots with hard cuts, handheld, real barbershop, soft daylight from the shop window, true-to-life colour, natural skin texture with pores, real hair. A small barbershop with a big mirror, a black leather chair, white tiles.
+
+CHARACTERS:
+The customer: Scandinavian man, mid 20s, thick light-brown hair, black barber cape around his neck.
+The barber: Scandinavian woman, mid 20s, dark hair in a high ponytail, black T-shirt, small tattoos on her forearms.
+
+TIMELINE:
+0-3s [Close, over his shoulder into the mirror] The clipper is already buzzing up the back of his head; cut hair falls onto the black cape. He grins at his reflection and says: "She said yes."
+3-5s [Insert, extreme close-up of the clipper] The plastic guard pops off the clipper with a click and bounces onto the white tiles. The bare blade has already run up through his hair.
+5-7s [Close on the barber's eyes] She freezes. The buzzing stops.
+7-11s [Close, from behind his head] His fingers reach up and find a bald strip running straight up the back of his head. He rubs it slowly.
+11-15s [Mirror, both faces, held] Long, awkward silence. He says quietly: "The wedding's tomorrow." She doesn't move.
+
+AUDIO: the clipper's buzz close to the mic, the click of the guard popping off, the plastic bouncing on tile, sudden silence when the buzzing stops, his fingertips on stubble, his two lines, the hum of the street outside. No music.
+
+CONSTRAINTS: no music, no narration, no text on screen, no logos or brand marks.
+````
+
+<a id="prompt-midnight-flame"></a>
+
+### Midnight flame
+
+[@maell55](https://x.com/maell55/status/2130120520104284583) · [Prompt source 1](https://x.com/maell55/status/2130120520104284583)
+
+````text
+Kaen Ignis — 10-Second Anime Scene: “Midnight Flame”**
+
+**Character details:** Kaen has long, wavy crimson-red hair with golden-orange streaks, ribbon-tied twin buns, glowing amber eyes, flame-shaped earrings, and a playful smile. She wears a black-and-crimson modern kimono with translucent sleeves, golden phoenix embroidery, a wide obi belt, fingerless rune gloves, and thigh-high boots.
+
+**0:00–0:03:** Kaen sits casually on a rooftop overlooking a futuristic city at midnight. Neon advertisements illuminate her flowing hair as the wind carries glowing embers past her.
+
+**0:03–0:06:** She stands, snaps her fingers, and creates a miniature golden phoenix that circles her shoulder before resting on her hand.
+
+**0:06–0:10:** The camera smoothly moves closer. Kaen leans forward with a mischievous smile as the phoenix dissolves into sparkling feathers.
+
+**Kaen:** *“The city's asleep, but my fire is just getting started.”*
+
+**Visual style:** Premium cinematic 2D anime, expressive facial animation, natural lip-sync, detailed flowing hair, neon city skyline, warm golden firelight against cool violet shadows, atmospheric wind, continuous single-shot camera movement, smooth animation, no text or subtitles.
+````
+
+<a id="prompt-death-on-the-dance-floor"></a>
+
+### Death on the dance floor
+
+[@PJaccetturo](https://x.com/PJaccetturo/status/2129977597060960366) · [Prompt source 1](https://x.com/PJaccetturo/status/2129977597060960366)
+
+````text
+[DEATH - SHOW ME - P2 SC4-C - EXT. GARDEN WEDDING DANCE FLOOR, NIGHT, STRING LIGHTS - LATE 20s WEDDING - 10s - 4 SHOTS, HANDHELD, ANAMORPHIC, 180 RULE, NEW ANGLE EVERY SHOT - v2]
+@Image1 - Death. Character appearance only. Ignore the grey background, split panels and the wooden staff; no staff or scythe in this scene.
+@Image2 - Jessie, late 20s, the bride. Character appearance only: exact face, long light brown hair half up, simple white lace wedding dress, short veil. Ignore the white background and split panels.
+@Image3 - Garden wedding venue at night. Environment and layout only, never copy framing: wooden dance floor under rows of warm string lights, trees and a white tent at the edges, deep night beyond.
+@Image4 - Lighting, grade and mood reference only, never copy framing or the people in it.
+LOOK: A frame from a large-budget live-action feature, photographed, never rendered, never CGI. Native 21:9, 2.39:1, vintage 2x anamorphic glass, wide open, shallow depth of field. Elongated VERTICAL oval bokeh on every string-light bulb behind them; edge falloff, gentle barrel curve, natural vignette, soft halation on the bulbs. Real 35mm film, tungsten-balanced 500-speed colour negative grain.
+LIGHTING: Grade of @Image3 and @Image4. Night. The only light is the warm string lights overhead and around the floor, a soft warm top light on faces, a warm rim on Jessie's veil and on the edge of Death's hood and skull, deep dark beyond the lights. Faces readable with catchlights. Never flat, never daylight.
+REALISM: Real skin, freckles, flushed happy cheeks, a few loose strands of hair. Real lace and tulle with weight. Guests are soft, dark, out of focus shapes dancing in the background, never sharp, never looking at camera. Death is real weathered bone and worn black velvet.
+GEOGRAPHY AND 180 LOCK: Jessie is always frame LEFT of Death, Death always frame RIGHT. He starts at the dark edge of the dance floor; she comes to him and pulls him into the light. The camera stays on the dance-floor side and never crosses: screen direction holds across every cut.
+CONTINUITY LOCK: Exactly ONE Jessie and ONE Death, never doubled. Background guests stay soft and anonymous; no one reacts to Death. Death's eye sockets stay dark; nothing glows. Death's skull is rigid bone: no jaw movement, no facial expression.
+COSTUME LOCK: Jessie as @Image2. Death as @Image1, hood up.
+CAMERA, HANDHELD THROUGHOUT: Photoreal live-action cinema, native 21:9, 2.39:1, vintage 2x anamorphic. Real operator-held camera moving among the dancers like a wedding shooter: constant organic shake and breathing, a slight bob with the operator's steps, quick imperfect reframes that land a beat late, focus that hunts and breathes. Never locked off, never gimbal-smooth, never violent. Lenses: 35mm (63 degree FOV) wide, 50mm (47 degree) medium, 85mm (29 degree) close. Every shot a NEW perspective. HARD CUTS. No zoom. No cloning.
+BRIEF: Her wedding, late twenties. Death has been at every big moment of her life, always at the edge. Tonight she won't let him stay there. She drags him onto the dance floor, and he is terrible at it: he steps on her feet the whole song, and she doesn't care. Register: warm, romantic, gently comic, never horror.
+WHO IS WHO: Jessie, the bride in white, frame LEFT. Death, the hooded skeleton in the black robe, frame RIGHT.
+DIALOGUE: None. Nobody speaks.
+VOICE: Jessie only, never words: a delighted laugh when he steps on her foot.
+ACTING TASK:Jessie - GOAL: get him into her life, properly, tonight. TACTIC: take both his hands and walk backwards, pulling, smiling at him until he gives in.
+Death - GOAL: stay out of the way. OBSTACLE: she won't let go. TACTIC: lean back and resist politely, then give up and dance stiffly, watching his own feet, getting it wrong with great concentration.
+SHOT 1 (0-3s) - WIDE, 35mm, 63 degree, handheld at chest height from the edge of the crowd, only one soft out-of-focus shoulder at the very edge of frame, guests dancing with their backs mostly to camera. Everything visible in the first frame: the dance floor under the string lights, soft guests dancing, Death standing alone at the dark edge of the floor at frame RIGHT, half out of the light. Jessie, frame LEFT, in her dress, sees him and starts toward him.
+SHOT 2 (3-5.5s) - MEDIUM, 50mm, 47 degree, handheld at the edge of the floor, a new axis. Focus on their hands. Jessie takes both of his bony hands in hers and leans back, pulling. Death leans back the other way, resisting, then lets himself be pulled one stiff step into the light.
+SHOT 3 (5.5-7.5s) - CLOSE, 85mm, 29 degree, handheld at floor level among the feet, the wooden boards and string-light reflections in the soft foreground. Her white satin shoes and the hem of her dress; his heavy dark boot under the black robe lands squarely on top of her satin toes and presses down; her foot jerks and lifts.
+SHOT 4 (7.5-10s) - TWO-SHOT, MEDIUM CLOSE, 50mm, 47 degree, handheld from one side only with small drifts, never circling, string-light bokeh behind. Jessie stays frame LEFT and Death frame RIGHT for the whole shot. She winces, then bursts out laughing and keeps dancing with him, her hand on his shoulder. Death looks down at his feet, then at her, and keeps going stiffly. Hold.
+SOUND: <the murmur of a party>, <glasses clinking somewhere>, <shoes shuffling on wooden boards>, <a soft thud of his boot>, <her surprised laugh>, <velvet and tulle brushing>. No music, no score, no subtitles, no on-screen text.
+STRICTLY EXCLUDE: no guest looking at Death or at camera; no sharp background faces; no words; no kiss; no scythe or staff; no readable signs; no repeated camera angle; no crossing the axis; no duplicated characters; no frozen opening frame.
+````
+
+<a id="prompt-a-daisy-for-death"></a>
+
+### A daisy for Death
+
+[@PJaccetturo](https://x.com/PJaccetturo/status/2129977593625784754) · [Prompt source 1](https://x.com/PJaccetturo/status/2129977593625784754)
+
+````text
+[DEATH - SHOW ME - P1 SC2-A - EXT. HOSPITAL GARDEN, LATE AFTERNOON, GOLDEN BACKLIGHT - THE FLOWER - 15s - 4 SHOTS, 
+CAMERA B DOLLY AND SLIDER, ANAMORPHIC, 180 RULE, NEW ANGLE EVERY SHOT - v2]
+@Image1 - Death. Character appearance only. Ignore the grey background, split panels and the wooden staff.
+@Image2 - Jessie, age 7. Character appearance only: exact face, freckles, soft pink knit beanie, lavender pajamas with white piping, cream knit cardigan, white hospital wristband on her RIGHT wrist. Ignore the white background and split panels.
+@Image3 - Hospital garden. Environment and layout only, never copy framing: red-brick hospital wing, one big shade tree, a green park bench under it, mown lawn, flower beds.
+@Image4 - The daisy. Its exact look and setting only: a single daisy with pure white petals and a yellow centre on a thin stem, alone in the grass. The petals stay pure white in every shot, never tinted orange or gold by the sunlight.
+@Image5 - Lighting and grade reference only, never copy framing or the child in it: low warm sun behind the tree, rim light, glowing grass. Her hair in this image is not used; Jessie always wears the pink beanie.
+@Image6 - IV pole with a fluid bag. Prop appearance only. Ignore the white background and the figure.
+@Image7 - Scythe. Prop appearance only. Ignore the grey background and the figure.
+LOOK: Real 35mm film, daylight-balanced 250-speed colour negative grain; photographed, never rendered, never CGI. Native 21:9, 2.39:1, vintage 2x anamorphic, rectilinear, each lens locked for its whole shot, wide open. Elongated VERTICAL oval highlights on the sun glints through the leaves; edge falloff, gentle barrel curve, natural vignette, soft halation around the sun. 
+FLARE LOCK: at most one faint thin warm-orange horizontal streak off the sun, SHOT 1 only, kept high in the leaves above both characters, never crossing a face, Death's skull or his hood. SHOTS 2, 3 and 4 have no flare at all.
+LIGHTING: Grade of @Image5. One source: the low late-afternoon sun just above the horizon, behind the tree and behind both characters. Contre-jour: warm rim light on the edge of Jessie's beanie, cardigan and cheek, and on the edge of Death's hood and skull; the sides of them facing camera sit in soft warm shade, faces still readable with catchlights. The grass glows backlit, pollen and dust float in the sun shafts. Never flat midday light, never overcast.
+REALISM: Real child's skin, pores, freckles, slightly pale, tired eyes that are brighter today. Real lawn with clover and uneven blades. Death is real weathered bone and worn, dusty black velvet that drags in the grass.
+GEOGRAPHY AND 180 LOCK: The daisy grows alone in the lawn between them. Jessie crouches on frame LEFT of the daisy, her IV pole standing beside her on her left, her left hand holding it. Death crouches on frame RIGHT of the daisy, facing her across it, his long frame folded awkwardly onto his heels, robe pooled on the grass. The tree and the sun are behind them, centred between them. The camera stays on the open-lawn side of the line between Jessie and Death for every shot and never crosses: Jessie always looks frame RIGHT, Death always looks frame LEFT. Nobody switches places.
+PROPS LOCK: Exactly ONE daisy, ONE IV pole, ONE scythe. The scythe from @Image7 lies flat in the grass behind Death, set down and forgotten, never held in this scene. The IV line runs from the bag down to the back of her right hand.
+CONTINUITY LOCK: Exactly ONE Jessie and ONE Death, never doubled, no other people, no nurses, no patients on the bench. Death's eye sockets stay dark; nothing glows. Death's skull is rigid bone: no jaw movement, no facial expression.
+COSTUME LOCK: Jessie as @Image2 with the pink beanie on in every shot. Death as @Image1 with the hood up, every shot.
+CAMERA B, ABSOLUTE: Photoreal live-action cinema, native 21:9, 2.39:1, vintage 2x anamorphic. Coverage across focal lengths: 35mm (63 degree FOV) wide, 85mm (29 degree) close-ups, 50mm (47 degree) two-shot. Smooth dolly and slider, a gentle handheld breath, no shake. Every shot finds a NEW perspective, a different height, distance and axis, never a similar angle twice. 180 RULE as above; screen direction holds across every cut. Motivated rack focus. No zoom. HARD CUTS. No cloning.
+BRIEF: Jessie, 7, is finally well enough to go outside. Death has followed her out, the way he follows her everywhere now, still unsure why he hasn't taken her. She is showing him something; he doesn't know what a flower is for. When he copies her and smells it, it is the first thing he has ever smelled, and it stops him. The audience feels wonder, then warmth, with a small laugh at how seriously he does it. Register: gentle, sunlit, tender, lightly comic, never cute, never horror.
+WHO IS WHO: Jessie, the small girl in the pink beanie and cream cardigan, always frame LEFT. Death, the hooded skeleton in the black robe, always frame RIGHT.
+VOICES (text only): JESSIE: a small, clear seven-year-old voice, soft and a little hoarse from the hospital, bright and matter-of-fact, the way a child gives instructions; never precocious, never theatrical.
+DIALOGUE LOCK: this one line is the only speech in the clip, exactly as written, no ad-libs, spoken in SHOT 4:1. Jessie: English: {Come back tomorrow. We'll do another thing.}Death never speaks.
+ACTING TASK:Jessie - GOAL: teach her visitor something good. OBSTACLE: he is stiff and doesn't get it. TACTIC: show him, then wait for him to copy her. Her eyes check his reaction the whole time. Natural blinking, small swallows, breath visible in her shoulders.
+Death - GOAL: understand what she is doing. OBSTACLE: he has never had a body that feels anything. TACTIC: copy her exactly, slowly and seriously, like a student. His acting lives in posture, hesitation and his hands: a pause before he leans in, a small held stillness after. No skull turns except where written, no nods, no tilts.
+SHOT 1 (0-4s) - THE FLOWER - WIDE, 35mm, 63 degree, LOW at lawn level from the open-lawn side, three-quarter view toward the tree and the sun, a slow lateral slider drift. Everything visible in the very first frame: Jessie crouched on frame LEFT holding her IV pole, Death crouched on frame RIGHT facing her, the single daisy in the grass between them, the scythe lying in the grass behind Death, the tree, bench and brick hospital wing behind them, the sun low behind the tree. Focus locked on the daisy and Jessie, camera 3 m away; blades of grass in the foreground melt into soft blur. Jessie leans in toward the daisy and points at it with her free hand. Death looks down at it, uncertain.
+SHOT 2 (4-7s) - SHE SMELLS IT - CLOSE-UP, 85mm, 29 degree, at her eye level from slightly in front of her, a slow push on the slider. Focus locked on her face and the daisy, camera 1.2 m away; the sun behind her blooms into soft halation and vertical ovals in the leaves. In order, each step its own beat: she bends to the daisy; her eyes close; she takes one slow deep breath in through her nose; a small satisfied smile; her eyes open and flick frame RIGHT to Death, checking that he is watching.
+SHOT 3 (7-11s) - HE COPIES HER - MEDIUM CLOSE-UP, 85mm, 29 degree, LOW at flower height on the near side, looking slightly up at Death across the soft daisy in the foreground, a slow lateral dolly. Focus starts on the daisy, then racks to his skull as he leans in. A thin warm rim on the edge of his hood and cheekbone; the daisy's petals stay pure white. In order, each step its own beat: Death hesitates; he leans down, stiff and careful, his whole body folding toward the flower; his skull stops a few centimetres above it; his robe shoulders rise once, slowly, with an exaggerated inhale; then he goes completely still. A long held beat: the first thing he has ever smelled. His bony fingers on his knee curl very slightly. Pollen drifts across the backlight.
+SHOT 4 (11-15s) - COME BACK TOMORROW - TWO-SHOT, MEDIUM, 50mm, 47 degree, at their crouched height from a new axis further round on the open-lawn side, a very slow dolly push. Focus on both, camera 2.5 m away; the daisy sits soft in the low foreground between them, the sun flaring warm behind the tree. Death is still bent over the daisy, motionless; a thin warm rim of sun runs along the top of his skull and brow so the skull reads clearly inside the hood, never lost in shadow. Jessie watches him, delighted, then says line 1, bright and simple, as if it is obvious: English: {Come back tomorrow. We'll do another thing.} Death slowly lifts his skull from the flower and turns it a little toward her, frame LEFT. He does not answer. Hold on the two of them crouched in the grass.
+SOUND: <light breeze through the leaves>, <distant birdsong>, <faint hospital air-conditioning hum from the brick wing>, <grass brushing against velvet as Death folds down>, <her soft breathing and one deep sniff>, <his long slow inhale, dry and quiet>, <the IV bag tubing tapping the pole>. No music, no score, no subtitles, no on-screen text.
+STRICTLY EXCLUDE: no other people; no Death speaking; no jaw or skull animation beyond the written head lift; no scythe in his hands; no beanie removed; no extra flowers picked or held; no second daisy; no readable text anywhere; no repeated camera angle; no crossing the axis; no duplicated characters; no frozen opening frame.
+````
+
 ## HappyWan (Black Falcon) vs Seedance 2.5 vs Wan 3.0
 
 | Model | Footage and audio | API availability |
 | --- | --- | --- |
-| HappyWan / Black Falcon | Arena clips and creator tests include multi-shot edits. Each card reports the audio track in the posted file. | [Coming Soon](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) |
+| HappyWan / Black Falcon | Arena clips and creator tests include multi-shot edits. Each card reports the audio track in the posted file. | [HappyWan API](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) |
 | Seedance 2.5 | Generate scenes with synchronized audio from text or reference media. | [Seedance 2.5 API](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) |
 | Wan 3.0 | Generate video with sound from text or visual references. | [Wan 3.0 API](https://beatapi.io/wan-3-0-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) |
 
 ## Frequently asked questions
 
-**What is HappyWan?** Creators have shared early video tests under the HappyWan (Happy Wan) name. This gallery links 150+ clips and the instructions their authors disclosed.
+**What is HappyWan?** HappyWan is Alibaba’s video generation model. This gallery links 200+ clips and the instructions their authors disclosed.
 
-**Is Black Falcon the same as Wan 4.0?** Black Falcon is the anonymous Arena label. A reported frontend mapping led to the Wan 4.0 and HappyWan attribution. Official confirmation is pending. [Arena and naming guide](https://beatapi.io/blog/what-is-happywan?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)
+**Is Black Falcon the same as Wan 4.0?** Higgsfield confirmed that Black Falcon was HappyWan. Alibaba uses HappyWan as the product name. Wan 4.0 is a community shorthand. [Higgsfield](https://x.com/higgsfield/status/2129964158141775933)
 
-**Is there a public HappyWan API on BeatAPI?** The December 7 catalog listed no HappyWan model ID or price. Check the [HappyWan API](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts).
+**Is there a public HappyWan API on BeatAPI?** Yes. BeatAPI lists three resolutions for model ID `happywan`. See the [HappyWan API](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts).
 
 **Which video APIs can I use today?** [Seedance 2.5](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [Seedance 2.5 Flash](https://beatapi.io/seedance-2.5-flash-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [MAGI-2](https://beatapi.io/magi-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [Wan 3.0](https://beatapi.io/wan-3-0-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts).
 
 ## More BeatAPI galleries
 
-**Watch on BeatAPI** · [Watch all 150+ videos on BeatAPI →](https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [Seedance 2.5](https://beatapi.io/seedance-2-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [MAGI-2](https://beatapi.io/magi-2-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)
+**Watch on BeatAPI** · [Watch all 200+ videos on BeatAPI →](https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [Seedance 2.5](https://beatapi.io/seedance-2-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [MAGI-2](https://beatapi.io/magi-2-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)
 
 **GitHub repositories** · [Seedance 3](https://github.com/BeatAPI/awesome-seedance-3-prompts) · [Seedance 2.5](https://github.com/BeatAPI/awesome-seedance-2-5-prompts) · [MAGI-2](https://github.com/BeatAPI/awesome-magi-2-prompts) · [FLUX 3.1](https://github.com/BeatAPI/awesome-flux-3-1-prompts) · [Wan 3.0](https://github.com/BeatAPI/awesome-wan-3-0-prompts)
