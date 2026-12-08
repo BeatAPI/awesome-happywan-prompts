@@ -19,7 +19,14 @@
       "happy-wan",
       "wan-4-0",
       "ai-video-prompts",
-      "video-generation"
+      "video-generation",
+      "happywan-api",
+      "happy-wan-1-0",
+      "video-api",
+      "image-to-video",
+      "reference-to-video",
+      "ai-video-api",
+      "wan"
     ]
   },
   "socialPreview": "https://cdn.beatapi.io/prompt-gallery/happywan/2da90e5ad03cfadd4766ca9b5f41532f5acaa2ebe983a85631159988f7dc51f0.webp",

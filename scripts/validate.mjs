@@ -47,6 +47,7 @@ for(const [lang,file] of Object.entries(filenames)){
   if(lang === 'zh') page.pathname = '/zh' + page.pathname;
   const utm='?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts';
   for(const [,href] of raw.matchAll(/(https:\/\/beatapi\.io\/[^)"\s]+)/g)){
+    if (href === 'https://beatapi.io/mcp') continue; // Copyable Streamable HTTP endpoint.
     assert.equal(new URL(href).search,utm,href);
   }
   assert.ok(!/<a href="https:\/\/cdn\.beatapi\.io\/[^"]+\.mp4"/.test(raw));
