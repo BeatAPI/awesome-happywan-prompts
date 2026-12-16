@@ -4,7 +4,7 @@
 
 **[Watch all 200+ videos on BeatAPI →](https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)**
 
-[English](README.md) · [简体中文](README.zh-CN.md)
+[English](README.md) · [简体中文](README.zh-CN.md) · **Watch & Listen:** [YouTube Walkthrough ($6.35 vs $9.00 for 45s 1080p)](https://www.youtube.com/watch?v=Qnx6AUbfR9Y) · [Spotify EP03 (HappyWan vs. Seedance 2.5)](https://open.spotify.com/episode/2kii9XG2Zqzkv6Bv00CXoa)
 
 Higgsfield introduced HappyWan under the anonymous Black Falcon label in its Arena. Alibaba released the model as **HappyWan**. **Wan 4.0** is a community name. [Higgsfield](https://x.com/higgsfield/status/2129964158141775933) · [Arena](https://higgsfield.ai/arena)
 
@@ -12,7 +12,7 @@ Higgsfield introduced HappyWan under the anonymous Black Falcon label in its Are
 
 ## Developer Ecosystem & Integrations
 
-[Hosted MCP](https://beatapi.io/mcp) · [MCP server](https://github.com/erickkkyt/happywan-mcp) · [Python / Node SDK](https://github.com/erickkkyt/happywan-api-sdk) · [n8n](https://github.com/erickkkyt/n8n-nodes-happywan) · [ComfyUI](https://github.com/erickkkyt/comfyui-happywan)
+[Hosted MCP](https://beatapi.io/mcp) · [HappyWan API](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [API Starter Kit](https://github.com/BeatAPI/happywan-api) · [MCP Server](https://github.com/BeatAPI/happywan-mcp) · [ComfyUI Nodes](https://github.com/BeatAPI/happywan-comfyui) · [n8n Node](https://github.com/BeatAPI/n8n-nodes-happywan)
 
 **BeatAPI prices, December 8, 2026.** 480p **$0.0353/s** · 720p **$0.0706/s** · 1080p **$0.1412/s**. The gateway rates are about 29% below Alibaba Cloud's Singapore list. Generate 4–45 seconds with synced audio and up to 70 references (50 images, 10 videos and 10 audio clips). Reference video time also counts toward the bill. [HappyWan API and pricing](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)
 

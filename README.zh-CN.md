@@ -4,7 +4,7 @@
 
 **[前往 BeatAPI 观看全部 200+ 段视频 →](https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)**
 
-[English](README.md) · [简体中文](README.zh-CN.md)
+[English](README.md) · [简体中文](README.zh-CN.md) · **视频与播客：** [YouTube 实测：45 秒 1080p 价格对比（$6.35 vs $9.00）](https://www.youtube.com/watch?v=Qnx6AUbfR9Y) · [Spotify EP03（HappyWan vs. Seedance 2.5）](https://open.spotify.com/episode/2kii9XG2Zqzkv6Bv00CXoa)
 
 HappyWan 曾在 Higgsfield Arena 以 Black Falcon 为代号匿名测试。阿里发布的模型正式名称为 **HappyWan**，**Wan 4.0** 是社区称呼。 [Higgsfield](https://x.com/higgsfield/status/2129964158141775933) · [Arena](https://higgsfield.ai/arena)
 
@@ -12,9 +12,9 @@ HappyWan 曾在 Higgsfield Arena 以 Black Falcon 为代号匿名测试。阿里
 
 ## 开发者生态与集成
 
-[托管 MCP](https://beatapi.io/mcp) · [本地 MCP 服务](https://github.com/erickkkyt/happywan-mcp) · [Python / Node SDK](https://github.com/erickkkyt/happywan-api-sdk) · [n8n](https://github.com/erickkkyt/n8n-nodes-happywan) · [ComfyUI](https://github.com/erickkkyt/comfyui-happywan)
+[托管 MCP](https://beatapi.io/mcp) · [HappyWan API 官网](https://beatapi.io/zh/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [API 客户端](https://github.com/BeatAPI/happywan-api) · [本地 MCP 服务](https://github.com/BeatAPI/happywan-mcp) · [ComfyUI 节点](https://github.com/BeatAPI/happywan-comfyui) · [n8n 节点](https://github.com/BeatAPI/n8n-nodes-happywan)
 
-**BeatAPI 单价速览（2026-12-08 核对网关价）。** 480p **$0.0353/秒** · 720p **$0.0706/秒** · 1080p **$0.1412/秒**，比阿里云新加坡常规价低约 29%。单次生成 4–45 秒同步音视频，最多可传 50 张图、10 段视频、10 段音频，共 70 份参考素材；参考视频时长计入费用。[HappyWan API 参数与价格](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)
+**BeatAPI 单价速览（2026-12-08 核对网关价）。** 480p **$0.0353/秒** · 720p **$0.0706/秒** · 1080p **$0.1412/秒**，比阿里云新加坡常规价低约 29%。单次生成 4–45 秒同步音视频，最多可传 50 张图、10 段视频、10 段音频，共 70 份参考素材；参考视频时长计入费用。[HappyWan API 参数与价格](https://beatapi.io/zh/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)
 
 ## 浏览视频
 
