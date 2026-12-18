@@ -4,7 +4,7 @@
 
 Source-backed **HappyWan** (formerly **Black Falcon** in Higgsfield Arena; community shorthand **Wan 4.0**) video prompts and 214 creator-verified clips, curated by [BeatAPI](https://beatapi.io?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts).
 
-**[Live Prompt Gallery](https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[Use HappyWan API](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[API Docs](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[简体中文](./README.zh-CN.md)** · **[All 214 Clips & 38 Prompts](#original-prompts)**
+**[Live Prompt Gallery](https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[Use HappyWan API](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[API Docs](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[简体中文](./README.zh-CN.md)** · **[All 214 Clips & 38 Prompts](#original-prompts)** · **[RapidAPI](https://rapidapi.com/kh844257437/api/happywan-api-ai-video-generator-with-native-audio)**
 
 [Animation (62)](#cat-animation) · [Everyday life (58)](#cat-everyday) · [Science fiction (36)](#cat-scifi) · [Action (33)](#cat-action) · [Visual effects (25)](#cat-visual) · [Original Prompts (38)](#original-prompts)
 
@@ -3213,6 +3213,12 @@ Higgsfield introduced HappyWan under the anonymous Black Falcon label in its Are
 **Is there a public HappyWan API on BeatAPI?** Yes. BeatAPI lists three resolutions for model ID `happywan`. See the [HappyWan API](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts).
 
 **Which video APIs can I use today?** [Seedance 2.5](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [Seedance 2.5 Flash](https://beatapi.io/seedance-2.5-flash-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [MAGI-2](https://beatapi.io/magi-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [Wan 3.0](https://beatapi.io/wan-3-0-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts).
+
+## Also Available On
+
+[![Try on RapidAPI](https://img.shields.io/badge/Try%20on-RapidAPI-0055DA?style=flat-square)](https://rapidapi.com/kh844257437/api/happywan-api-ai-video-generator-with-native-audio)
+
+- **RapidAPI Hub:** [HappyWan API on RapidAPI](https://rapidapi.com/kh844257437/api/happywan-api-ai-video-generator-with-native-audio) — official BeatAPI access channel on RapidAPI Hub
 
 ## More BeatAPI galleries
 
