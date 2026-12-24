@@ -48,7 +48,7 @@ export function render(lang) {
   const collection = link('happywan-prompts');
   const apiUrl = link('happywan-api');
   const pricingUrl = link('pricing', false);
-  const docsUrl = 'https://docs.beatapi.io/quick-guide' + tracking;
+  const docsUrl = 'https://beatapi.io/docs/quick-guide' + tracking;
   const text = (en, cn) => (zh ? cn : en);
 
   const prompts = cases.filter((c) => c.prompt);

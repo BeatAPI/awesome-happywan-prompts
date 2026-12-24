@@ -4,7 +4,7 @@
 
 Source-backed **HappyWan** (formerly **Black Falcon** in Higgsfield Arena; community shorthand **Wan 4.0**) video prompts and 214 creator-verified clips, curated by [BeatAPI](https://beatapi.io?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts).
 
-**[Live Prompt Gallery](https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[Use HappyWan API](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[API Docs](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[简体中文](./README.zh-CN.md)** · **[All 214 Clips & 38 Prompts](#original-prompts)** · **[RapidAPI](https://rapidapi.com/kh844257437/api/happywan-api-ai-video-generator-with-native-audio)**
+**[Live Prompt Gallery](https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[Use HappyWan API](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[API Docs](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[简体中文](./README.zh-CN.md)** · **[All 214 Clips & 38 Prompts](#original-prompts)** · **[RapidAPI](https://rapidapi.com/kh844257437/api/happywan-api-ai-video-generator-with-native-audio)**
 
 [Animation (62)](#cat-animation) · [Everyday life (58)](#cat-everyday) · [Science fiction (36)](#cat-scifi) · [Action (33)](#cat-action) · [Visual effects (25)](#cat-visual) · [Original Prompts (38)](#original-prompts)
 
@@ -3194,7 +3194,7 @@ Higgsfield introduced HappyWan under the anonymous Black Falcon label in its Are
 
 ## Developer Ecosystem & Integrations
 
-[HappyWan API](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [API Docs](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [API Starter Kit](https://github.com/BeatAPI/happywan-api) · [MCP Server](https://github.com/BeatAPI/happywan-mcp) · [ComfyUI Nodes](https://github.com/BeatAPI/happywan-comfyui) · [n8n Node](https://github.com/BeatAPI/n8n-nodes-happywan)
+[HappyWan API](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [API Docs](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [API Starter Kit](https://github.com/BeatAPI/happywan-api) · [MCP Server](https://github.com/BeatAPI/happywan-mcp) · [ComfyUI Nodes](https://github.com/BeatAPI/happywan-comfyui) · [n8n Node](https://github.com/BeatAPI/n8n-nodes-happywan)
 
 ## HappyWan (Black Falcon) vs Seedance 2.5 vs Wan 3.0
 

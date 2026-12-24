@@ -4,7 +4,7 @@
 
 由 [BeatAPI](https://beatapi.io/zh?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) 整理托管的 **HappyWan**（Higgsfield Arena 匿名代号 **Black Falcon**，社区简称 **Wan 4.0**）214 个实片案例与 38 条作者公开原词。
 
-**[在线提示词画廊](https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[使用 HappyWan API](https://beatapi.io/zh/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[价格方案](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[API 文档](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[English](./README.md)** · **[全部 214 案例与 38 条原词](#original-prompts)**
+**[在线提示词画廊](https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[使用 HappyWan API](https://beatapi.io/zh/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[价格方案](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[API 文档](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[English](./README.md)** · **[全部 214 案例与 38 条原词](#original-prompts)**
 
 [动画 (62)](#cat-animation) · [日常 (58)](#cat-everyday) · [科幻 (36)](#cat-scifi) · [动作 (33)](#cat-action) · [视觉特效 (25)](#cat-visual) · [原始提示词 (38)](#original-prompts)
 
@@ -3194,7 +3194,7 @@ HappyWan 曾在 Higgsfield Arena 以 Black Falcon 为代号匿名测试。阿里
 
 ## 开发者生态与集成
 
-[HappyWan API 官网](https://beatapi.io/zh/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [API 文档](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [API 客户端](https://github.com/BeatAPI/happywan-api) · [本地 MCP 服务](https://github.com/BeatAPI/happywan-mcp) · [ComfyUI 节点](https://github.com/BeatAPI/happywan-comfyui) · [n8n 节点](https://github.com/BeatAPI/n8n-nodes-happywan)
+[HappyWan API 官网](https://beatapi.io/zh/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [API 文档](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [API 客户端](https://github.com/BeatAPI/happywan-api) · [本地 MCP 服务](https://github.com/BeatAPI/happywan-mcp) · [ComfyUI 节点](https://github.com/BeatAPI/happywan-comfyui) · [n8n 节点](https://github.com/BeatAPI/n8n-nodes-happywan)
 
 ## HappyWan（Black Falcon）、Seedance 2.5 与 Wan 3.0 对比
 
