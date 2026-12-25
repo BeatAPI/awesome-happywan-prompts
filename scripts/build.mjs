@@ -39,7 +39,7 @@ const escape = (s) =>
     .replaceAll('>', '&gt;')
     .replaceAll('"', '&quot;');
 
-export const tracking = '?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts';
+export const tracking = '?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts';
 
 export function render(lang) {
   const zh = lang === 'zh';
