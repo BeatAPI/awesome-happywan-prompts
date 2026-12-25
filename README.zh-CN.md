@@ -1,10 +1,10 @@
-<p align="center"><a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts"><img src="./assets/readme-hero.webp" alt="Awesome HappyWan / Black Falcon Prompts — BeatAPI video gallery" width="100%" /></a></p>
+<p align="center"><a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts"><img src="./assets/readme-hero.webp" alt="Awesome HappyWan / Black Falcon Prompts — BeatAPI video gallery" width="100%" /></a></p>
 
 # Awesome HappyWan（Black Falcon）视频提示词画廊
 
-由 [BeatAPI](https://beatapi.io/zh?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) 整理托管的 **HappyWan**（Higgsfield Arena 匿名代号 **Black Falcon**，社区简称 **Wan 4.0**）214 个实片案例与 38 条作者公开原词。
+由 [BeatAPI](https://beatapi.io/zh?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts) 整理托管的 **HappyWan**（Higgsfield Arena 匿名代号 **Black Falcon**，社区简称 **Wan 4.0**）214 个实片案例与 38 条作者公开原词。
 
-**[在线提示词画廊](https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[使用 HappyWan API](https://beatapi.io/zh/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[价格方案](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[API 文档](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[English](./README.md)** · **[全部 214 案例与 38 条原词](#original-prompts)**
+**[在线提示词画廊](https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts)** · **[使用 HappyWan API](https://beatapi.io/zh/happywan-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts)** · **[价格方案](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts)** · **[API 文档](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts)** · **[English](./README.md)** · **[全部 214 案例与 38 条原词](#original-prompts)**
 
 [动画 (62)](#cat-animation) · [日常 (58)](#cat-everyday) · [科幻 (36)](#cat-scifi) · [动作 (33)](#cat-action) · [视觉特效 (25)](#cat-visual) · [原始提示词 (38)](#original-prompts)
 
@@ -15,416 +15,416 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#graffiti-kid"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/470793b989ffd01aeeaef717cf5f5186aa456a5223ad2f1dbdb493b603bb113e.webp" alt="给灰色城市上色的涂鸦少年" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#graffiti-kid"><strong>给灰色城市上色的涂鸦少年</strong></a><br>
-<a href="https://x.com/hellorob/status/2129413632870216115">@hellorob</a> · <a href="#prompt-graffiti-kid">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#graffiti-kid">视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#graffiti-kid">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#graffiti-kid"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/470793b989ffd01aeeaef717cf5f5186aa456a5223ad2f1dbdb493b603bb113e.webp" alt="给灰色城市上色的涂鸦少年" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#graffiti-kid"><strong>给灰色城市上色的涂鸦少年</strong></a><br>
+<a href="https://x.com/hellorob/status/2129413632870216115">@hellorob</a> · <a href="#prompt-graffiti-kid">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#graffiti-kid">视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#graffiti-kid">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#classroom-idol"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5aa4b55a9e70b0a6cf159bde7503e320de2757c5022f0e19e435a52cc589ec9e.webp" alt="教室变成偶像舞台" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#classroom-idol"><strong>教室变成偶像舞台</strong></a><br>
-<a href="https://x.com/Naonekozamurai/status/2129529184385126715">@Naonekozamurai</a> · <a href="#prompt-classroom-idol">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#classroom-idol">视频</a><br>
-<sub>Black Falcon · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#classroom-idol">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#classroom-idol"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5aa4b55a9e70b0a6cf159bde7503e320de2757c5022f0e19e435a52cc589ec9e.webp" alt="教室变成偶像舞台" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#classroom-idol"><strong>教室变成偶像舞台</strong></a><br>
+<a href="https://x.com/Naonekozamurai/status/2129529184385126715">@Naonekozamurai</a> · <a href="#prompt-classroom-idol">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#classroom-idol">视频</a><br>
+<sub>Black Falcon · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#classroom-idol">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#golden-dragon-sheet"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9cdfd7645a9ccbbce1b5ab7391597d3dc118c097b1380e30d769786279fcbe96.webp" alt="角色设定图上方的金龙" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#golden-dragon-sheet"><strong>角色设定图上方的金龙</strong></a><br>
-<a href="https://x.com/Mayz1169/status/2129514196308246939">@Mayz1169</a> · <a href="#prompt-golden-dragon-sheet">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#golden-dragon-sheet">视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#golden-dragon-sheet">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-woollen-forecast"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/585ae063dc992abc1177c2aba28832363f10f60cfb320f0179052dd6e10eae3b.webp" alt="羊毛村的天气预报" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-woollen-forecast"><strong>羊毛村的天气预报</strong></a><br>
-<a href="https://x.com/ailker/status/2129702325921173649">@ailker</a> · <a href="#prompt-the-woollen-forecast">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-woollen-forecast">视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-woollen-forecast">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#midnight-flame"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/48ce964bec66bedcb05d54feb6139208c9850f2f4b0df004e7178c08b4305108.webp" alt="午夜的火凤凰" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#midnight-flame"><strong>午夜的火凤凰</strong></a><br>
-<a href="https://x.com/maell55/status/2130120520104284583">@maell55</a> · <a href="#prompt-midnight-flame">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#midnight-flame">视频</a><br>
-<sub>HappyWan · 10s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#midnight-flame">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pink-helicopter"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a5059ab2078cd08630c4b14ff15c6de6ce4a75a41693291bf9515a0f0d7af296.webp" alt="飞过丛林的粉色直升机" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pink-helicopter"><strong>飞过丛林的粉色直升机</strong></a><br>
-<a href="https://x.com/axultan/status/2129350181812568210">@axultan</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pink-helicopter">观看视频</a><br>
-<sub>Black Falcon · 44s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pink-helicopter">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#golden-dragon-sheet"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9cdfd7645a9ccbbce1b5ab7391597d3dc118c097b1380e30d769786279fcbe96.webp" alt="角色设定图上方的金龙" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#golden-dragon-sheet"><strong>角色设定图上方的金龙</strong></a><br>
+<a href="https://x.com/Mayz1169/status/2129514196308246939">@Mayz1169</a> · <a href="#prompt-golden-dragon-sheet">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#golden-dragon-sheet">视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#golden-dragon-sheet">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woodland-foragers"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/f68f67b3052f052dba72892b69002fb5662c60f9afc1fd987ddeece90c8a46ee.webp" alt="森林伙伴与红浆果" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woodland-foragers"><strong>森林伙伴与红浆果</strong></a><br>
-<a href="https://x.com/ModengSir/status/2129152518433222969">@ModengSir</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woodland-foragers">观看视频</a><br>
-<sub>Black Falcon · 55s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woodland-foragers">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-woollen-forecast"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/585ae063dc992abc1177c2aba28832363f10f60cfb320f0179052dd6e10eae3b.webp" alt="羊毛村的天气预报" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-woollen-forecast"><strong>羊毛村的天气预报</strong></a><br>
+<a href="https://x.com/ailker/status/2129702325921173649">@ailker</a> · <a href="#prompt-the-woollen-forecast">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-woollen-forecast">视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-woollen-forecast">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woodland-sequel"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/da62f62646e357c96f836da34c0732ef54aa75e65ca12c8744d9457c534c5429.webp" alt="秋日树林里的拾荒小伙伴" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woodland-sequel"><strong>秋日树林里的拾荒小伙伴</strong></a><br>
-<a href="https://x.com/ModengSir/status/2129387003972133071">@ModengSir</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woodland-sequel">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woodland-sequel">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#midnight-flame"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/48ce964bec66bedcb05d54feb6139208c9850f2f4b0df004e7178c08b4305108.webp" alt="午夜的火凤凰" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#midnight-flame"><strong>午夜的火凤凰</strong></a><br>
+<a href="https://x.com/maell55/status/2130120520104284583">@maell55</a> · <a href="#prompt-midnight-flame">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#midnight-flame">视频</a><br>
+<sub>HappyWan · 10s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#midnight-flame">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#city-energy-duel"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/faff6d4b26a7ff623fca02dee89002fb76ebc2a40379c8c8d313d5e4d588aafa.webp" alt="城市上空的能量交锋" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#city-energy-duel"><strong>城市上空的能量交锋</strong></a><br>
-<a href="https://x.com/Ayu_AI_0912/status/2129415153880011028">@Ayu_AI_0912</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#city-energy-duel">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#city-energy-duel">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#violin-forest"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/c8b3c488581a6112f7727dd0da8c6827afb4db0a13d46f534b5a7c1686d63cce.webp" alt="发光森林里的小提琴手" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#violin-forest"><strong>发光森林里的小提琴手</strong></a><br>
-<a href="https://x.com/x_nonotan/status/2129430594555891775">@x_nonotan</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#violin-forest">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#violin-forest">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ice-blue-arena"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/417cadd162ce86634d8542921bc4b6187e4cff24d72fbcac84036bc431601aa3.webp" alt="冰蓝色竞技场对决" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ice-blue-arena"><strong>冰蓝色竞技场对决</strong></a><br>
-<a href="https://x.com/aidoga_lab/status/2129490573820383258">@aidoga_lab</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ice-blue-arena">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ice-blue-arena">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#facing-a-double"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0a521465c2d04040ab07b8ea3dee2047064ad6cb6f807c20fec53c371f1213c5.webp" alt="夕阳下与另一个自己对峙" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#facing-a-double"><strong>夕阳下与另一个自己对峙</strong></a><br>
-<a href="https://x.com/Ayu_AI_0912/status/2129510014356435390">@Ayu_AI_0912</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#facing-a-double">观看视频</a><br>
-<sub>Black Falcon · 43s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#facing-a-double">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pink-helicopter"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a5059ab2078cd08630c4b14ff15c6de6ce4a75a41693291bf9515a0f0d7af296.webp" alt="飞过丛林的粉色直升机" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pink-helicopter"><strong>飞过丛林的粉色直升机</strong></a><br>
+<a href="https://x.com/axultan/status/2129350181812568210">@axultan</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pink-helicopter">观看视频</a><br>
+<sub>Black Falcon · 44s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pink-helicopter">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#water-and-fire"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/302cd53c3705250de8aa86a2219f4fe56fe8c3200f586951d38cf110b85647f7.webp" alt="水与火中的角色参考测试" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#water-and-fire"><strong>水与火中的角色参考测试</strong></a><br>
-<a href="https://x.com/yudotanaka/status/2129511414138278154">@yudotanaka</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#water-and-fire">观看视频</a><br>
-<sub>Black Falcon · 15s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#water-and-fire">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woodland-foragers"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/f68f67b3052f052dba72892b69002fb5662c60f9afc1fd987ddeece90c8a46ee.webp" alt="森林伙伴与红浆果" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woodland-foragers"><strong>森林伙伴与红浆果</strong></a><br>
+<a href="https://x.com/ModengSir/status/2129152518433222969">@ModengSir</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woodland-foragers">观看视频</a><br>
+<sub>Black Falcon · 55s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woodland-foragers">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#runway-dance"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e865787b368aa3d297a636c22b732d9d6b570748bb3745d7dfd918fa015c4628.webp" alt="女孩和两只狗的停机坪舞步" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#runway-dance"><strong>女孩和两只狗的停机坪舞步</strong></a><br>
-<a href="https://x.com/Nezko2026/status/2129441089035936083">@Nezko2026</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#runway-dance">观看视频</a><br>
-<sub>Black Falcon · 21s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#runway-dance">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woodland-sequel"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/da62f62646e357c96f836da34c0732ef54aa75e65ca12c8744d9457c534c5429.webp" alt="秋日树林里的拾荒小伙伴" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woodland-sequel"><strong>秋日树林里的拾荒小伙伴</strong></a><br>
+<a href="https://x.com/ModengSir/status/2129387003972133071">@ModengSir</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woodland-sequel">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woodland-sequel">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#santa-falcon"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/45c898a0062ff2d943cab750ea327fb1ad5b2d099810792e4f2b7260c3983963.webp" alt="戴圣诞帽的猎隼" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#santa-falcon"><strong>戴圣诞帽的猎隼</strong></a><br>
-<a href="https://x.com/jAlpha_create/status/2129536176868704354">@jAlpha_create</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#santa-falcon">观看视频</a><br>
-<sub>Black Falcon · 50s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#santa-falcon">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#three-at-the-mic"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e2905f77e96fccf9a5f88d3cc9f9c7d652153e1edbb03b3a25e8770d6c551b0d.webp" alt="三人在舞台麦克风前" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#three-at-the-mic"><strong>三人在舞台麦克风前</strong></a><br>
-<a href="https://x.com/x_nonotan/status/2129489158993223805">@x_nonotan</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#three-at-the-mic">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#three-at-the-mic">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#anime-sparring"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/fac1412fbac73d0fb41f819ec9a789ab15850cd484b990377eb60f59534bafbf.webp" alt="动画双人对练" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#anime-sparring"><strong>动画双人对练</strong></a><br>
-<a href="https://x.com/AutoIntelliMode/status/2129125370570170673">@AutoIntelliMode</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#anime-sparring">观看视频</a><br>
-<sub>HappyWan · 15s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#anime-sparring">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#little-yellow-hat"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cf337bb6ec28cccb7229c33571cd97c7eccb4406d9816a5830bcf8fee2496f4c.webp" alt="夕阳下的小黄帽" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#little-yellow-hat"><strong>夕阳下的小黄帽</strong></a><br>
-<a href="https://x.com/Kashiko_AIart/status/2129152793655255093">@Kashiko_AIart</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#little-yellow-hat">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#little-yellow-hat">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#city-energy-duel"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/faff6d4b26a7ff623fca02dee89002fb76ebc2a40379c8c8d313d5e4d588aafa.webp" alt="城市上空的能量交锋" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#city-energy-duel"><strong>城市上空的能量交锋</strong></a><br>
+<a href="https://x.com/Ayu_AI_0912/status/2129415153880011028">@Ayu_AI_0912</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#city-energy-duel">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#city-energy-duel">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#coffee-mascot"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ed07db2af392952f26da61db93eba782c47c05cb4299422a5cfd29e87ceaf693.webp" alt="喝了冰美式的小家伙" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#coffee-mascot"><strong>喝了冰美式的小家伙</strong></a><br>
-<a href="https://x.com/bbkirstry/status/2129159496866173086">@bbkirstry</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#coffee-mascot">观看视频</a><br>
-<sub>Black Falcon · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#coffee-mascot">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#violin-forest"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/c8b3c488581a6112f7727dd0da8c6827afb4db0a13d46f534b5a7c1686d63cce.webp" alt="发光森林里的小提琴手" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#violin-forest"><strong>发光森林里的小提琴手</strong></a><br>
+<a href="https://x.com/x_nonotan/status/2129430594555891775">@x_nonotan</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#violin-forest">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#violin-forest">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#purple-serpent"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/d9711efe15f2d3be1550ea04a4b1c28e11b8e78de8c1d5fd2eac50e545cae178.webp" alt="紫色天空下的巨蛇" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#purple-serpent"><strong>紫色天空下的巨蛇</strong></a><br>
-<a href="https://x.com/Naonekozamurai/status/2129352901651054803">@Naonekozamurai</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#purple-serpent">观看视频</a><br>
-<sub>Black Falcon · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#purple-serpent">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ice-blue-arena"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/417cadd162ce86634d8542921bc4b6187e4cff24d72fbcac84036bc431601aa3.webp" alt="冰蓝色竞技场对决" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ice-blue-arena"><strong>冰蓝色竞技场对决</strong></a><br>
+<a href="https://x.com/aidoga_lab/status/2129490573820383258">@aidoga_lab</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ice-blue-arena">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ice-blue-arena">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crayon-relay"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cc040ee6da78a76c65968870bdb4744812265281c2844e01cb7f7f96377db377.webp" alt="十张手绘角色接力" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crayon-relay"><strong>十张手绘角色接力</strong></a><br>
-<a href="https://x.com/akiyoshisan/status/2129374863567855761">@akiyoshisan</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crayon-relay">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crayon-relay">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#green-forest-magic"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/12a15e7905d8a955dddf520ceee6e9e39ba2557580fef86c4715effeb53cc4ee.webp" alt="林间的绿色魔法" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#green-forest-magic"><strong>林间的绿色魔法</strong></a><br>
-<a href="https://x.com/kicknost/status/2129549226216681626">@kicknost</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#green-forest-magic">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#green-forest-magic">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#airborne-robots"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/28f944739b28575e6266388c8c5e2628aaf092947e0eef804126aefd26dc84dc.webp" alt="空中追逐的机器人" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#airborne-robots"><strong>空中追逐的机器人</strong></a><br>
-<a href="https://x.com/nyanmayade/status/2129697398499004555">@nyanmayade</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#airborne-robots">观看视频</a><br>
-<sub>Black Falcon · 48s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#airborne-robots">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woven-world"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/7773b3d7d9b535b8a093ccb0017f6131cb24883ca52f85399495bd04e365d7ab.webp" alt="绒线织出的世界" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woven-world"><strong>绒线织出的世界</strong></a><br>
-<a href="https://x.com/ailker/status/2129197046758613120">@ailker</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woven-world">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woven-world">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#facing-a-double"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0a521465c2d04040ab07b8ea3dee2047064ad6cb6f807c20fec53c371f1213c5.webp" alt="夕阳下与另一个自己对峙" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#facing-a-double"><strong>夕阳下与另一个自己对峙</strong></a><br>
+<a href="https://x.com/Ayu_AI_0912/status/2129510014356435390">@Ayu_AI_0912</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#facing-a-double">观看视频</a><br>
+<sub>Black Falcon · 43s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#facing-a-double">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crystal-ballroom"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9d017f4a669469060613f17ea9fc8e2449d649a4326b573f9a5131ac7ec0a3e5.webp" alt="水晶舞会上的三个人" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crystal-ballroom"><strong>水晶舞会上的三个人</strong></a><br>
-<a href="https://x.com/SORAY_AI/status/2129248519517356108">@SORAY_AI</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crystal-ballroom">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crystal-ballroom">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#water-and-fire"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/302cd53c3705250de8aa86a2219f4fe56fe8c3200f586951d38cf110b85647f7.webp" alt="水与火中的角色参考测试" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#water-and-fire"><strong>水与火中的角色参考测试</strong></a><br>
+<a href="https://x.com/yudotanaka/status/2129511414138278154">@yudotanaka</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#water-and-fire">观看视频</a><br>
+<sub>Black Falcon · 15s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#water-and-fire">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#violet-sigil"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/36841cb100909a5eee25892a7695be79998a0f93651f31e5454805ca90740767.webp" alt="紫色法阵中的对决" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#violet-sigil"><strong>紫色法阵中的对决</strong></a><br>
-<a href="https://x.com/OpreliaAI/status/2129262706645487710">@OpreliaAI</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#violet-sigil">观看视频</a><br>
-<sub>Black Falcon · 40s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#violet-sigil">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#runway-dance"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e865787b368aa3d297a636c22b732d9d6b570748bb3745d7dfd918fa015c4628.webp" alt="女孩和两只狗的停机坪舞步" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#runway-dance"><strong>女孩和两只狗的停机坪舞步</strong></a><br>
+<a href="https://x.com/Nezko2026/status/2129441089035936083">@Nezko2026</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#runway-dance">观看视频</a><br>
+<sub>Black Falcon · 21s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#runway-dance">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crystal-palace"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/568c04d307d9909002fec2f96713f79903ec558c1ce4d6e0b44dfbbba85b4a04.webp" alt="冰晶宫殿" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crystal-palace"><strong>冰晶宫殿</strong></a><br>
-<a href="https://x.com/SORAY_AI/status/2129271210567454907">@SORAY_AI</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crystal-palace">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crystal-palace">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-armour"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/69962bafe47ce4dd35ba8394f5f853842905029b46fc9d967b982149764a8118.webp" alt="冰龙铠甲" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-armour"><strong>冰龙铠甲</strong></a><br>
-<a href="https://x.com/SORAY_AI/status/2129291984929955964">@SORAY_AI</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-armour">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-armour">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#angel-reference-test"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/d1e98a92bb32c723e36e5e1f3fccb4adf56db0aaa90aa9774d337fbdd0a2885e.webp" alt="两张参考图生成的天使" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#angel-reference-test"><strong>两张参考图生成的天使</strong></a><br>
-<a href="https://x.com/Naonekozamurai/status/2129378366231068760">@Naonekozamurai</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#angel-reference-test">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#angel-reference-test">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#anime-sword-crossing"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/6b74ed12a61452e463eaef473b78b2eeb80952c04b49442c8841e7e09c47935b.webp" alt="庭院里的双剑" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#anime-sword-crossing"><strong>庭院里的双剑</strong></a><br>
-<a href="https://x.com/manualdeia/status/2129553349246697854">@manualdeia</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#anime-sword-crossing">观看视频</a><br>
-<sub>HappyWan · 38s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#anime-sword-crossing">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#santa-falcon"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/45c898a0062ff2d943cab750ea327fb1ad5b2d099810792e4f2b7260c3983963.webp" alt="戴圣诞帽的猎隼" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#santa-falcon"><strong>戴圣诞帽的猎隼</strong></a><br>
+<a href="https://x.com/jAlpha_create/status/2129536176868704354">@jAlpha_create</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#santa-falcon">观看视频</a><br>
+<sub>Black Falcon · 50s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#santa-falcon">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#snowy-courtyard"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cfeb51a3f0df5cfa704867afb884c87e6422db3324a6d49c10f31b235de89357.webp" alt="雪地里的银发角色" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#snowy-courtyard"><strong>雪地里的银发角色</strong></a><br>
-<a href="https://x.com/berryxia/status/2129566979833180537">@berryxia</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#snowy-courtyard">观看视频</a><br>
-<sub>Black Falcon · 61s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#snowy-courtyard">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#three-at-the-mic"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e2905f77e96fccf9a5f88d3cc9f9c7d652153e1edbb03b3a25e8770d6c551b0d.webp" alt="三人在舞台麦克风前" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#three-at-the-mic"><strong>三人在舞台麦克风前</strong></a><br>
+<a href="https://x.com/x_nonotan/status/2129489158993223805">@x_nonotan</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#three-at-the-mic">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#three-at-the-mic">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#village-miniature"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/39dd94d6c4cbb4dfc98e311308dcfeaf20594cfa47c305941d098c0fde942791.webp" alt="微缩村庄的来客" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#village-miniature"><strong>微缩村庄的来客</strong></a><br>
-<a href="https://x.com/manualdeia/status/2129576912897163762">@manualdeia</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#village-miniature">观看视频</a><br>
-<sub>HappyWan · 10s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#village-miniature">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#anime-sparring"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/fac1412fbac73d0fb41f819ec9a789ab15850cd484b990377eb60f59534bafbf.webp" alt="动画双人对练" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#anime-sparring"><strong>动画双人对练</strong></a><br>
+<a href="https://x.com/AutoIntelliMode/status/2129125370570170673">@AutoIntelliMode</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#anime-sparring">观看视频</a><br>
+<sub>HappyWan · 15s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#anime-sparring">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cat-dance-crew"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9ad4c9a17b62a00aeddebfe44aee726627953258727844e5c8652bdaa6776b34.webp" alt="猫咪与舞团" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cat-dance-crew"><strong>猫咪与舞团</strong></a><br>
-<a href="https://x.com/marco_a_b_c/status/2129594494152835571">@marco_a_b_c</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cat-dance-crew">观看视频</a><br>
-<sub>HappyWan · 35s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cat-dance-crew">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#sink-microphone"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/bb70fc325281b9d923dd634fc1ab1282c8644519196b964be8d3ef724b37f32d.webp" alt="水龙头变成麦克风" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#sink-microphone"><strong>水龙头变成麦克风</strong></a><br>
-<a href="https://x.com/marco_a_b_c/status/2129613771941573100">@marco_a_b_c</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#sink-microphone">观看视频</a><br>
-<sub>HappyWan · 33s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#sink-microphone">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#laundromat-bass"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b0fcbd6732b167a443a9261add90a470c24e442271c99aab1877c69e3aab116b.webp" alt="洗衣房的低音" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#laundromat-bass"><strong>洗衣房的低音</strong></a><br>
-<a href="https://x.com/marco_a_b_c/status/2129683612534534206">@marco_a_b_c</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#laundromat-bass">观看视频</a><br>
-<sub>HappyWan · 31s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#laundromat-bass">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-painted-valley"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/28436bd0275915c2ad0285852640b684e157b325218259a298f0d1e35a3efb11.webp" alt="飞越手绘山谷" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-painted-valley"><strong>飞越手绘山谷</strong></a><br>
-<a href="https://x.com/OdinLovis/status/2129741761593671977">@OdinLovis</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-painted-valley">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-painted-valley">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#little-yellow-hat"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cf337bb6ec28cccb7229c33571cd97c7eccb4406d9816a5830bcf8fee2496f4c.webp" alt="夕阳下的小黄帽" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#little-yellow-hat"><strong>夕阳下的小黄帽</strong></a><br>
+<a href="https://x.com/Kashiko_AIart/status/2129152793655255093">@Kashiko_AIart</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#little-yellow-hat">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#little-yellow-hat">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#neon-arena"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/f2276c295a68da84ab4d8992824c87e0dcde74c0d1e5327456f5f04508f51a23.webp" alt="霓虹竞技场" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#neon-arena"><strong>霓虹竞技场</strong></a><br>
-<a href="https://x.com/berryxia/status/2129788435544350819">@berryxia</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#neon-arena">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#neon-arena">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#coffee-mascot"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ed07db2af392952f26da61db93eba782c47c05cb4299422a5cfd29e87ceaf693.webp" alt="喝了冰美式的小家伙" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#coffee-mascot"><strong>喝了冰美式的小家伙</strong></a><br>
+<a href="https://x.com/bbkirstry/status/2129159496866173086">@bbkirstry</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#coffee-mascot">观看视频</a><br>
+<sub>Black Falcon · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#coffee-mascot">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#goddess-in-moonlight"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/81e245c2f8738154c1611dc06d017a4f0930747e0955733b66ef9940e2bdb84a.webp" alt="月光下的变身" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#goddess-in-moonlight"><strong>月光下的变身</strong></a><br>
-<a href="https://x.com/SORAY_AI/status/2129259492370231431">@SORAY_AI</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#goddess-in-moonlight">观看视频</a><br>
-<sub>Black Falcon · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#goddess-in-moonlight">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#purple-serpent"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/d9711efe15f2d3be1550ea04a4b1c28e11b8e78de8c1d5fd2eac50e545cae178.webp" alt="紫色天空下的巨蛇" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#purple-serpent"><strong>紫色天空下的巨蛇</strong></a><br>
+<a href="https://x.com/Naonekozamurai/status/2129352901651054803">@Naonekozamurai</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#purple-serpent">观看视频</a><br>
+<sub>Black Falcon · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#purple-serpent">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rooster-in-a-leather-jacket"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/fa5cc3a8b0dfb11b9c3c3f2424f855774f0c1cfff10b3da1e02ec47219c6653c.webp" alt="穿皮夹克的公鸡" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rooster-in-a-leather-jacket"><strong>穿皮夹克的公鸡</strong></a><br>
-<a href="https://x.com/oniwave_art/status/2129768781639725520">@oniwave_art</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rooster-in-a-leather-jacket">观看视频</a><br>
-<sub>HappyWan · 31s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rooster-in-a-leather-jacket">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#shattered-reflections"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5a6673fea5bcff3fd98bb536aae3c15ae119d0ba2919105a8715859157ae06ca.webp" alt="碎片中的倒影" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#shattered-reflections"><strong>碎片中的倒影</strong></a><br>
-<a href="https://www.douyin.com/video/7716224517232054498">Tingyu不会做片子</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#shattered-reflections">观看视频</a><br>
-<sub>HappyWan · 47s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#shattered-reflections">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#meetings-on-the-village-path"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/39fc0e2524ef1bd7cf3623647da06a32f8229e7889f15783fbe963dc7d880cf1.webp" alt="村中小路的来客" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#meetings-on-the-village-path"><strong>村中小路的来客</strong></a><br>
-<a href="https://x.com/naoyuki_okada/status/2129837174162158057">@naoyuki_okada</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#meetings-on-the-village-path">观看视频</a><br>
-<sub>Black Falcon · 27s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#meetings-on-the-village-path">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woodland-friends-red-noses"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/fe82b34f8f52d30fa7276d90db0e2f73839d5c8879abfb359e7e6e17c77d2989.webp" alt="秋林里的红鼻子" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woodland-friends-red-noses"><strong>秋林里的红鼻子</strong></a><br>
-<a href="https://x.com/ModengSir/status/2129253108073087125">@ModengSir</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woodland-friends-red-noses">观看视频</a><br>
-<sub>Black Falcon · 55s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woodland-friends-red-noses">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crayon-relay"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cc040ee6da78a76c65968870bdb4744812265281c2844e01cb7f7f96377db377.webp" alt="十张手绘角色接力" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crayon-relay"><strong>十张手绘角色接力</strong></a><br>
+<a href="https://x.com/akiyoshisan/status/2129374863567855761">@akiyoshisan</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crayon-relay">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crayon-relay">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-empanada-chorus"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/14fedb04df78c6e631cf3cc5aeed707469aedd65099497eb2251013ea67ea55e.webp" alt="馅饼打断了副歌" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-empanada-chorus"><strong>馅饼打断了副歌</strong></a><br>
-<a href="https://x.com/marco_a_b_c/status/2129660752692920754">@marco_a_b_c</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-empanada-chorus">观看视频</a><br>
-<sub>HappyWan · 33s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-empanada-chorus">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#green-forest-magic"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/12a15e7905d8a955dddf520ceee6e9e39ba2557580fef86c4715effeb53cc4ee.webp" alt="林间的绿色魔法" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#green-forest-magic"><strong>林间的绿色魔法</strong></a><br>
+<a href="https://x.com/kicknost/status/2129549226216681626">@kicknost</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#green-forest-magic">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#green-forest-magic">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rhino-on-the-loose"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/7c5a5c7e6fcb7dcc9a369db33658137ba00a0e167309f3365f0b5fb9c37f1339.webp" alt="犀牛闯进街区" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rhino-on-the-loose"><strong>犀牛闯进街区</strong></a><br>
-<a href="https://x.com/liambraus/status/2130002568294371779">@liambraus</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rhino-on-the-loose">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rhino-on-the-loose">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#airborne-robots"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/28f944739b28575e6266388c8c5e2628aaf092947e0eef804126aefd26dc84dc.webp" alt="空中追逐的机器人" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#airborne-robots"><strong>空中追逐的机器人</strong></a><br>
+<a href="https://x.com/nyanmayade/status/2129697398499004555">@nyanmayade</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#airborne-robots">观看视频</a><br>
+<sub>Black Falcon · 48s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#airborne-robots">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#shattered-crystal-arena"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/1536c0431cce5ca0cf58faa3d0c37f948a985e42f8740df02644161b3db922a4.webp" alt="碎晶擂台" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#shattered-crystal-arena"><strong>碎晶擂台</strong></a><br>
-<a href="https://x.com/_3912657840/status/2129987120593076638">@_3912657840</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#shattered-crystal-arena">观看视频</a><br>
-<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#shattered-crystal-arena">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#machines-on-a-neon-street"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/39fe8b794f612b4af20b3ca9318755da4b591fcd2807b2236a2ad5e17cb5138b.webp" alt="霓虹街头的机器" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#machines-on-a-neon-street"><strong>霓虹街头的机器</strong></a><br>
-<a href="https://x.com/wakawakkachan/status/2130098591549342120">@wakawakkachan</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#machines-on-a-neon-street">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#machines-on-a-neon-street">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-ink-map"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/85b24a469cfed2d33ad1dd0c7c173590e04ae32a9117aa4f24b67769021ad572.webp" alt="墨绘地图" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-ink-map"><strong>墨绘地图</strong></a><br>
-<a href="https://x.com/airina_xyz/status/2130060163768054113">@airina_xyz</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-ink-map">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-ink-map">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#hounds-made-of-thread"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cb8d19858f3888738fa9e4cf73197af801936bedb40f78492f68e1fef5ea9476.webp" alt="丝线猎犬" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#hounds-made-of-thread"><strong>丝线猎犬</strong></a><br>
-<a href="https://x.com/noriyang_crypt/status/2130108385014235490">@noriyang_crypt</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#hounds-made-of-thread">观看视频</a><br>
-<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#hounds-made-of-thread">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woven-world"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/7773b3d7d9b535b8a093ccb0017f6131cb24883ca52f85399495bd04e365d7ab.webp" alt="绒线织出的世界" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woven-world"><strong>绒线织出的世界</strong></a><br>
+<a href="https://x.com/ailker/status/2129197046758613120">@ailker</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woven-world">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woven-world">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#three-against-doom"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9bf0b5813976d00fd14da590489eaafef5127688ccba51be43f94b8d3da4da3b.webp" alt="三人对阵毁灭博士" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#three-against-doom"><strong>三人对阵毁灭博士</strong></a><br>
-<a href="https://x.com/plottwistlab/status/2130037883503624664">@plottwistlab</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#three-against-doom">观看视频</a><br>
-<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#three-against-doom">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crystal-ballroom"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9d017f4a669469060613f17ea9fc8e2449d649a4326b573f9a5131ac7ec0a3e5.webp" alt="水晶舞会上的三个人" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crystal-ballroom"><strong>水晶舞会上的三个人</strong></a><br>
+<a href="https://x.com/SORAY_AI/status/2129248519517356108">@SORAY_AI</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crystal-ballroom">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crystal-ballroom">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-silver-serpent-circle"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/6fd036f0ad009121e1acef10531ab5ebf2019bd3c60151822cd29ec6b48ad001.webp" alt="银蛇与炼成阵" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-silver-serpent-circle"><strong>银蛇与炼成阵</strong></a><br>
-<a href="https://x.com/noriyang_crypt/status/2130098353686171785">@noriyang_crypt</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-silver-serpent-circle">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-silver-serpent-circle">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#violet-sigil"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/36841cb100909a5eee25892a7695be79998a0f93651f31e5454805ca90740767.webp" alt="紫色法阵中的对决" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#violet-sigil"><strong>紫色法阵中的对决</strong></a><br>
+<a href="https://x.com/OpreliaAI/status/2129262706645487710">@OpreliaAI</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#violet-sigil">观看视频</a><br>
+<sub>Black Falcon · 40s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#violet-sigil">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lights-in-the-forest"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5ea450720cbffa9c8bb0be790a426c0e40443b4e3a5e06fc1f1563a1ed221cc6.webp" alt="林间引路灯" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lights-in-the-forest"><strong>林间引路灯</strong></a><br>
-<a href="https://x.com/kattlatte/status/2130020339149308376">@kattlatte</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lights-in-the-forest">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lights-in-the-forest">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#guts-meets-gojo"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0812ab1c3a75781cc13566e878ac42ecbf77b9a1f3c71e0a4b34ebca6268e00a.webp" alt="格斯遇上五条悟" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#guts-meets-gojo"><strong>格斯遇上五条悟</strong></a><br>
-<a href="https://x.com/jboogx_creative/status/2129879158838976655">@jboogx_creative</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#guts-meets-gojo">观看视频</a><br>
-<sub>HappyWan · 33s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#guts-meets-gojo">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-forest-party"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5b797f0f66708f5201edd66e0215cfcc5ef70eed6e3ff0aa3317729441cb54f4.webp" alt="林间冒险小队" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-forest-party"><strong>林间冒险小队</strong></a><br>
-<a href="https://x.com/alfariz220/status/2129879860000735396">@alfariz220</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-forest-party">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-forest-party">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-elf-at-the-arm-wrestling-table"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/521b110ff28b9e8055fd1acb82af601b49b412bc955946ef853465a1b468780d.webp" alt="精灵的掰手腕比赛" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-elf-at-the-arm-wrestling-table"><strong>精灵的掰手腕比赛</strong></a><br>
-<a href="https://x.com/RyuPixelAi/status/2130078290484293974">@RyuPixelAi</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-elf-at-the-arm-wrestling-table">观看视频</a><br>
-<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-elf-at-the-arm-wrestling-table">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crystal-palace"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/568c04d307d9909002fec2f96713f79903ec558c1ce4d6e0b44dfbbba85b4a04.webp" alt="冰晶宫殿" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crystal-palace"><strong>冰晶宫殿</strong></a><br>
+<a href="https://x.com/SORAY_AI/status/2129271210567454907">@SORAY_AI</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crystal-palace">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crystal-palace">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-puppeteers-threads"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/bb053a66e26e3915a9001fee38e1f07ca0c9dd1de7e6178fc9eb2b8308689ed5.webp" alt="傀儡师的丝线" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-puppeteers-threads"><strong>傀儡师的丝线</strong></a><br>
-<a href="https://x.com/neonnights11_11/status/2130101835415617916">@neonnights11_11</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-puppeteers-threads">观看视频</a><br>
-<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-puppeteers-threads">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-armour"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/69962bafe47ce4dd35ba8394f5f853842905029b46fc9d967b982149764a8118.webp" alt="冰龙铠甲" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-armour"><strong>冰龙铠甲</strong></a><br>
+<a href="https://x.com/SORAY_AI/status/2129291984929955964">@SORAY_AI</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-armour">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-armour">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#fried-chicken-ambush"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/161be3a7b2af90ba9fe3338ef8c021f89709c55c539c56364fd261c5e81e780c.webp" alt="炸鸡突袭" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#fried-chicken-ambush"><strong>炸鸡突袭</strong></a><br>
-<a href="https://x.com/Kashiko_AIart/status/2130120177320906804">@Kashiko_AIart</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#fried-chicken-ambush">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#fried-chicken-ambush">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#angel-reference-test"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/d1e98a92bb32c723e36e5e1f3fccb4adf56db0aaa90aa9774d337fbdd0a2885e.webp" alt="两张参考图生成的天使" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#angel-reference-test"><strong>两张参考图生成的天使</strong></a><br>
+<a href="https://x.com/Naonekozamurai/status/2129378366231068760">@Naonekozamurai</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#angel-reference-test">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#angel-reference-test">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-runaway-clockwork-horse"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/63462dac12ee4e754cf2f2f96094284f54f6d81aca3b33e7389daf213aadd1ed.webp" alt="失控的发条木马" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-runaway-clockwork-horse"><strong>失控的发条木马</strong></a><br>
-<a href="https://x.com/szounft/status/2130117490848190873">@szounft</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-runaway-clockwork-horse">观看视频</a><br>
-<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-runaway-clockwork-horse">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-ball-of-red-yarn"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b8d01c8de93fe082f7e2bdaa72833444b0a5a3847f66cc1ea0d805d4ff6c0d4a.webp" alt="一团红毛线" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-ball-of-red-yarn"><strong>一团红毛线</strong></a><br>
-<a href="https://x.com/whorange__/status/2130116400949723591">@whorange__</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-ball-of-red-yarn">观看视频</a><br>
-<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-ball-of-red-yarn">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tokyo-folds-at-the-crossing"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/48dd7b17d62dc800ae9b9184b79e6996b71ec964739ea0c0a5cc7b40710d9770.webp" alt="折叠的东京路口" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tokyo-folds-at-the-crossing"><strong>折叠的东京路口</strong></a><br>
-<a href="https://x.com/IwayanLeonardo/status/2130115774882934828">@IwayanLeonardo</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tokyo-folds-at-the-crossing">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tokyo-folds-at-the-crossing">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-witch-and-the-spellbook"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5a8f9c408fa9adfd2e5241d1bfab8f029ced8a71af0ca8d3c618921dff954601.webp" alt="女巫与闹脾气的魔法书" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-witch-and-the-spellbook"><strong>女巫与闹脾气的魔法书</strong></a><br>
-<a href="https://x.com/VirgowatiShema/status/2130117580505616803">@VirgowatiShema</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-witch-and-the-spellbook">观看视频</a><br>
-<sub>HappyWan · 37s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-witch-and-the-spellbook">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#anime-sword-crossing"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/6b74ed12a61452e463eaef473b78b2eeb80952c04b49442c8841e7e09c47935b.webp" alt="庭院里的双剑" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#anime-sword-crossing"><strong>庭院里的双剑</strong></a><br>
+<a href="https://x.com/manualdeia/status/2129553349246697854">@manualdeia</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#anime-sword-crossing">观看视频</a><br>
+<sub>HappyWan · 38s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#anime-sword-crossing">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#horn-for-the-northern-lights"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/660aa7d965201d7b62d7a4962126be81fc6debed7420ca352a09b315a0878ee4.webp" alt="唤回极光的号角" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#horn-for-the-northern-lights"><strong>唤回极光的号角</strong></a><br>
-<a href="https://x.com/szounft/status/2130116122234306854">@szounft</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#horn-for-the-northern-lights">观看视频</a><br>
-<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#horn-for-the-northern-lights">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#snowy-courtyard"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cfeb51a3f0df5cfa704867afb884c87e6422db3324a6d49c10f31b235de89357.webp" alt="雪地里的银发角色" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#snowy-courtyard"><strong>雪地里的银发角色</strong></a><br>
+<a href="https://x.com/berryxia/status/2129566979833180537">@berryxia</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#snowy-courtyard">观看视频</a><br>
+<sub>Black Falcon · 61s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#snowy-courtyard">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-apprentices-first-swing"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/19784a0fb7bd2c159d06a12e0f2d4199b1901d13b6fbb38dc41af0cc87232033.webp" alt="学徒的第一刀" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-apprentices-first-swing"><strong>学徒的第一刀</strong></a><br>
-<a href="https://x.com/TechTalkNAVI/status/2130120175433515274">@TechTalkNAVI</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-apprentices-first-swing">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-apprentices-first-swing">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#village-miniature"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/39dd94d6c4cbb4dfc98e311308dcfeaf20594cfa47c305941d098c0fde942791.webp" alt="微缩村庄的来客" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#village-miniature"><strong>微缩村庄的来客</strong></a><br>
+<a href="https://x.com/manualdeia/status/2129576912897163762">@manualdeia</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#village-miniature">观看视频</a><br>
+<sub>HappyWan · 10s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#village-miniature">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cat-dance-crew"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9ad4c9a17b62a00aeddebfe44aee726627953258727844e5c8652bdaa6776b34.webp" alt="猫咪与舞团" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cat-dance-crew"><strong>猫咪与舞团</strong></a><br>
+<a href="https://x.com/marco_a_b_c/status/2129594494152835571">@marco_a_b_c</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cat-dance-crew">观看视频</a><br>
+<sub>HappyWan · 35s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cat-dance-crew">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#sink-microphone"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/bb70fc325281b9d923dd634fc1ab1282c8644519196b964be8d3ef724b37f32d.webp" alt="水龙头变成麦克风" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#sink-microphone"><strong>水龙头变成麦克风</strong></a><br>
+<a href="https://x.com/marco_a_b_c/status/2129613771941573100">@marco_a_b_c</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#sink-microphone">观看视频</a><br>
+<sub>HappyWan · 33s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#sink-microphone">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#laundromat-bass"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b0fcbd6732b167a443a9261add90a470c24e442271c99aab1877c69e3aab116b.webp" alt="洗衣房的低音" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#laundromat-bass"><strong>洗衣房的低音</strong></a><br>
+<a href="https://x.com/marco_a_b_c/status/2129683612534534206">@marco_a_b_c</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#laundromat-bass">观看视频</a><br>
+<sub>HappyWan · 31s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#laundromat-bass">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-painted-valley"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/28436bd0275915c2ad0285852640b684e157b325218259a298f0d1e35a3efb11.webp" alt="飞越手绘山谷" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-painted-valley"><strong>飞越手绘山谷</strong></a><br>
+<a href="https://x.com/OdinLovis/status/2129741761593671977">@OdinLovis</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-painted-valley">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-painted-valley">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#neon-arena"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/f2276c295a68da84ab4d8992824c87e0dcde74c0d1e5327456f5f04508f51a23.webp" alt="霓虹竞技场" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#neon-arena"><strong>霓虹竞技场</strong></a><br>
+<a href="https://x.com/berryxia/status/2129788435544350819">@berryxia</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#neon-arena">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#neon-arena">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#goddess-in-moonlight"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/81e245c2f8738154c1611dc06d017a4f0930747e0955733b66ef9940e2bdb84a.webp" alt="月光下的变身" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#goddess-in-moonlight"><strong>月光下的变身</strong></a><br>
+<a href="https://x.com/SORAY_AI/status/2129259492370231431">@SORAY_AI</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#goddess-in-moonlight">观看视频</a><br>
+<sub>Black Falcon · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#goddess-in-moonlight">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rooster-in-a-leather-jacket"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/fa5cc3a8b0dfb11b9c3c3f2424f855774f0c1cfff10b3da1e02ec47219c6653c.webp" alt="穿皮夹克的公鸡" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rooster-in-a-leather-jacket"><strong>穿皮夹克的公鸡</strong></a><br>
+<a href="https://x.com/oniwave_art/status/2129768781639725520">@oniwave_art</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rooster-in-a-leather-jacket">观看视频</a><br>
+<sub>HappyWan · 31s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rooster-in-a-leather-jacket">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#shattered-reflections"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5a6673fea5bcff3fd98bb536aae3c15ae119d0ba2919105a8715859157ae06ca.webp" alt="碎片中的倒影" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#shattered-reflections"><strong>碎片中的倒影</strong></a><br>
+<a href="https://www.douyin.com/video/7716224517232054498">Tingyu不会做片子</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#shattered-reflections">观看视频</a><br>
+<sub>HappyWan · 47s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#shattered-reflections">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#meetings-on-the-village-path"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/39fc0e2524ef1bd7cf3623647da06a32f8229e7889f15783fbe963dc7d880cf1.webp" alt="村中小路的来客" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#meetings-on-the-village-path"><strong>村中小路的来客</strong></a><br>
+<a href="https://x.com/naoyuki_okada/status/2129837174162158057">@naoyuki_okada</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#meetings-on-the-village-path">观看视频</a><br>
+<sub>Black Falcon · 27s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#meetings-on-the-village-path">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woodland-friends-red-noses"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/fe82b34f8f52d30fa7276d90db0e2f73839d5c8879abfb359e7e6e17c77d2989.webp" alt="秋林里的红鼻子" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woodland-friends-red-noses"><strong>秋林里的红鼻子</strong></a><br>
+<a href="https://x.com/ModengSir/status/2129253108073087125">@ModengSir</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woodland-friends-red-noses">观看视频</a><br>
+<sub>Black Falcon · 55s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woodland-friends-red-noses">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-empanada-chorus"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/14fedb04df78c6e631cf3cc5aeed707469aedd65099497eb2251013ea67ea55e.webp" alt="馅饼打断了副歌" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-empanada-chorus"><strong>馅饼打断了副歌</strong></a><br>
+<a href="https://x.com/marco_a_b_c/status/2129660752692920754">@marco_a_b_c</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-empanada-chorus">观看视频</a><br>
+<sub>HappyWan · 33s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-empanada-chorus">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rhino-on-the-loose"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/7c5a5c7e6fcb7dcc9a369db33658137ba00a0e167309f3365f0b5fb9c37f1339.webp" alt="犀牛闯进街区" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rhino-on-the-loose"><strong>犀牛闯进街区</strong></a><br>
+<a href="https://x.com/liambraus/status/2130002568294371779">@liambraus</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rhino-on-the-loose">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rhino-on-the-loose">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#shattered-crystal-arena"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/1536c0431cce5ca0cf58faa3d0c37f948a985e42f8740df02644161b3db922a4.webp" alt="碎晶擂台" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#shattered-crystal-arena"><strong>碎晶擂台</strong></a><br>
+<a href="https://x.com/_3912657840/status/2129987120593076638">@_3912657840</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#shattered-crystal-arena">观看视频</a><br>
+<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#shattered-crystal-arena">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#machines-on-a-neon-street"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/39fe8b794f612b4af20b3ca9318755da4b591fcd2807b2236a2ad5e17cb5138b.webp" alt="霓虹街头的机器" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#machines-on-a-neon-street"><strong>霓虹街头的机器</strong></a><br>
+<a href="https://x.com/wakawakkachan/status/2130098591549342120">@wakawakkachan</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#machines-on-a-neon-street">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#machines-on-a-neon-street">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-ink-map"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/85b24a469cfed2d33ad1dd0c7c173590e04ae32a9117aa4f24b67769021ad572.webp" alt="墨绘地图" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-ink-map"><strong>墨绘地图</strong></a><br>
+<a href="https://x.com/airina_xyz/status/2130060163768054113">@airina_xyz</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-ink-map">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-ink-map">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#hounds-made-of-thread"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cb8d19858f3888738fa9e4cf73197af801936bedb40f78492f68e1fef5ea9476.webp" alt="丝线猎犬" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#hounds-made-of-thread"><strong>丝线猎犬</strong></a><br>
+<a href="https://x.com/noriyang_crypt/status/2130108385014235490">@noriyang_crypt</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#hounds-made-of-thread">观看视频</a><br>
+<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#hounds-made-of-thread">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#three-against-doom"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9bf0b5813976d00fd14da590489eaafef5127688ccba51be43f94b8d3da4da3b.webp" alt="三人对阵毁灭博士" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#three-against-doom"><strong>三人对阵毁灭博士</strong></a><br>
+<a href="https://x.com/plottwistlab/status/2130037883503624664">@plottwistlab</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#three-against-doom">观看视频</a><br>
+<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#three-against-doom">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-silver-serpent-circle"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/6fd036f0ad009121e1acef10531ab5ebf2019bd3c60151822cd29ec6b48ad001.webp" alt="银蛇与炼成阵" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-silver-serpent-circle"><strong>银蛇与炼成阵</strong></a><br>
+<a href="https://x.com/noriyang_crypt/status/2130098353686171785">@noriyang_crypt</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-silver-serpent-circle">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-silver-serpent-circle">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lights-in-the-forest"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5ea450720cbffa9c8bb0be790a426c0e40443b4e3a5e06fc1f1563a1ed221cc6.webp" alt="林间引路灯" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lights-in-the-forest"><strong>林间引路灯</strong></a><br>
+<a href="https://x.com/kattlatte/status/2130020339149308376">@kattlatte</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lights-in-the-forest">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lights-in-the-forest">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#guts-meets-gojo"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0812ab1c3a75781cc13566e878ac42ecbf77b9a1f3c71e0a4b34ebca6268e00a.webp" alt="格斯遇上五条悟" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#guts-meets-gojo"><strong>格斯遇上五条悟</strong></a><br>
+<a href="https://x.com/jboogx_creative/status/2129879158838976655">@jboogx_creative</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#guts-meets-gojo">观看视频</a><br>
+<sub>HappyWan · 33s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#guts-meets-gojo">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-forest-party"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5b797f0f66708f5201edd66e0215cfcc5ef70eed6e3ff0aa3317729441cb54f4.webp" alt="林间冒险小队" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-forest-party"><strong>林间冒险小队</strong></a><br>
+<a href="https://x.com/alfariz220/status/2129879860000735396">@alfariz220</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-forest-party">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-forest-party">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-elf-at-the-arm-wrestling-table"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/521b110ff28b9e8055fd1acb82af601b49b412bc955946ef853465a1b468780d.webp" alt="精灵的掰手腕比赛" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-elf-at-the-arm-wrestling-table"><strong>精灵的掰手腕比赛</strong></a><br>
+<a href="https://x.com/RyuPixelAi/status/2130078290484293974">@RyuPixelAi</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-elf-at-the-arm-wrestling-table">观看视频</a><br>
+<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-elf-at-the-arm-wrestling-table">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-puppeteers-threads"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/bb053a66e26e3915a9001fee38e1f07ca0c9dd1de7e6178fc9eb2b8308689ed5.webp" alt="傀儡师的丝线" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-puppeteers-threads"><strong>傀儡师的丝线</strong></a><br>
+<a href="https://x.com/neonnights11_11/status/2130101835415617916">@neonnights11_11</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-puppeteers-threads">观看视频</a><br>
+<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-puppeteers-threads">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#fried-chicken-ambush"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/161be3a7b2af90ba9fe3338ef8c021f89709c55c539c56364fd261c5e81e780c.webp" alt="炸鸡突袭" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#fried-chicken-ambush"><strong>炸鸡突袭</strong></a><br>
+<a href="https://x.com/Kashiko_AIart/status/2130120177320906804">@Kashiko_AIart</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#fried-chicken-ambush">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#fried-chicken-ambush">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-runaway-clockwork-horse"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/63462dac12ee4e754cf2f2f96094284f54f6d81aca3b33e7389daf213aadd1ed.webp" alt="失控的发条木马" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-runaway-clockwork-horse"><strong>失控的发条木马</strong></a><br>
+<a href="https://x.com/szounft/status/2130117490848190873">@szounft</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-runaway-clockwork-horse">观看视频</a><br>
+<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-runaway-clockwork-horse">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-ball-of-red-yarn"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b8d01c8de93fe082f7e2bdaa72833444b0a5a3847f66cc1ea0d805d4ff6c0d4a.webp" alt="一团红毛线" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-ball-of-red-yarn"><strong>一团红毛线</strong></a><br>
+<a href="https://x.com/whorange__/status/2130116400949723591">@whorange__</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-ball-of-red-yarn">观看视频</a><br>
+<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-ball-of-red-yarn">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tokyo-folds-at-the-crossing"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/48dd7b17d62dc800ae9b9184b79e6996b71ec964739ea0c0a5cc7b40710d9770.webp" alt="折叠的东京路口" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tokyo-folds-at-the-crossing"><strong>折叠的东京路口</strong></a><br>
+<a href="https://x.com/IwayanLeonardo/status/2130115774882934828">@IwayanLeonardo</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tokyo-folds-at-the-crossing">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tokyo-folds-at-the-crossing">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-witch-and-the-spellbook"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5a8f9c408fa9adfd2e5241d1bfab8f029ced8a71af0ca8d3c618921dff954601.webp" alt="女巫与闹脾气的魔法书" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-witch-and-the-spellbook"><strong>女巫与闹脾气的魔法书</strong></a><br>
+<a href="https://x.com/VirgowatiShema/status/2130117580505616803">@VirgowatiShema</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-witch-and-the-spellbook">观看视频</a><br>
+<sub>HappyWan · 37s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-witch-and-the-spellbook">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#horn-for-the-northern-lights"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/660aa7d965201d7b62d7a4962126be81fc6debed7420ca352a09b315a0878ee4.webp" alt="唤回极光的号角" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#horn-for-the-northern-lights"><strong>唤回极光的号角</strong></a><br>
+<a href="https://x.com/szounft/status/2130116122234306854">@szounft</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#horn-for-the-northern-lights">观看视频</a><br>
+<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#horn-for-the-northern-lights">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-apprentices-first-swing"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/19784a0fb7bd2c159d06a12e0f2d4199b1901d13b6fbb38dc41af0cc87232033.webp" alt="学徒的第一刀" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-apprentices-first-swing"><strong>学徒的第一刀</strong></a><br>
+<a href="https://x.com/TechTalkNAVI/status/2130120175433515274">@TechTalkNAVI</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-apprentices-first-swing">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-apprentices-first-swing">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top"></td>
 </tr>
@@ -437,390 +437,390 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dinner-bill"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a83c1d907944b37dfb2fabbae5ab5b7d89a8771ecb442df583eec519f5250392.webp" alt="餐桌上的艺术高谈与账单" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dinner-bill"><strong>餐桌上的艺术高谈与账单</strong></a><br>
-<a href="https://x.com/AlphaByPablo/status/2129519801521578478">@AlphaByPablo</a> · <a href="#prompt-dinner-bill">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dinner-bill">视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dinner-bill">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dinner-bill"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a83c1d907944b37dfb2fabbae5ab5b7d89a8771ecb442df583eec519f5250392.webp" alt="餐桌上的艺术高谈与账单" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dinner-bill"><strong>餐桌上的艺术高谈与账单</strong></a><br>
+<a href="https://x.com/AlphaByPablo/status/2129519801521578478">@AlphaByPablo</a> · <a href="#prompt-dinner-bill">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dinner-bill">视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dinner-bill">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#flower-shop-walk"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/94ac9c9499dffc1dd668288c86f8043df2cf0a1d7719b759c61da0f4ac8e5557.webp" alt="走过街角花店" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#flower-shop-walk"><strong>走过街角花店</strong></a><br>
-<a href="https://x.com/niki2ai/status/2129425663941922951">@niki2ai</a> · <a href="#prompt-flower-shop-walk">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#flower-shop-walk">视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#flower-shop-walk">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#flower-shop-walk"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/94ac9c9499dffc1dd668288c86f8043df2cf0a1d7719b759c61da0f4ac8e5557.webp" alt="走过街角花店" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#flower-shop-walk"><strong>走过街角花店</strong></a><br>
+<a href="https://x.com/niki2ai/status/2129425663941922951">@niki2ai</a> · <a href="#prompt-flower-shop-walk">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#flower-shop-walk">视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#flower-shop-walk">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#violin-on-tour"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/acd6f4ae0d819871f5988c5e60f3ec42f3523f92c184f83eb35cde5ab0397ce7.webp" alt="从雪山演奏到游乐场" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#violin-on-tour"><strong>从雪山演奏到游乐场</strong></a><br>
-<a href="https://x.com/CrazyKaomei/status/2129211787186937898">@CrazyKaomei</a> · <a href="#prompt-violin-on-tour">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#violin-on-tour">视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#violin-on-tour">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#yoruba-greeting"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/f39bb39f38884f65a49082ea175d8698c081bea8fb30987fce87b8529714bb82.webp" alt="母亲用约鲁巴语问候女儿" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#yoruba-greeting"><strong>母亲用约鲁巴语问候女儿</strong></a><br>
-<a href="https://x.com/Boluwatifeolad7/status/2129700929729376559">@Boluwatifeolad7</a> · <a href="#prompt-yoruba-greeting">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#yoruba-greeting">视频</a><br>
-<sub>Black Falcon · 5s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#yoruba-greeting">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#monster-commute"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9d0a873b099cebbdd76305e739249fba313c00fb0873c62dcb944cc90374d0fc.webp" alt="上班要迟到的怪兽" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#monster-commute"><strong>上班要迟到的怪兽</strong></a><br>
-<a href="https://x.com/ailker/status/2129247319342166516">@ailker</a> · <a href="#prompt-monster-commute">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#monster-commute">视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#monster-commute">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#nine-second-portrait"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/aa3b01d75e9627fc20d83e5d01736655a605c0cb10962c30ddad5fc04f0a02b0.webp" alt="九秒人像" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#nine-second-portrait"><strong>九秒人像</strong></a><br>
-<a href="https://x.com/leaf_sanren/status/2129534312806810063">@leaf_sanren</a> · <a href="#prompt-nine-second-portrait">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#nine-second-portrait">视频</a><br>
-<sub>Black Falcon · 9s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#nine-second-portrait">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#violin-on-tour"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/acd6f4ae0d819871f5988c5e60f3ec42f3523f92c184f83eb35cde5ab0397ce7.webp" alt="从雪山演奏到游乐场" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#violin-on-tour"><strong>从雪山演奏到游乐场</strong></a><br>
+<a href="https://x.com/CrazyKaomei/status/2129211787186937898">@CrazyKaomei</a> · <a href="#prompt-violin-on-tour">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#violin-on-tour">视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#violin-on-tour">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cast-interview"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b126810a967a9064e7d71fca637a105a9ca6b79bdf692c299c3438b607b48123.webp" alt="两位演员的电影宣传采访" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cast-interview"><strong>两位演员的电影宣传采访</strong></a><br>
-<a href="https://x.com/pan_dot_hironi3/status/2129489337427567012">@pan_dot_hironi3</a> · <a href="#prompt-cast-interview">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cast-interview">视频</a><br>
-<sub>Black Falcon · 48s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cast-interview">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#yoruba-greeting"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/f39bb39f38884f65a49082ea175d8698c081bea8fb30987fce87b8529714bb82.webp" alt="母亲用约鲁巴语问候女儿" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#yoruba-greeting"><strong>母亲用约鲁巴语问候女儿</strong></a><br>
+<a href="https://x.com/Boluwatifeolad7/status/2129700929729376559">@Boluwatifeolad7</a> · <a href="#prompt-yoruba-greeting">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#yoruba-greeting">视频</a><br>
+<sub>Black Falcon · 5s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#yoruba-greeting">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#maternity-cover"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/eb8f4c5db16390aeab88bffebd77266e933049ae2483d9b0ec2215696d374504.webp" alt="产假代班" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#maternity-cover"><strong>产假代班</strong></a><br>
-<a href="https://x.com/TheRogueA1/status/2130048131639488541">@TheRogueA1</a> · <a href="#prompt-maternity-cover">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#maternity-cover">视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#maternity-cover">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#monster-commute"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9d0a873b099cebbdd76305e739249fba313c00fb0873c62dcb944cc90374d0fc.webp" alt="上班要迟到的怪兽" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#monster-commute"><strong>上班要迟到的怪兽</strong></a><br>
+<a href="https://x.com/ailker/status/2129247319342166516">@ailker</a> · <a href="#prompt-monster-commute">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#monster-commute">视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#monster-commute">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-perfect-delivery"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/3119538aa8be30101e7a0ba93e4485bf7afd8de10ed037288963fe7809284be3.webp" alt="花园里的手袋" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-perfect-delivery"><strong>花园里的手袋</strong></a><br>
-<a href="https://x.com/bmx_ai13/status/2130108955171172435">@bmx_ai13</a> · <a href="#prompt-the-perfect-delivery">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-perfect-delivery">视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-perfect-delivery">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-red-paper-boat"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/adc98dfcdd93845e3d1db75f9a0c9430fbb2319898ad4136666dbdeb27906a35.webp" alt="雨沟里的红纸船" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-red-paper-boat"><strong>雨沟里的红纸船</strong></a><br>
-<a href="https://x.com/morphedai/status/2129986368831197639">@morphedai</a> · <a href="#prompt-a-red-paper-boat">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-red-paper-boat">视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-red-paper-boat">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#gym-mirror-side-bends"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/71de729253cde993fa978927baf089c09de745ce734c831e17d289c955ee7401.webp" alt="健身房侧屈练习" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#gym-mirror-side-bends"><strong>健身房侧屈练习</strong></a><br>
-<a href="https://x.com/simonecanciello/status/2129991220868813283">@simonecanciello</a> · <a href="#prompt-gym-mirror-side-bends">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#gym-mirror-side-bends">视频</a><br>
-<sub>HappyWan · 10s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#gym-mirror-side-bends">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#jogging-past-the-brownstones"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/46f40a09f1f9db636dc2e5c3ff5e1b52af265c68cca7aff1646ff3d63697d703.webp" alt="沿褐石街区慢跑" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#jogging-past-the-brownstones"><strong>沿褐石街区慢跑</strong></a><br>
-<a href="https://x.com/Timmysofine/status/2130077632926548439">@Timmysofine</a> · <a href="#prompt-jogging-past-the-brownstones">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#jogging-past-the-brownstones">视频</a><br>
-<sub>HappyWan · 24s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#jogging-past-the-brownstones">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#nine-second-portrait"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/aa3b01d75e9627fc20d83e5d01736655a605c0cb10962c30ddad5fc04f0a02b0.webp" alt="九秒人像" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#nine-second-portrait"><strong>九秒人像</strong></a><br>
+<a href="https://x.com/leaf_sanren/status/2129534312806810063">@leaf_sanren</a> · <a href="#prompt-nine-second-portrait">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#nine-second-portrait">视频</a><br>
+<sub>Black Falcon · 9s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#nine-second-portrait">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-day-before-the-wedding"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/1b23f4a9784e838b22b8eb852094edac0e5580b5f59c9821e21f5ec1a978929f.webp" alt="婚礼前的理发事故" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-day-before-the-wedding"><strong>婚礼前的理发事故</strong></a><br>
-<a href="https://x.com/morphedai/status/2129983974374298028">@morphedai</a> · <a href="#prompt-the-day-before-the-wedding">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-day-before-the-wedding">视频</a><br>
-<sub>HappyWan · 15s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-day-before-the-wedding">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cast-interview"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b126810a967a9064e7d71fca637a105a9ca6b79bdf692c299c3438b607b48123.webp" alt="两位演员的电影宣传采访" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cast-interview"><strong>两位演员的电影宣传采访</strong></a><br>
+<a href="https://x.com/pan_dot_hironi3/status/2129489337427567012">@pan_dot_hironi3</a> · <a href="#prompt-cast-interview">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cast-interview">视频</a><br>
+<sub>Black Falcon · 48s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cast-interview">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#death-on-the-dance-floor"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/6e91e61701718b19a42e99d219944c79ac0b808ed1ab4f5125ca1ac3295b1450.webp" alt="舞池里的死神" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#death-on-the-dance-floor"><strong>舞池里的死神</strong></a><br>
-<a href="https://x.com/PJaccetturo/status/2129977597060960366">@PJaccetturo</a> · <a href="#prompt-death-on-the-dance-floor">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#death-on-the-dance-floor">视频</a><br>
-<sub>HappyWan · 14s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#death-on-the-dance-floor">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#maternity-cover"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/eb8f4c5db16390aeab88bffebd77266e933049ae2483d9b0ec2215696d374504.webp" alt="产假代班" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#maternity-cover"><strong>产假代班</strong></a><br>
+<a href="https://x.com/TheRogueA1/status/2130048131639488541">@TheRogueA1</a> · <a href="#prompt-maternity-cover">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#maternity-cover">视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#maternity-cover">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-daisy-for-death"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/083aa7daeaaf442240c6eeee88be6acf9581eec956427b6d6a8b8fc7dbdad1fd.webp" alt="送给死神的雏菊" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-daisy-for-death"><strong>送给死神的雏菊</strong></a><br>
-<a href="https://x.com/PJaccetturo/status/2129977593625784754">@PJaccetturo</a> · <a href="#prompt-a-daisy-for-death">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-daisy-for-death">视频</a><br>
-<sub>HappyWan · 15s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-daisy-for-death">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pigeons-in-the-square"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/baa476935c0bf5aa21d1a61650baef94973129faf16b1affbb16637c2ef429f4.webp" alt="石砌庭院里的鸽群" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pigeons-in-the-square"><strong>石砌庭院里的鸽群</strong></a><br>
-<a href="https://x.com/mirochill/status/2128993313717944800">@mirochill</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pigeons-in-the-square">观看视频</a><br>
-<sub>Black Falcon · 8s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pigeons-in-the-square">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#city-selfie"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/c178bd4f31cc1305a08b44cf67e420346ca8280dba8b567dcaf0bb98c20201c7.webp" alt="红夹克与城市街景" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#city-selfie"><strong>红夹克与城市街景</strong></a><br>
-<a href="https://x.com/mirochill/status/2128993313717944800">@mirochill</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#city-selfie">观看视频</a><br>
-<sub>Black Falcon · 8s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#city-selfie">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#late-for-work"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/bf5bf5c23c2c6ba851ad7579dc1b4111d5a0b243a8aae244684c5595be9189f0.webp" alt="迟到的通勤者" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#late-for-work"><strong>迟到的通勤者</strong></a><br>
-<a href="https://x.com/Takaftxl3/status/2129578908769304944">@Takaftxl3</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#late-for-work">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#late-for-work">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-perfect-delivery"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/3119538aa8be30101e7a0ba93e4485bf7afd8de10ed037288963fe7809284be3.webp" alt="花园里的手袋" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-perfect-delivery"><strong>花园里的手袋</strong></a><br>
+<a href="https://x.com/bmx_ai13/status/2130108955171172435">@bmx_ai13</a> · <a href="#prompt-the-perfect-delivery">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-perfect-delivery">视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-perfect-delivery">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#face-off-rap"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b948320c2f101b9c3a7db1d9a0dc539b1490f364d6bd73c1c28b07f134dac94f.webp" alt="怼脸拍的说唱对决" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#face-off-rap"><strong>怼脸拍的说唱对决</strong></a><br>
-<a href="https://x.com/TomaAIbijo/status/2129583020357349420">@TomaAIbijo</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#face-off-rap">观看视频</a><br>
-<sub>Black Falcon · 33s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#face-off-rap">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-red-paper-boat"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/adc98dfcdd93845e3d1db75f9a0c9430fbb2319898ad4136666dbdeb27906a35.webp" alt="雨沟里的红纸船" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-red-paper-boat"><strong>雨沟里的红纸船</strong></a><br>
+<a href="https://x.com/morphedai/status/2129986368831197639">@morphedai</a> · <a href="#prompt-a-red-paper-boat">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-red-paper-boat">视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-red-paper-boat">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#turkish-dialogue"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/893074c4e03501b98c10edb29fd2348e5c6dfe1de464f840c06dd928579f45ef.webp" alt="土耳其语对白与口音切换" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#turkish-dialogue"><strong>土耳其语对白与口音切换</strong></a><br>
-<a href="https://x.com/WolfRiccardo/status/2129571284648341779">@WolfRiccardo</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#turkish-dialogue">观看视频</a><br>
-<sub>Black Falcon · 91s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#turkish-dialogue">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#gym-mirror-side-bends"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/71de729253cde993fa978927baf089c09de745ce734c831e17d289c955ee7401.webp" alt="健身房侧屈练习" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#gym-mirror-side-bends"><strong>健身房侧屈练习</strong></a><br>
+<a href="https://x.com/simonecanciello/status/2129991220868813283">@simonecanciello</a> · <a href="#prompt-gym-mirror-side-bends">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#gym-mirror-side-bends">视频</a><br>
+<sub>HappyWan · 10s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#gym-mirror-side-bends">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#torn-letter"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/8b8bc1ea746b550393a19d5db7afc3ff18e07efffbb0622d7b48d24b51a65ba3.webp" alt="教室里被撕碎的信" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#torn-letter"><strong>教室里被撕碎的信</strong></a><br>
-<a href="https://x.com/manibuildsAI/status/2129414405834338688">@manibuildsAI</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#torn-letter">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#torn-letter">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cat-fish-market"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/22204b4423040097582d76a9146375f48ea9bc8061417ae21650ec694b2c9a05.webp" alt="偷鱼的猫跑出市场" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cat-fish-market"><strong>偷鱼的猫跑出市场</strong></a><br>
-<a href="https://x.com/nesaivideo/status/2129506406588178848">@nesaivideo</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cat-fish-market">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cat-fish-market">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#street-fashion-dialogue"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/d27df292e7446f0e3745c176b9e0f8a8fd4b12839e7efe7701fcc75bf45ade39.webp" alt="街头的日语对话" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#street-fashion-dialogue"><strong>街头的日语对话</strong></a><br>
-<a href="https://x.com/ai6vyy/status/2129519503294038335">@ai6vyy</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#street-fashion-dialogue">观看视频</a><br>
-<sub>Black Falcon · 20s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#street-fashion-dialogue">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#zombie-hair-salon"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2da27a0f4382e09fbdeca706572d34d85164c7739c7c63b10375574a89cf945f.webp" alt="僵尸理发店" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#zombie-hair-salon"><strong>僵尸理发店</strong></a><br>
-<a href="https://x.com/RootingTV/status/2129557995117809786">@RootingTV</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#zombie-hair-salon">观看视频</a><br>
-<sub>Black Falcon · 71s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#zombie-hair-salon">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#jogging-past-the-brownstones"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/46f40a09f1f9db636dc2e5c3ff5e1b52af265c68cca7aff1646ff3d63697d703.webp" alt="沿褐石街区慢跑" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#jogging-past-the-brownstones"><strong>沿褐石街区慢跑</strong></a><br>
+<a href="https://x.com/Timmysofine/status/2130077632926548439">@Timmysofine</a> · <a href="#prompt-jogging-past-the-brownstones">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#jogging-past-the-brownstones">视频</a><br>
+<sub>HappyWan · 24s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#jogging-past-the-brownstones">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#explorer-in-ravine"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/feffdaf8b1ca8b11e59a69c5a5b826c748171d6c7278b6aec3f3a19564527e9b.webp" alt="狭窄岩谷里的旅人" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#explorer-in-ravine"><strong>狭窄岩谷里的旅人</strong></a><br>
-<a href="https://x.com/HuyLuongAI/status/2129567622245265754">@HuyLuongAI</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#explorer-in-ravine">观看视频</a><br>
-<sub>Black Falcon · 15s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#explorer-in-ravine">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-day-before-the-wedding"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/1b23f4a9784e838b22b8eb852094edac0e5580b5f59c9821e21f5ec1a978929f.webp" alt="婚礼前的理发事故" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-day-before-the-wedding"><strong>婚礼前的理发事故</strong></a><br>
+<a href="https://x.com/morphedai/status/2129983974374298028">@morphedai</a> · <a href="#prompt-the-day-before-the-wedding">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-day-before-the-wedding">视频</a><br>
+<sub>HappyWan · 15s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-day-before-the-wedding">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ring-at-the-table"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/bcc6d62a153018488ff520de7a733fac5a8b6f7ddbf4d1b3d821a83280f0aa5f.webp" alt="桌上的戒指" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ring-at-the-table"><strong>桌上的戒指</strong></a><br>
-<a href="https://x.com/lanshu/status/2129165193540452539">@lanshu</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ring-at-the-table">观看视频</a><br>
-<sub>Black Falcon · 42s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ring-at-the-table">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#death-on-the-dance-floor"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/6e91e61701718b19a42e99d219944c79ac0b808ed1ab4f5125ca1ac3295b1450.webp" alt="舞池里的死神" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#death-on-the-dance-floor"><strong>舞池里的死神</strong></a><br>
+<a href="https://x.com/PJaccetturo/status/2129977597060960366">@PJaccetturo</a> · <a href="#prompt-death-on-the-dance-floor">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#death-on-the-dance-floor">视频</a><br>
+<sub>HappyWan · 14s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#death-on-the-dance-floor">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cartel-dialogue"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a0e424472eb61bbb14aecc1428dd3595e47849e44c0b7aa754ed8324f12fbcde.webp" alt="西班牙语帮派对话" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cartel-dialogue"><strong>西班牙语帮派对话</strong></a><br>
-<a href="https://x.com/WolfRiccardo/status/2129273348915859697">@WolfRiccardo</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cartel-dialogue">观看视频</a><br>
-<sub>Black Falcon · 35s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cartel-dialogue">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#snow-village-spaghetti"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b44e10349627b65643201a661952b84f8459fd0dbc49c438187bc0e6f4bd8b10.webp" alt="雪地里的意大利面" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#snow-village-spaghetti"><strong>雪地里的意大利面</strong></a><br>
-<a href="https://x.com/WolfRiccardo/status/2129295550906265806">@WolfRiccardo</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#snow-village-spaghetti">观看视频</a><br>
-<sub>Black Falcon · 44s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#snow-village-spaghetti">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#beach-microdrama"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/80777e65986d1d5ecd9ea2c3e4af9c821b7b117120d86ee7ebbf6b7cacfe070f.webp" alt="海滩边的微短剧" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#beach-microdrama"><strong>海滩边的微短剧</strong></a><br>
-<a href="https://x.com/Boluwatifeolad7/status/2129637521256587552">@Boluwatifeolad7</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#beach-microdrama">观看视频</a><br>
-<sub>Black Falcon · 28s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#beach-microdrama">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#market-interview"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/78e8c51943992339266a3ea453a29f33712ab7e5b1657c3f607097aa35dd84ea.webp" alt="土耳其市场街访" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#market-interview"><strong>土耳其市场街访</strong></a><br>
-<a href="https://x.com/ozansihay/status/2129662757406388320">@ozansihay</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#market-interview">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#market-interview">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-daisy-for-death"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/083aa7daeaaf442240c6eeee88be6acf9581eec956427b6d6a8b8fc7dbdad1fd.webp" alt="送给死神的雏菊" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-daisy-for-death"><strong>送给死神的雏菊</strong></a><br>
+<a href="https://x.com/PJaccetturo/status/2129977593625784754">@PJaccetturo</a> · <a href="#prompt-a-daisy-for-death">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-daisy-for-death">视频</a><br>
+<sub>HappyWan · 15s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-daisy-for-death">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#coffee-machine-roast"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2c2d9120b872f752c14432277f1627dc6a7cc53abeea3438a4846403e2957616.webp" alt="咖啡机旁的吐槽" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#coffee-machine-roast"><strong>咖啡机旁的吐槽</strong></a><br>
-<a href="https://x.com/OdinLovis/status/2129743877187985524">@OdinLovis</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#coffee-machine-roast">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#coffee-machine-roast">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pigeons-in-the-square"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/baa476935c0bf5aa21d1a61650baef94973129faf16b1affbb16637c2ef429f4.webp" alt="石砌庭院里的鸽群" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pigeons-in-the-square"><strong>石砌庭院里的鸽群</strong></a><br>
+<a href="https://x.com/mirochill/status/2128993313717944800">@mirochill</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pigeons-in-the-square">观看视频</a><br>
+<sub>Black Falcon · 8s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pigeons-in-the-square">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#on-the-green-screen-stage"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a2cd02847b9928342eb23ecae3d73cede59c160935beda48278b9ad169d685e6.webp" alt="绿幕片场的间隙" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#on-the-green-screen-stage"><strong>绿幕片场的间隙</strong></a><br>
-<a href="https://x.com/nanyuan0412/status/2129086041940471850">@nanyuan0412</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#on-the-green-screen-stage">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#on-the-green-screen-stage">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#city-selfie"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/c178bd4f31cc1305a08b44cf67e420346ca8280dba8b567dcaf0bb98c20201c7.webp" alt="红夹克与城市街景" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#city-selfie"><strong>红夹克与城市街景</strong></a><br>
+<a href="https://x.com/mirochill/status/2128993313717944800">@mirochill</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#city-selfie">观看视频</a><br>
+<sub>Black Falcon · 8s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#city-selfie">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#professors-dilemma"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2022c01391d4a85450127b46595924998a9f1a12b213eac326d0d341ababba12.webp" alt="教授的两难" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#professors-dilemma"><strong>教授的两难</strong></a><br>
-<a href="https://x.com/drjoetw/status/2129160764523155605">@drjoetw</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#professors-dilemma">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#professors-dilemma">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#table-cantina"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/74a0156790d52bcb8618522211191d6f94123bf37370b43d4fc69231d3f4da74.webp" alt="咖啡馆的桌边" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#table-cantina"><strong>咖啡馆的桌边</strong></a><br>
-<a href="https://x.com/manualdeia/status/2129576912897163762">@manualdeia</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#table-cantina">观看视频</a><br>
-<sub>HappyWan · 10s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#table-cantina">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#watermelon-in-the-garden"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/601efaa7b5cb3ab59f6dcfc0de19dbf25294ca9dbc5c760c11d3bce9f7b6230d.webp" alt="花园里切西瓜" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#watermelon-in-the-garden"><strong>花园里切西瓜</strong></a><br>
-<a href="https://x.com/manualdeia/status/2129576912897163762">@manualdeia</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#watermelon-in-the-garden">观看视频</a><br>
-<sub>HappyWan · 10s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#watermelon-in-the-garden">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#fishing-from-the-pier"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ce1c3208c406f822e17e30b8a3f382b909772849d0cbe10ef3ea561f526686c2.webp" alt="木码头上的垂钓者" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#fishing-from-the-pier"><strong>木码头上的垂钓者</strong></a><br>
-<a href="https://x.com/manualdeia/status/2129576912897163762">@manualdeia</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#fishing-from-the-pier">观看视频</a><br>
-<sub>HappyWan · 10s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#fishing-from-the-pier">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#late-for-work"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/bf5bf5c23c2c6ba851ad7579dc1b4111d5a0b243a8aae244684c5595be9189f0.webp" alt="迟到的通勤者" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#late-for-work"><strong>迟到的通勤者</strong></a><br>
+<a href="https://x.com/Takaftxl3/status/2129578908769304944">@Takaftxl3</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#late-for-work">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#late-for-work">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#midnight-neighbours"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/f1268a179685b8494a2a4b0a8d88952c1114f7a53d3d71d05d637ccf726a132c.webp" alt="午夜的邻居" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#midnight-neighbours"><strong>午夜的邻居</strong></a><br>
-<a href="https://x.com/marco_a_b_c/status/2129697895657902267">@marco_a_b_c</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#midnight-neighbours">观看视频</a><br>
-<sub>HappyWan · 31s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#midnight-neighbours">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#face-off-rap"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b948320c2f101b9c3a7db1d9a0dc539b1490f364d6bd73c1c28b07f134dac94f.webp" alt="怼脸拍的说唱对决" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#face-off-rap"><strong>怼脸拍的说唱对决</strong></a><br>
+<a href="https://x.com/TomaAIbijo/status/2129583020357349420">@TomaAIbijo</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#face-off-rap">观看视频</a><br>
+<sub>Black Falcon · 33s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#face-off-rap">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#last-summer-camera"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9bb723bc9089cffa8f9ec22eb28b5767f1c2598919e086221fe2c4072fc04528.webp" alt="那个夏天的最后一张照片" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#last-summer-camera"><strong>那个夏天的最后一张照片</strong></a><br>
-<a href="https://x.com/joshesye/status/2129787528223801817">@joshesye</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#last-summer-camera">观看视频</a><br>
-<sub>Black Falcon · 42s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#last-summer-camera">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#turkish-dialogue"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/893074c4e03501b98c10edb29fd2348e5c6dfe1de464f840c06dd928579f45ef.webp" alt="土耳其语对白与口音切换" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#turkish-dialogue"><strong>土耳其语对白与口音切换</strong></a><br>
+<a href="https://x.com/WolfRiccardo/status/2129571284648341779">@WolfRiccardo</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#turkish-dialogue">观看视频</a><br>
+<sub>Black Falcon · 91s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#turkish-dialogue">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#welcome-to-california"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/6fa050268997738d5a8c1104123ea2ea503c348c54ecb3b1c77ff0a836bb80d9.webp" alt="欢迎来到加利福尼亚" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#welcome-to-california"><strong>欢迎来到加利福尼亚</strong></a><br>
-<a href="https://x.com/ChrisGwinnLA/status/2129799751860457832">@ChrisGwinnLA</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#welcome-to-california">观看视频</a><br>
-<sub>HappyWan · 40s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#welcome-to-california">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pastel-dance-line"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2b8058f03fd2dc565fe0f1bd0f7d8004b221a6a790d003de57625b1e56d3a05c.webp" alt="浅色衣装的舞队" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pastel-dance-line"><strong>浅色衣装的舞队</strong></a><br>
-<a href="https://x.com/AI__TSUBAKI/status/2129801141060005914">@AI__TSUBAKI</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pastel-dance-line">观看视频</a><br>
-<sub>Black Falcon · 15s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pastel-dance-line">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ten-marks-at-the-door"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/209cabcc0428c4409943a2c002ee18dbb0ccc46a81722f28f69d6526021d436a.webp" alt="迪厅门口的十马克" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ten-marks-at-the-door"><strong>迪厅门口的十马克</strong></a><br>
-<a href="https://x.com/marco_a_b_c/status/2129806723720318986">@marco_a_b_c</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ten-marks-at-the-door">观看视频</a><br>
-<sub>HappyWan · 35s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ten-marks-at-the-door">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#battle-heart"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/06381c50df725b92c6522adc40e9b69d91bee466dd6b98ae798fd0c8fcc0d6fd.webp" alt="《Battle Heart》" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#battle-heart"><strong>《Battle Heart》</strong></a><br>
-<a href="https://www.youtube.com/watch?v=IbpxETJMeVQ">@Arkatech1</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#battle-heart">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#battle-heart">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#torn-letter"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/8b8bc1ea746b550393a19d5db7afc3ff18e07efffbb0622d7b48d24b51a65ba3.webp" alt="教室里被撕碎的信" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#torn-letter"><strong>教室里被撕碎的信</strong></a><br>
+<a href="https://x.com/manibuildsAI/status/2129414405834338688">@manibuildsAI</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#torn-letter">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#torn-letter">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cafe-window"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/78b75a3bf6c4663a9b7a561a29e3ce5e765dc1de817b9d65372d6480b009d3b3.webp" alt="咖啡馆的窗边" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cafe-window"><strong>咖啡馆的窗边</strong></a><br>
-<a href="https://www.bilibili.com/video/BV1mrCMzbEWs/">Silas小羽日记A</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cafe-window">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cafe-window">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cat-fish-market"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/22204b4423040097582d76a9146375f48ea9bc8061417ae21650ec694b2c9a05.webp" alt="偷鱼的猫跑出市场" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cat-fish-market"><strong>偷鱼的猫跑出市场</strong></a><br>
+<a href="https://x.com/nesaivideo/status/2129506406588178848">@nesaivideo</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cat-fish-market">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cat-fish-market">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#winter-awakening"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ac86ac3539c8508b0ae0126f38ce1ae5136f5264dae65f7bfe3610d4abcb0b4d.webp" alt="林间醒来" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#winter-awakening"><strong>林间醒来</strong></a><br>
-<a href="https://x.com/MaAyyoub/status/2129400549837525391">@MaAyyoub</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#winter-awakening">观看视频</a><br>
-<sub>Black Falcon · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#winter-awakening">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#street-fashion-dialogue"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/d27df292e7446f0e3745c176b9e0f8a8fd4b12839e7efe7701fcc75bf45ade39.webp" alt="街头的日语对话" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#street-fashion-dialogue"><strong>街头的日语对话</strong></a><br>
+<a href="https://x.com/ai6vyy/status/2129519503294038335">@ai6vyy</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#street-fashion-dialogue">观看视频</a><br>
+<sub>Black Falcon · 20s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#street-fashion-dialogue">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#late-night-diner"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a24b1eb43b08f7a22d141c255f5ae298d81a903f800826d03b72feb32e8e04a5.webp" alt="夜间餐馆的对白" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#late-night-diner"><strong>夜间餐馆的对白</strong></a><br>
-<a href="https://x.com/ailker/status/2129232924033839531">@ailker</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#late-night-diner">观看视频</a><br>
-<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#late-night-diner">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-pink-sock"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cb85ae946617ce8f40b7c1861d26b1483517cd001b8c86b5f04b6a5e7f896c7f.webp" alt="粉色袜子赢了" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-pink-sock"><strong>粉色袜子赢了</strong></a><br>
-<a href="https://x.com/marco_a_b_c/status/2129710396877783331">@marco_a_b_c</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-pink-sock">观看视频</a><br>
-<sub>HappyWan · 31s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-pink-sock">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#three-dancers-one-song"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0bd5b11515e9f6bd81c3c5e568dd42f898266c8dc11eb3851bddb37f1511a198.webp" alt="一首歌，三位舞者" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#three-dancers-one-song"><strong>一首歌，三位舞者</strong></a><br>
-<a href="https://x.com/DeepForest_Inc/status/2129831284591775938">@DeepForest_Inc</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#three-dancers-one-song">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#three-dancers-one-song">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#shelter-in-the-snow"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b19332beaf3625452facc6568712a61d83a0d3942b9459e4df3330b553b47461.webp" alt="风雪中的避难所" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#shelter-in-the-snow"><strong>风雪中的避难所</strong></a><br>
-<a href="https://x.com/woleswoosh/status/2129462768378245605">@woleswoosh</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#shelter-in-the-snow">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#shelter-in-the-snow">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#zombie-hair-salon"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2da27a0f4382e09fbdeca706572d34d85164c7739c7c63b10375574a89cf945f.webp" alt="僵尸理发店" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#zombie-hair-salon"><strong>僵尸理发店</strong></a><br>
+<a href="https://x.com/RootingTV/status/2129557995117809786">@RootingTV</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#zombie-hair-salon">观看视频</a><br>
+<sub>Black Falcon · 71s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#zombie-hair-salon">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#two-friends-on-the-sofa"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/1d7dcd55a3c3891c750147e7d487e5edb851a8e596f47ff80fc105304eff76aa.webp" alt="沙发上的两人对话" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#two-friends-on-the-sofa"><strong>沙发上的两人对话</strong></a><br>
-<a href="https://x.com/Delroy715/status/2129561390046384198">@Delroy715</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#two-friends-on-the-sofa">观看视频</a><br>
-<sub>Black Falcon · 26s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#two-friends-on-the-sofa">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#explorer-in-ravine"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/feffdaf8b1ca8b11e59a69c5a5b826c748171d6c7278b6aec3f3a19564527e9b.webp" alt="狭窄岩谷里的旅人" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#explorer-in-ravine"><strong>狭窄岩谷里的旅人</strong></a><br>
+<a href="https://x.com/HuyLuongAI/status/2129567622245265754">@HuyLuongAI</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#explorer-in-ravine">观看视频</a><br>
+<sub>Black Falcon · 15s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#explorer-in-ravine">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#on-the-green-lit-mic"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0189edee1ea6712a8d1c9cf894954825f2c518ab66da9c4ba86ae62da30c1ea8.webp" alt="绿光下的麦克风" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#on-the-green-lit-mic"><strong>绿光下的麦克风</strong></a><br>
-<a href="https://x.com/varien/status/2130025219825754277">@varien</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#on-the-green-lit-mic">观看视频</a><br>
-<sub>HappyWan · 39s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#on-the-green-lit-mic">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ring-at-the-table"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/bcc6d62a153018488ff520de7a733fac5a8b6f7ddbf4d1b3d821a83280f0aa5f.webp" alt="桌上的戒指" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ring-at-the-table"><strong>桌上的戒指</strong></a><br>
+<a href="https://x.com/lanshu/status/2129165193540452539">@lanshu</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ring-at-the-table">观看视频</a><br>
+<sub>Black Falcon · 42s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ring-at-the-table">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-red-scarf-at-the-bus-stop"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/7c02b13fb11efc4f209c2acbe29bf715d3fb29f6422395db4142f69af20151b4.webp" alt="公交站的红围巾" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-red-scarf-at-the-bus-stop"><strong>公交站的红围巾</strong></a><br>
-<a href="https://x.com/Takaftxl3/status/2130079042770735341">@Takaftxl3</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-red-scarf-at-the-bus-stop">观看视频</a><br>
-<sub>HappyWan · 32s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-red-scarf-at-the-bus-stop">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lamb-in-a-whiteout"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b9518dbe595a51d837f9b72bdac9cf4eb6ba5405bb8ee7f6fd9088d96ae2cc77.webp" alt="风雪中的羔羊" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lamb-in-a-whiteout"><strong>风雪中的羔羊</strong></a><br>
-<a href="https://x.com/angeldot_/status/2129985495585390714">@angeldot_</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lamb-in-a-whiteout">观看视频</a><br>
-<sub>HappyWan · 33s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lamb-in-a-whiteout">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#peach-soda"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e8d8ef4a3ad3dfca1f635ac5807431782a0ff89ed224a8e80b4331e62563ae4b.webp" alt="蜜桃苏打" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#peach-soda"><strong>蜜桃苏打</strong></a><br>
-<a href="https://x.com/oden_ai_ai/status/2130109638641349074">@oden_ai_ai</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#peach-soda">观看视频</a><br>
-<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#peach-soda">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-day-out-in-the-city"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/3ae61f0df8632d253810f8dcc0e7e4ee9b1d7b7bea529733f6298e44fb3090a1.webp" alt="街头假日手记" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-day-out-in-the-city"><strong>街头假日手记</strong></a><br>
-<a href="https://x.com/iX00AI/status/2130106167032779131">@iX00AI</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-day-out-in-the-city">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-day-out-in-the-city">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cartel-dialogue"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a0e424472eb61bbb14aecc1428dd3595e47849e44c0b7aa754ed8324f12fbcde.webp" alt="西班牙语帮派对话" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cartel-dialogue"><strong>西班牙语帮派对话</strong></a><br>
+<a href="https://x.com/WolfRiccardo/status/2129273348915859697">@WolfRiccardo</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cartel-dialogue">观看视频</a><br>
+<sub>Black Falcon · 35s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cartel-dialogue">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lessons-in-the-courtyard"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a381a0df3bc1076247c90b1301d4302b7e1ed534c37bb79060fec49bee3d5556.webp" alt="院子里的武术课" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lessons-in-the-courtyard"><strong>院子里的武术课</strong></a><br>
-<a href="https://x.com/manushak17/status/2130109102537748724">@manushak17</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lessons-in-the-courtyard">观看视频</a><br>
-<sub>HappyWan · 31s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lessons-in-the-courtyard">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#snow-village-spaghetti"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b44e10349627b65643201a661952b84f8459fd0dbc49c438187bc0e6f4bd8b10.webp" alt="雪地里的意大利面" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#snow-village-spaghetti"><strong>雪地里的意大利面</strong></a><br>
+<a href="https://x.com/WolfRiccardo/status/2129295550906265806">@WolfRiccardo</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#snow-village-spaghetti">观看视频</a><br>
+<sub>Black Falcon · 44s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#snow-village-spaghetti">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#supper-by-the-lagoon"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5e0222b6131b5f0a8c8cbe6944dbb4d21e97e8887b34dfa71eac223736503554.webp" alt="潟湖边的晚餐" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#supper-by-the-lagoon"><strong>潟湖边的晚餐</strong></a><br>
-<a href="https://x.com/Bianca_AIart_mu/status/2130116449067024645">@Bianca_AIart_mu</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#supper-by-the-lagoon">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#supper-by-the-lagoon">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#beach-microdrama"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/80777e65986d1d5ecd9ea2c3e4af9c821b7b117120d86ee7ebbf6b7cacfe070f.webp" alt="海滩边的微短剧" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#beach-microdrama"><strong>海滩边的微短剧</strong></a><br>
+<a href="https://x.com/Boluwatifeolad7/status/2129637521256587552">@Boluwatifeolad7</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#beach-microdrama">观看视频</a><br>
+<sub>Black Falcon · 28s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#beach-microdrama">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ribbon-in-the-night-fog"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/1691bb43582c92e43a25b56f68e87310ee6e5c156cc41c2929cd53369bd61be8.webp" alt="夜雾中的缎带" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ribbon-in-the-night-fog"><strong>夜雾中的缎带</strong></a><br>
-<a href="https://x.com/oden_ai_ai/status/2130118512962355282">@oden_ai_ai</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ribbon-in-the-night-fog">观看视频</a><br>
-<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ribbon-in-the-night-fog">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#market-interview"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/78e8c51943992339266a3ea453a29f33712ab7e5b1657c3f607097aa35dd84ea.webp" alt="土耳其市场街访" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#market-interview"><strong>土耳其市场街访</strong></a><br>
+<a href="https://x.com/ozansihay/status/2129662757406388320">@ozansihay</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#market-interview">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#market-interview">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lanterns-at-the-night-market"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2a1f8b896c81ec6a439f984e9a70becf9afc0820cd7360a1180287cded9983a7.webp" alt="夜市里的天灯" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lanterns-at-the-night-market"><strong>夜市里的天灯</strong></a><br>
-<a href="https://x.com/SOUTSULab/status/2130120680318628324">@SOUTSULab</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lanterns-at-the-night-market">观看视频</a><br>
-<sub>HappyWan · 32s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lanterns-at-the-night-market">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#coffee-machine-roast"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2c2d9120b872f752c14432277f1627dc6a7cc53abeea3438a4846403e2957616.webp" alt="咖啡机旁的吐槽" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#coffee-machine-roast"><strong>咖啡机旁的吐槽</strong></a><br>
+<a href="https://x.com/OdinLovis/status/2129743877187985524">@OdinLovis</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#coffee-machine-roast">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#coffee-machine-roast">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#on-the-green-screen-stage"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a2cd02847b9928342eb23ecae3d73cede59c160935beda48278b9ad169d685e6.webp" alt="绿幕片场的间隙" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#on-the-green-screen-stage"><strong>绿幕片场的间隙</strong></a><br>
+<a href="https://x.com/nanyuan0412/status/2129086041940471850">@nanyuan0412</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#on-the-green-screen-stage">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#on-the-green-screen-stage">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#professors-dilemma"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2022c01391d4a85450127b46595924998a9f1a12b213eac326d0d341ababba12.webp" alt="教授的两难" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#professors-dilemma"><strong>教授的两难</strong></a><br>
+<a href="https://x.com/drjoetw/status/2129160764523155605">@drjoetw</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#professors-dilemma">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#professors-dilemma">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#table-cantina"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/74a0156790d52bcb8618522211191d6f94123bf37370b43d4fc69231d3f4da74.webp" alt="咖啡馆的桌边" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#table-cantina"><strong>咖啡馆的桌边</strong></a><br>
+<a href="https://x.com/manualdeia/status/2129576912897163762">@manualdeia</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#table-cantina">观看视频</a><br>
+<sub>HappyWan · 10s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#table-cantina">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#watermelon-in-the-garden"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/601efaa7b5cb3ab59f6dcfc0de19dbf25294ca9dbc5c760c11d3bce9f7b6230d.webp" alt="花园里切西瓜" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#watermelon-in-the-garden"><strong>花园里切西瓜</strong></a><br>
+<a href="https://x.com/manualdeia/status/2129576912897163762">@manualdeia</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#watermelon-in-the-garden">观看视频</a><br>
+<sub>HappyWan · 10s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#watermelon-in-the-garden">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#fishing-from-the-pier"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ce1c3208c406f822e17e30b8a3f382b909772849d0cbe10ef3ea561f526686c2.webp" alt="木码头上的垂钓者" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#fishing-from-the-pier"><strong>木码头上的垂钓者</strong></a><br>
+<a href="https://x.com/manualdeia/status/2129576912897163762">@manualdeia</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#fishing-from-the-pier">观看视频</a><br>
+<sub>HappyWan · 10s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#fishing-from-the-pier">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#midnight-neighbours"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/f1268a179685b8494a2a4b0a8d88952c1114f7a53d3d71d05d637ccf726a132c.webp" alt="午夜的邻居" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#midnight-neighbours"><strong>午夜的邻居</strong></a><br>
+<a href="https://x.com/marco_a_b_c/status/2129697895657902267">@marco_a_b_c</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#midnight-neighbours">观看视频</a><br>
+<sub>HappyWan · 31s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#midnight-neighbours">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#last-summer-camera"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9bb723bc9089cffa8f9ec22eb28b5767f1c2598919e086221fe2c4072fc04528.webp" alt="那个夏天的最后一张照片" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#last-summer-camera"><strong>那个夏天的最后一张照片</strong></a><br>
+<a href="https://x.com/joshesye/status/2129787528223801817">@joshesye</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#last-summer-camera">观看视频</a><br>
+<sub>Black Falcon · 42s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#last-summer-camera">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#welcome-to-california"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/6fa050268997738d5a8c1104123ea2ea503c348c54ecb3b1c77ff0a836bb80d9.webp" alt="欢迎来到加利福尼亚" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#welcome-to-california"><strong>欢迎来到加利福尼亚</strong></a><br>
+<a href="https://x.com/ChrisGwinnLA/status/2129799751860457832">@ChrisGwinnLA</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#welcome-to-california">观看视频</a><br>
+<sub>HappyWan · 40s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#welcome-to-california">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pastel-dance-line"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2b8058f03fd2dc565fe0f1bd0f7d8004b221a6a790d003de57625b1e56d3a05c.webp" alt="浅色衣装的舞队" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pastel-dance-line"><strong>浅色衣装的舞队</strong></a><br>
+<a href="https://x.com/AI__TSUBAKI/status/2129801141060005914">@AI__TSUBAKI</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pastel-dance-line">观看视频</a><br>
+<sub>Black Falcon · 15s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pastel-dance-line">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ten-marks-at-the-door"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/209cabcc0428c4409943a2c002ee18dbb0ccc46a81722f28f69d6526021d436a.webp" alt="迪厅门口的十马克" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ten-marks-at-the-door"><strong>迪厅门口的十马克</strong></a><br>
+<a href="https://x.com/marco_a_b_c/status/2129806723720318986">@marco_a_b_c</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ten-marks-at-the-door">观看视频</a><br>
+<sub>HappyWan · 35s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ten-marks-at-the-door">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#battle-heart"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/06381c50df725b92c6522adc40e9b69d91bee466dd6b98ae798fd0c8fcc0d6fd.webp" alt="《Battle Heart》" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#battle-heart"><strong>《Battle Heart》</strong></a><br>
+<a href="https://www.youtube.com/watch?v=IbpxETJMeVQ">@Arkatech1</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#battle-heart">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#battle-heart">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cafe-window"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/78b75a3bf6c4663a9b7a561a29e3ce5e765dc1de817b9d65372d6480b009d3b3.webp" alt="咖啡馆的窗边" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cafe-window"><strong>咖啡馆的窗边</strong></a><br>
+<a href="https://www.bilibili.com/video/BV1mrCMzbEWs/">Silas小羽日记A</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cafe-window">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cafe-window">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#winter-awakening"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ac86ac3539c8508b0ae0126f38ce1ae5136f5264dae65f7bfe3610d4abcb0b4d.webp" alt="林间醒来" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#winter-awakening"><strong>林间醒来</strong></a><br>
+<a href="https://x.com/MaAyyoub/status/2129400549837525391">@MaAyyoub</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#winter-awakening">观看视频</a><br>
+<sub>Black Falcon · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#winter-awakening">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#late-night-diner"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a24b1eb43b08f7a22d141c255f5ae298d81a903f800826d03b72feb32e8e04a5.webp" alt="夜间餐馆的对白" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#late-night-diner"><strong>夜间餐馆的对白</strong></a><br>
+<a href="https://x.com/ailker/status/2129232924033839531">@ailker</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#late-night-diner">观看视频</a><br>
+<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#late-night-diner">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-pink-sock"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cb85ae946617ce8f40b7c1861d26b1483517cd001b8c86b5f04b6a5e7f896c7f.webp" alt="粉色袜子赢了" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-pink-sock"><strong>粉色袜子赢了</strong></a><br>
+<a href="https://x.com/marco_a_b_c/status/2129710396877783331">@marco_a_b_c</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-pink-sock">观看视频</a><br>
+<sub>HappyWan · 31s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-pink-sock">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#three-dancers-one-song"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0bd5b11515e9f6bd81c3c5e568dd42f898266c8dc11eb3851bddb37f1511a198.webp" alt="一首歌，三位舞者" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#three-dancers-one-song"><strong>一首歌，三位舞者</strong></a><br>
+<a href="https://x.com/DeepForest_Inc/status/2129831284591775938">@DeepForest_Inc</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#three-dancers-one-song">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#three-dancers-one-song">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#shelter-in-the-snow"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b19332beaf3625452facc6568712a61d83a0d3942b9459e4df3330b553b47461.webp" alt="风雪中的避难所" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#shelter-in-the-snow"><strong>风雪中的避难所</strong></a><br>
+<a href="https://x.com/woleswoosh/status/2129462768378245605">@woleswoosh</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#shelter-in-the-snow">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#shelter-in-the-snow">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#two-friends-on-the-sofa"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/1d7dcd55a3c3891c750147e7d487e5edb851a8e596f47ff80fc105304eff76aa.webp" alt="沙发上的两人对话" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#two-friends-on-the-sofa"><strong>沙发上的两人对话</strong></a><br>
+<a href="https://x.com/Delroy715/status/2129561390046384198">@Delroy715</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#two-friends-on-the-sofa">观看视频</a><br>
+<sub>Black Falcon · 26s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#two-friends-on-the-sofa">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#on-the-green-lit-mic"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0189edee1ea6712a8d1c9cf894954825f2c518ab66da9c4ba86ae62da30c1ea8.webp" alt="绿光下的麦克风" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#on-the-green-lit-mic"><strong>绿光下的麦克风</strong></a><br>
+<a href="https://x.com/varien/status/2130025219825754277">@varien</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#on-the-green-lit-mic">观看视频</a><br>
+<sub>HappyWan · 39s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#on-the-green-lit-mic">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-red-scarf-at-the-bus-stop"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/7c02b13fb11efc4f209c2acbe29bf715d3fb29f6422395db4142f69af20151b4.webp" alt="公交站的红围巾" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-red-scarf-at-the-bus-stop"><strong>公交站的红围巾</strong></a><br>
+<a href="https://x.com/Takaftxl3/status/2130079042770735341">@Takaftxl3</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-red-scarf-at-the-bus-stop">观看视频</a><br>
+<sub>HappyWan · 32s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-red-scarf-at-the-bus-stop">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lamb-in-a-whiteout"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b9518dbe595a51d837f9b72bdac9cf4eb6ba5405bb8ee7f6fd9088d96ae2cc77.webp" alt="风雪中的羔羊" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lamb-in-a-whiteout"><strong>风雪中的羔羊</strong></a><br>
+<a href="https://x.com/angeldot_/status/2129985495585390714">@angeldot_</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lamb-in-a-whiteout">观看视频</a><br>
+<sub>HappyWan · 33s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lamb-in-a-whiteout">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#peach-soda"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e8d8ef4a3ad3dfca1f635ac5807431782a0ff89ed224a8e80b4331e62563ae4b.webp" alt="蜜桃苏打" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#peach-soda"><strong>蜜桃苏打</strong></a><br>
+<a href="https://x.com/oden_ai_ai/status/2130109638641349074">@oden_ai_ai</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#peach-soda">观看视频</a><br>
+<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#peach-soda">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-day-out-in-the-city"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/3ae61f0df8632d253810f8dcc0e7e4ee9b1d7b7bea529733f6298e44fb3090a1.webp" alt="街头假日手记" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-day-out-in-the-city"><strong>街头假日手记</strong></a><br>
+<a href="https://x.com/iX00AI/status/2130106167032779131">@iX00AI</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-day-out-in-the-city">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-day-out-in-the-city">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lessons-in-the-courtyard"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a381a0df3bc1076247c90b1301d4302b7e1ed534c37bb79060fec49bee3d5556.webp" alt="院子里的武术课" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lessons-in-the-courtyard"><strong>院子里的武术课</strong></a><br>
+<a href="https://x.com/manushak17/status/2130109102537748724">@manushak17</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lessons-in-the-courtyard">观看视频</a><br>
+<sub>HappyWan · 31s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lessons-in-the-courtyard">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#supper-by-the-lagoon"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5e0222b6131b5f0a8c8cbe6944dbb4d21e97e8887b34dfa71eac223736503554.webp" alt="潟湖边的晚餐" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#supper-by-the-lagoon"><strong>潟湖边的晚餐</strong></a><br>
+<a href="https://x.com/Bianca_AIart_mu/status/2130116449067024645">@Bianca_AIart_mu</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#supper-by-the-lagoon">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#supper-by-the-lagoon">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ribbon-in-the-night-fog"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/1691bb43582c92e43a25b56f68e87310ee6e5c156cc41c2929cd53369bd61be8.webp" alt="夜雾中的缎带" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ribbon-in-the-night-fog"><strong>夜雾中的缎带</strong></a><br>
+<a href="https://x.com/oden_ai_ai/status/2130118512962355282">@oden_ai_ai</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ribbon-in-the-night-fog">观看视频</a><br>
+<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ribbon-in-the-night-fog">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lanterns-at-the-night-market"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2a1f8b896c81ec6a439f984e9a70becf9afc0820cd7360a1180287cded9983a7.webp" alt="夜市里的天灯" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lanterns-at-the-night-market"><strong>夜市里的天灯</strong></a><br>
+<a href="https://x.com/SOUTSULab/status/2130120680318628324">@SOUTSULab</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lanterns-at-the-night-market">观看视频</a><br>
+<sub>HappyWan · 32s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lanterns-at-the-night-market">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
@@ -834,242 +834,242 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mech-at-the-intersection"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/80bd0e7130f14a1ee7111f4fb6b3983535e9d56d2f91e78b46cc814deba21b7e.webp" alt="旧金山街口的机甲与怪兽" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mech-at-the-intersection"><strong>旧金山街口的机甲与怪兽</strong></a><br>
-<a href="https://x.com/adilinthewild/status/2129363479937405438">@adilinthewild</a> · <a href="#prompt-mech-at-the-intersection">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mech-at-the-intersection">视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mech-at-the-intersection">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mech-at-the-intersection"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/80bd0e7130f14a1ee7111f4fb6b3983535e9d56d2f91e78b46cc814deba21b7e.webp" alt="旧金山街口的机甲与怪兽" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mech-at-the-intersection"><strong>旧金山街口的机甲与怪兽</strong></a><br>
+<a href="https://x.com/adilinthewild/status/2129363479937405438">@adilinthewild</a> · <a href="#prompt-mech-at-the-intersection">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mech-at-the-intersection">视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mech-at-the-intersection">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pink-headphones"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/4687182efda1df004bebec696bf67b4c195b179f7087d9a3e3e784fe90e7157f.webp" alt="水洞里的粉色耳机" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pink-headphones"><strong>水洞里的粉色耳机</strong></a><br>
-<a href="https://x.com/axultan/status/2129375101103784168">@axultan</a> · <a href="#prompt-pink-headphones">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pink-headphones">视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pink-headphones">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pink-headphones"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/4687182efda1df004bebec696bf67b4c195b179f7087d9a3e3e784fe90e7157f.webp" alt="水洞里的粉色耳机" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pink-headphones"><strong>水洞里的粉色耳机</strong></a><br>
+<a href="https://x.com/axultan/status/2129375101103784168">@axultan</a> · <a href="#prompt-pink-headphones">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pink-headphones">视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pink-headphones">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#monster-handheld"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/d0df68b2de61ac61c2e74616cc843de69965644ba627888a0d195a9e04e897e0.webp" alt="手持镜头下的巨兽" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#monster-handheld"><strong>手持镜头下的巨兽</strong></a><br>
-<a href="https://x.com/peter6759/status/2129167970412929462">@peter6759</a> · <a href="#prompt-monster-handheld">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#monster-handheld">视频</a><br>
-<sub>Black Falcon · 21s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#monster-handheld">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#frost-god"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a2d3b4a15928ae37aa68fa2d7f6e893f8e4d700f2fa528ec40bad42f558d2ca4.webp" alt="冰霜之神苏醒" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#frost-god"><strong>冰霜之神苏醒</strong></a><br>
-<a href="https://x.com/bmx_ai13/status/2129209861837902157">@bmx_ai13</a> · <a href="#prompt-frost-god">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#frost-god">视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#frost-god">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-over-the-city"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/270a39f784da83d858c2c7f887d9d29027a3506f4cd11959670692bfcd8d29ab.webp" alt="废墟上空的巨龙" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-over-the-city"><strong>废墟上空的巨龙</strong></a><br>
-<a href="https://x.com/adilinthewild/status/2129721506502791650">@adilinthewild</a> · <a href="#prompt-dragon-over-the-city">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-over-the-city">视频</a><br>
-<sub>Black Falcon · 43s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-over-the-city">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#neon-flight-to-orbit"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/6c28c89af22f83f2eec0c43b573a95f0836ad48595d607ec25dde4103b495855.webp" alt="从霓虹街道飞向轨道" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#neon-flight-to-orbit"><strong>从霓虹街道飞向轨道</strong></a><br>
-<a href="https://x.com/shitunote/status/2129118308989616544">@shitunote</a> · <a href="#prompt-neon-flight-to-orbit">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#neon-flight-to-orbit">视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#neon-flight-to-orbit">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#monster-handheld"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/d0df68b2de61ac61c2e74616cc843de69965644ba627888a0d195a9e04e897e0.webp" alt="手持镜头下的巨兽" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#monster-handheld"><strong>手持镜头下的巨兽</strong></a><br>
+<a href="https://x.com/peter6759/status/2129167970412929462">@peter6759</a> · <a href="#prompt-monster-handheld">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#monster-handheld">视频</a><br>
+<sub>Black Falcon · 21s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#monster-handheld">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#robot-in-the-dust"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/58a45870ae242c75cfaa456862c66ee821a334becad6d7944add91f46ff7c1f9.webp" alt="烟尘里的身影" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#robot-in-the-dust"><strong>烟尘里的身影</strong></a><br>
-<a href="https://x.com/caravfxaigc/status/2129198755140468867">@caravfxaigc</a> · <a href="#prompt-robot-in-the-dust">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#robot-in-the-dust">视频</a><br>
-<sub>Black Falcon · 39s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#robot-in-the-dust">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#frost-god"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a2d3b4a15928ae37aa68fa2d7f6e893f8e4d700f2fa528ec40bad42f558d2ca4.webp" alt="冰霜之神苏醒" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#frost-god"><strong>冰霜之神苏醒</strong></a><br>
+<a href="https://x.com/bmx_ai13/status/2129209861837902157">@bmx_ai13</a> · <a href="#prompt-frost-god">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#frost-god">视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#frost-god">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#sandstorm-reunion"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/4090a81ef081ada1c264b75ac11a5d73547e713a56a198470367249ee8f28c28.webp" alt="沙尘中的重逢" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#sandstorm-reunion"><strong>沙尘中的重逢</strong></a><br>
-<a href="https://x.com/purrdoom/status/2129330451081056282">@purrdoom</a> · <a href="#prompt-sandstorm-reunion">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#sandstorm-reunion">视频</a><br>
-<sub>Black Falcon · 26s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#sandstorm-reunion">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-over-the-city"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/270a39f784da83d858c2c7f887d9d29027a3506f4cd11959670692bfcd8d29ab.webp" alt="废墟上空的巨龙" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-over-the-city"><strong>废墟上空的巨龙</strong></a><br>
+<a href="https://x.com/adilinthewild/status/2129721506502791650">@adilinthewild</a> · <a href="#prompt-dragon-over-the-city">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-over-the-city">视频</a><br>
+<sub>Black Falcon · 43s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-over-the-city">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#giants-on-the-canal"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/74420fa6d10e2f9d4dba47a24516b4f2c6435396d9a14b63a334e8fee5102c6c.webp" alt="运河边的巨影" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#giants-on-the-canal"><strong>运河边的巨影</strong></a><br>
-<a href="https://x.com/mi7_crypto/status/2130094570792997361">@mi7_crypto</a> · <a href="#prompt-giants-on-the-canal">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#giants-on-the-canal">视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#giants-on-the-canal">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#spider-at-the-port"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9003933b00efa985901d1ed2c54a932971decb742cb876f5af65f32afbeb2134.webp" alt="集装箱码头的巨型蜘蛛" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#spider-at-the-port"><strong>集装箱码头的巨型蜘蛛</strong></a><br>
-<a href="https://x.com/chetaslua/status/2128974830699749835">@chetaslua</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#spider-at-the-port">观看视频</a><br>
-<sub>Black Falcon · 21s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#spider-at-the-port">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ruins-to-cavern"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/6af8716863826c2ef05ae078eb57c0baa6f44fb092da7035ce3efd8e6466b644.webp" alt="从废墟街道走向洞穴" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ruins-to-cavern"><strong>从废墟街道走向洞穴</strong></a><br>
-<a href="https://x.com/pankajkumar_dev/status/2128975517542211618">@pankajkumar_dev</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ruins-to-cavern">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ruins-to-cavern">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#creature-on-main-street"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/3d7ed4a16d983082592dd289627a7445f60a2a71ebe67cabcca6384831edf802.webp" alt="街头人群上方的巨大生物" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#creature-on-main-street"><strong>街头人群上方的巨大生物</strong></a><br>
-<a href="https://x.com/VraserX/status/2129109269043610049">@VraserX</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#creature-on-main-street">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#creature-on-main-street">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#neon-flight-to-orbit"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/6c28c89af22f83f2eec0c43b573a95f0836ad48595d607ec25dde4103b495855.webp" alt="从霓虹街道飞向轨道" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#neon-flight-to-orbit"><strong>从霓虹街道飞向轨道</strong></a><br>
+<a href="https://x.com/shitunote/status/2129118308989616544">@shitunote</a> · <a href="#prompt-neon-flight-to-orbit">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#neon-flight-to-orbit">视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#neon-flight-to-orbit">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-in-the-yard"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/fffbbd4382490211e6caf635d7073349d6260cdb669927656351a138b76260b3.webp" alt="降落在工业区的巨龙" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-in-the-yard"><strong>降落在工业区的巨龙</strong></a><br>
-<a href="https://x.com/vproject26/status/2129491547964231948">@vproject26</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-in-the-yard">观看视频</a><br>
-<sub>Black Falcon · 48s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-in-the-yard">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#robot-in-the-dust"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/58a45870ae242c75cfaa456862c66ee821a334becad6d7944add91f46ff7c1f9.webp" alt="烟尘里的身影" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#robot-in-the-dust"><strong>烟尘里的身影</strong></a><br>
+<a href="https://x.com/caravfxaigc/status/2129198755140468867">@caravfxaigc</a> · <a href="#prompt-robot-in-the-dust">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#robot-in-the-dust">视频</a><br>
+<sub>Black Falcon · 39s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#robot-in-the-dust">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-in-the-woods"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5467d89109e12d8028e42af94e137c4a0e435d0ea1b15c2239338dbf5a243c5e.webp" alt="林中遇龙" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-in-the-woods"><strong>林中遇龙</strong></a><br>
-<a href="https://x.com/keren_studio/status/2129501278342725824">@keren_studio</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-in-the-woods">观看视频</a><br>
-<sub>Black Falcon · 60s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-in-the-woods">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#sandstorm-reunion"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/4090a81ef081ada1c264b75ac11a5d73547e713a56a198470367249ee8f28c28.webp" alt="沙尘中的重逢" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#sandstorm-reunion"><strong>沙尘中的重逢</strong></a><br>
+<a href="https://x.com/purrdoom/status/2129330451081056282">@purrdoom</a> · <a href="#prompt-sandstorm-reunion">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#sandstorm-reunion">视频</a><br>
+<sub>Black Falcon · 26s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#sandstorm-reunion">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#snowbound-machine"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/3951763c3187201e06f087133ceebe0975954b2722353fe7510ff922dc174002.webp" alt="冰雪荒原上的机器" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#snowbound-machine"><strong>冰雪荒原上的机器</strong></a><br>
-<a href="https://x.com/momoai_daily/status/2129166202912313710">@momoai_daily</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#snowbound-machine">观看视频</a><br>
-<sub>Black Falcon · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#snowbound-machine">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#kaiju-falling-tower"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5e2db0d57e6163d424507c0a5f10a55ae3a5c19e025f47b60d799ba6340964b7.webp" alt="怪兽交锋中的倾斜高楼" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#kaiju-falling-tower"><strong>怪兽交锋中的倾斜高楼</strong></a><br>
-<a href="https://x.com/OpreliaAI/status/2129331543063859559">@OpreliaAI</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#kaiju-falling-tower">观看视频</a><br>
-<sub>Black Falcon · 21s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#kaiju-falling-tower">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#night-fool"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/3dc7c263184e05e6a5b6d3b65c5ca6351ad60c9e65d1834340fdadfd55b5974d.webp" alt="夜色中的《Night Fool》" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#night-fool"><strong>夜色中的《Night Fool》</strong></a><br>
-<a href="https://x.com/astrodynamicsTV/status/2129347443003421174">@astrodynamicsTV</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#night-fool">观看视频</a><br>
-<sub>Black Falcon · 35s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#night-fool">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#creature-on-the-rig"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/263e5e05e840e066945d81a7730be11e5380c0c86bfdfe1a743fecffeb47bda1.webp" alt="工业平台上的巨兽" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#creature-on-the-rig"><strong>工业平台上的巨兽</strong></a><br>
-<a href="https://x.com/berryxia/status/2129542267589537939">@berryxia</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#creature-on-the-rig">观看视频</a><br>
-<sub>Black Falcon · 65s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#creature-on-the-rig">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#giants-on-the-canal"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/74420fa6d10e2f9d4dba47a24516b4f2c6435396d9a14b63a334e8fee5102c6c.webp" alt="运河边的巨影" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#giants-on-the-canal"><strong>运河边的巨影</strong></a><br>
+<a href="https://x.com/mi7_crypto/status/2130094570792997361">@mi7_crypto</a> · <a href="#prompt-giants-on-the-canal">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#giants-on-the-canal">视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#giants-on-the-canal">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#blue-core"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/1760f568646b2faafe22bb1af47d2db7981248c5f584c11480a8b8ffc177e7cc.webp" alt="火光中的蓝色核心" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#blue-core"><strong>火光中的蓝色核心</strong></a><br>
-<a href="https://x.com/brainbuster_st/status/2129606199649939575">@brainbuster_st</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#blue-core">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#blue-core">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#spider-at-the-port"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9003933b00efa985901d1ed2c54a932971decb742cb876f5af65f32afbeb2134.webp" alt="集装箱码头的巨型蜘蛛" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#spider-at-the-port"><strong>集装箱码头的巨型蜘蛛</strong></a><br>
+<a href="https://x.com/chetaslua/status/2128974830699749835">@chetaslua</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#spider-at-the-port">观看视频</a><br>
+<sub>Black Falcon · 21s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#spider-at-the-port">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#last-dinosaurs"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ebf6d06b3ec0a919f42ec4448919d40c2d745c4ea860050c91f143d173e5ab13.webp" alt="恐龙的最后一天" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#last-dinosaurs"><strong>恐龙的最后一天</strong></a><br>
-<a href="https://x.com/OdinLovis/status/2129682092590248263">@OdinLovis</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#last-dinosaurs">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#last-dinosaurs">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ruins-to-cavern"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/6af8716863826c2ef05ae078eb57c0baa6f44fb092da7035ce3efd8e6466b644.webp" alt="从废墟街道走向洞穴" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ruins-to-cavern"><strong>从废墟街道走向洞穴</strong></a><br>
+<a href="https://x.com/pankajkumar_dev/status/2128975517542211618">@pankajkumar_dev</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ruins-to-cavern">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ruins-to-cavern">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#astronaut-creature"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/89b0038a37cca3c84cdf759a55d8ef273a9364134a2f42f813023e38a71339fb.webp" alt="宇航员遭遇异形" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#astronaut-creature"><strong>宇航员遭遇异形</strong></a><br>
-<a href="https://x.com/victorpfreitas/status/2129710810729443773">@victorpfreitas</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#astronaut-creature">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#astronaut-creature">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lost-signal"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/c589d9be9cf22d17bf3e0d061b88c7261548f6f938c97daebc557f294316346c.webp" alt="美咲追查失联信号" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lost-signal"><strong>美咲追查失联信号</strong></a><br>
-<a href="https://x.com/JasminaAi/status/2129721297345167632">@JasminaAi</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lost-signal">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lost-signal">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#field-under-two-moons"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/267abf368e7027f0f6e5819d254079c14949908797be2170155dc523043a2e31.webp" alt="异星天空下的草原" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#field-under-two-moons"><strong>异星天空下的草原</strong></a><br>
-<a href="https://x.com/muku_sns/status/2129754670201745753">@muku_sns</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#field-under-two-moons">观看视频</a><br>
-<sub>Black Falcon · 8s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#field-under-two-moons">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#war-of-the-worlds"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/862a1b6ed3e65ec9864b7b77b0e660778d0adb640f12f4d3ab52ce4e8334be33.webp" alt="城市上空的三足机器" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#war-of-the-worlds"><strong>城市上空的三足机器</strong></a><br>
-<a href="https://x.com/neuralshockwave/status/2129774875057307825">@neuralshockwave</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#war-of-the-worlds">观看视频</a><br>
-<sub>Black Falcon · 55s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#war-of-the-worlds">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#creature-on-main-street"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/3d7ed4a16d983082592dd289627a7445f60a2a71ebe67cabcca6384831edf802.webp" alt="街头人群上方的巨大生物" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#creature-on-main-street"><strong>街头人群上方的巨大生物</strong></a><br>
+<a href="https://x.com/VraserX/status/2129109269043610049">@VraserX</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#creature-on-main-street">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#creature-on-main-street">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#deep-sea-shift"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/72a4f5f96d8b785cb28b310c20ea4c81e58125807f45eeb0bf30b3452833c9c0.webp" alt="海上夜班" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#deep-sea-shift"><strong>海上夜班</strong></a><br>
-<a href="https://x.com/GeekCatX/status/2129186948379967840">@GeekCatX</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#deep-sea-shift">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#deep-sea-shift">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-in-the-yard"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/fffbbd4382490211e6caf635d7073349d6260cdb669927656351a138b76260b3.webp" alt="降落在工业区的巨龙" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-in-the-yard"><strong>降落在工业区的巨龙</strong></a><br>
+<a href="https://x.com/vproject26/status/2129491547964231948">@vproject26</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-in-the-yard">观看视频</a><br>
+<sub>Black Falcon · 48s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-in-the-yard">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mountain-mech-cockpit"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/99503e09abb432d0066674baab0417a764fc0512381c6286821d88fe10c875a0.webp" alt="山地机甲的驾驶舱" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mountain-mech-cockpit"><strong>山地机甲的驾驶舱</strong></a><br>
-<a href="https://x.com/Tanashima_K/status/2129497086186139887">@Tanashima_K</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mountain-mech-cockpit">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mountain-mech-cockpit">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-in-the-woods"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5467d89109e12d8028e42af94e137c4a0e435d0ea1b15c2239338dbf5a243c5e.webp" alt="林中遇龙" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-in-the-woods"><strong>林中遇龙</strong></a><br>
+<a href="https://x.com/keren_studio/status/2129501278342725824">@keren_studio</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-in-the-woods">观看视频</a><br>
+<sub>Black Falcon · 60s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-in-the-woods">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#machines-above-the-traffic"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cfa1c586adb531094a278dac5b42f5cb140a6acfa623170f83d1f2153f4b833b.webp" alt="车流上方的巨型机械" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#machines-above-the-traffic"><strong>车流上方的巨型机械</strong></a><br>
-<a href="https://x.com/berryxia/status/2129545298217484382">@berryxia</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#machines-above-the-traffic">观看视频</a><br>
-<sub>Black Falcon · 47s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#machines-above-the-traffic">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-at-the-lake"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/99348cab32a8b133323521822b25405aafce22bd31c48797138a835a1c82d99a.webp" alt="湖边的白龙" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-at-the-lake"><strong>湖边的白龙</strong></a><br>
-<a href="https://x.com/Lars_pragmata/status/2129310585095381106">@Lars_pragmata</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-at-the-lake">观看视频</a><br>
-<sub>Black Falcon · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-at-the-lake">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#machines-in-the-fire"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/3ee72f52fdbe48e7a4c0878791d7017e60da476c8ca8a0b923904d69e7087e46.webp" alt="火光中的机械" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#machines-in-the-fire"><strong>火光中的机械</strong></a><br>
-<a href="https://x.com/neuralshockwave/status/2129715617812906381">@neuralshockwave</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#machines-in-the-fire">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#machines-in-the-fire">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mountain-patrol"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/fcb6ea6eaabb4ecfd58223f5e3e04fb468567d1fc2f7999e5bcdde8bbb27295d.webp" alt="山间巡逻" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mountain-patrol"><strong>山间巡逻</strong></a><br>
-<a href="https://x.com/Tanashima_K/status/2129472884569731407">@Tanashima_K</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mountain-patrol">观看视频</a><br>
-<sub>Black Falcon · 34s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mountain-patrol">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#snowbound-machine"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/3951763c3187201e06f087133ceebe0975954b2722353fe7510ff922dc174002.webp" alt="冰雪荒原上的机器" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#snowbound-machine"><strong>冰雪荒原上的机器</strong></a><br>
+<a href="https://x.com/momoai_daily/status/2129166202912313710">@momoai_daily</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#snowbound-machine">观看视频</a><br>
+<sub>Black Falcon · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#snowbound-machine">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-masked-sorcerer"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/53825df1b8314043a5776937d001dabc27147e90f42447f8d4e239b386082995.webp" alt="戴面具的术士" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-masked-sorcerer"><strong>戴面具的术士</strong></a><br>
-<a href="https://x.com/YapayZekaSerisi/status/2129591206804123681">@YapayZekaSerisi</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-masked-sorcerer">观看视频</a><br>
-<sub>HappyWan · 9s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-masked-sorcerer">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#kaiju-falling-tower"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5e2db0d57e6163d424507c0a5f10a55ae3a5c19e025f47b60d799ba6340964b7.webp" alt="怪兽交锋中的倾斜高楼" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#kaiju-falling-tower"><strong>怪兽交锋中的倾斜高楼</strong></a><br>
+<a href="https://x.com/OpreliaAI/status/2129331543063859559">@OpreliaAI</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#kaiju-falling-tower">观看视频</a><br>
+<sub>Black Falcon · 21s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#kaiju-falling-tower">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#armor-in-the-rubble"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e8505d4b0bb5a54f72f591a1dd780a8b1bd3a7b2ef0b909610fd766b802e3a68.webp" alt="瓦砾中的重甲" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#armor-in-the-rubble"><strong>瓦砾中的重甲</strong></a><br>
-<a href="https://x.com/adilinthewild/status/2129971025416958277">@adilinthewild</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#armor-in-the-rubble">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#armor-in-the-rubble">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#night-fool"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/3dc7c263184e05e6a5b6d3b65c5ca6351ad60c9e65d1834340fdadfd55b5974d.webp" alt="夜色中的《Night Fool》" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#night-fool"><strong>夜色中的《Night Fool》</strong></a><br>
+<a href="https://x.com/astrodynamicsTV/status/2129347443003421174">@astrodynamicsTV</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#night-fool">观看视频</a><br>
+<sub>Black Falcon · 35s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#night-fool">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tea-on-the-moon"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/52ce544e0ef4a6c2976e5791dcd3386ac66c80bc85146eaeeca4e648708f1d88.webp" alt="月面茶座" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tea-on-the-moon"><strong>月面茶座</strong></a><br>
-<a href="https://x.com/0xpromuroo/status/2130012164404789758">@0xpromuroo</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tea-on-the-moon">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tea-on-the-moon">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#creature-on-the-rig"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/263e5e05e840e066945d81a7730be11e5380c0c86bfdfe1a743fecffeb47bda1.webp" alt="工业平台上的巨兽" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#creature-on-the-rig"><strong>工业平台上的巨兽</strong></a><br>
+<a href="https://x.com/berryxia/status/2129542267589537939">@berryxia</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#creature-on-the-rig">观看视频</a><br>
+<sub>Black Falcon · 65s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#creature-on-the-rig">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#flare-over-the-refinery"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/7722c243e15005d518ba29d4fc477448c377d6a776cf6ca5f5bf6c5d5d5c5196.webp" alt="炼油厂上空的闪光" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#flare-over-the-refinery"><strong>炼油厂上空的闪光</strong></a><br>
-<a href="https://x.com/onofumi_AI/status/2130095814244757599">@onofumi_AI</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#flare-over-the-refinery">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#flare-over-the-refinery">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#blue-core"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/1760f568646b2faafe22bb1af47d2db7981248c5f584c11480a8b8ffc177e7cc.webp" alt="火光中的蓝色核心" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#blue-core"><strong>火光中的蓝色核心</strong></a><br>
+<a href="https://x.com/brainbuster_st/status/2129606199649939575">@brainbuster_st</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#blue-core">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#blue-core">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#metal-through-the-high-rises"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5038072847846ff38397330bbc648ce7c3a752fbfd00bc4b3ce8937ecb95c825.webp" alt="穿过楼群的钢铁巨人" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#metal-through-the-high-rises"><strong>穿过楼群的钢铁巨人</strong></a><br>
-<a href="https://x.com/SamyazaSpeaks/status/2130090045533192676">@SamyazaSpeaks</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#metal-through-the-high-rises">观看视频</a><br>
-<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#metal-through-the-high-rises">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#last-dinosaurs"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ebf6d06b3ec0a919f42ec4448919d40c2d745c4ea860050c91f143d173e5ab13.webp" alt="恐龙的最后一天" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#last-dinosaurs"><strong>恐龙的最后一天</strong></a><br>
+<a href="https://x.com/OdinLovis/status/2129682092590248263">@OdinLovis</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#last-dinosaurs">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#last-dinosaurs">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#an-airship-in-the-storm"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/aff00e8d6c8f84446fbc88e03814f458a495c101bfb10887dd0409b4bf028f05.webp" alt="暴风雪中的飞艇" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#an-airship-in-the-storm"><strong>暴风雪中的飞艇</strong></a><br>
-<a href="https://x.com/szounft/status/2130117117458710728">@szounft</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#an-airship-in-the-storm">观看视频</a><br>
-<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#an-airship-in-the-storm">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#astronaut-creature"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/89b0038a37cca3c84cdf759a55d8ef273a9364134a2f42f813023e38a71339fb.webp" alt="宇航员遭遇异形" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#astronaut-creature"><strong>宇航员遭遇异形</strong></a><br>
+<a href="https://x.com/victorpfreitas/status/2129710810729443773">@victorpfreitas</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#astronaut-creature">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#astronaut-creature">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lost-signal"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/c589d9be9cf22d17bf3e0d061b88c7261548f6f938c97daebc557f294316346c.webp" alt="美咲追查失联信号" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lost-signal"><strong>美咲追查失联信号</strong></a><br>
+<a href="https://x.com/JasminaAi/status/2129721297345167632">@JasminaAi</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lost-signal">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lost-signal">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#field-under-two-moons"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/267abf368e7027f0f6e5819d254079c14949908797be2170155dc523043a2e31.webp" alt="异星天空下的草原" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#field-under-two-moons"><strong>异星天空下的草原</strong></a><br>
+<a href="https://x.com/muku_sns/status/2129754670201745753">@muku_sns</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#field-under-two-moons">观看视频</a><br>
+<sub>Black Falcon · 8s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#field-under-two-moons">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#war-of-the-worlds"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/862a1b6ed3e65ec9864b7b77b0e660778d0adb640f12f4d3ab52ce4e8334be33.webp" alt="城市上空的三足机器" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#war-of-the-worlds"><strong>城市上空的三足机器</strong></a><br>
+<a href="https://x.com/neuralshockwave/status/2129774875057307825">@neuralshockwave</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#war-of-the-worlds">观看视频</a><br>
+<sub>Black Falcon · 55s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#war-of-the-worlds">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#deep-sea-shift"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/72a4f5f96d8b785cb28b310c20ea4c81e58125807f45eeb0bf30b3452833c9c0.webp" alt="海上夜班" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#deep-sea-shift"><strong>海上夜班</strong></a><br>
+<a href="https://x.com/GeekCatX/status/2129186948379967840">@GeekCatX</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#deep-sea-shift">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#deep-sea-shift">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mountain-mech-cockpit"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/99503e09abb432d0066674baab0417a764fc0512381c6286821d88fe10c875a0.webp" alt="山地机甲的驾驶舱" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mountain-mech-cockpit"><strong>山地机甲的驾驶舱</strong></a><br>
+<a href="https://x.com/Tanashima_K/status/2129497086186139887">@Tanashima_K</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mountain-mech-cockpit">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mountain-mech-cockpit">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#machines-above-the-traffic"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cfa1c586adb531094a278dac5b42f5cb140a6acfa623170f83d1f2153f4b833b.webp" alt="车流上方的巨型机械" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#machines-above-the-traffic"><strong>车流上方的巨型机械</strong></a><br>
+<a href="https://x.com/berryxia/status/2129545298217484382">@berryxia</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#machines-above-the-traffic">观看视频</a><br>
+<sub>Black Falcon · 47s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#machines-above-the-traffic">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-at-the-lake"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/99348cab32a8b133323521822b25405aafce22bd31c48797138a835a1c82d99a.webp" alt="湖边的白龙" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-at-the-lake"><strong>湖边的白龙</strong></a><br>
+<a href="https://x.com/Lars_pragmata/status/2129310585095381106">@Lars_pragmata</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-at-the-lake">观看视频</a><br>
+<sub>Black Falcon · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-at-the-lake">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#machines-in-the-fire"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/3ee72f52fdbe48e7a4c0878791d7017e60da476c8ca8a0b923904d69e7087e46.webp" alt="火光中的机械" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#machines-in-the-fire"><strong>火光中的机械</strong></a><br>
+<a href="https://x.com/neuralshockwave/status/2129715617812906381">@neuralshockwave</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#machines-in-the-fire">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#machines-in-the-fire">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mountain-patrol"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/fcb6ea6eaabb4ecfd58223f5e3e04fb468567d1fc2f7999e5bcdde8bbb27295d.webp" alt="山间巡逻" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mountain-patrol"><strong>山间巡逻</strong></a><br>
+<a href="https://x.com/Tanashima_K/status/2129472884569731407">@Tanashima_K</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mountain-patrol">观看视频</a><br>
+<sub>Black Falcon · 34s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mountain-patrol">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-masked-sorcerer"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/53825df1b8314043a5776937d001dabc27147e90f42447f8d4e239b386082995.webp" alt="戴面具的术士" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-masked-sorcerer"><strong>戴面具的术士</strong></a><br>
+<a href="https://x.com/YapayZekaSerisi/status/2129591206804123681">@YapayZekaSerisi</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-masked-sorcerer">观看视频</a><br>
+<sub>HappyWan · 9s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-masked-sorcerer">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#armor-in-the-rubble"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e8505d4b0bb5a54f72f591a1dd780a8b1bd3a7b2ef0b909610fd766b802e3a68.webp" alt="瓦砾中的重甲" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#armor-in-the-rubble"><strong>瓦砾中的重甲</strong></a><br>
+<a href="https://x.com/adilinthewild/status/2129971025416958277">@adilinthewild</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#armor-in-the-rubble">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#armor-in-the-rubble">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tea-on-the-moon"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/52ce544e0ef4a6c2976e5791dcd3386ac66c80bc85146eaeeca4e648708f1d88.webp" alt="月面茶座" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tea-on-the-moon"><strong>月面茶座</strong></a><br>
+<a href="https://x.com/0xpromuroo/status/2130012164404789758">@0xpromuroo</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tea-on-the-moon">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tea-on-the-moon">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#flare-over-the-refinery"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/7722c243e15005d518ba29d4fc477448c377d6a776cf6ca5f5bf6c5d5d5c5196.webp" alt="炼油厂上空的闪光" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#flare-over-the-refinery"><strong>炼油厂上空的闪光</strong></a><br>
+<a href="https://x.com/onofumi_AI/status/2130095814244757599">@onofumi_AI</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#flare-over-the-refinery">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#flare-over-the-refinery">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#metal-through-the-high-rises"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5038072847846ff38397330bbc648ce7c3a752fbfd00bc4b3ce8937ecb95c825.webp" alt="穿过楼群的钢铁巨人" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#metal-through-the-high-rises"><strong>穿过楼群的钢铁巨人</strong></a><br>
+<a href="https://x.com/SamyazaSpeaks/status/2130090045533192676">@SamyazaSpeaks</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#metal-through-the-high-rises">观看视频</a><br>
+<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#metal-through-the-high-rises">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#an-airship-in-the-storm"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/aff00e8d6c8f84446fbc88e03814f458a495c101bfb10887dd0409b4bf028f05.webp" alt="暴风雪中的飞艇" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#an-airship-in-the-storm"><strong>暴风雪中的飞艇</strong></a><br>
+<a href="https://x.com/szounft/status/2130117117458710728">@szounft</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#an-airship-in-the-storm">观看视频</a><br>
+<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#an-airship-in-the-storm">官网画廊</a></sub>
 </td>
 </tr>
 </table>
@@ -1081,222 +1081,222 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#seventies-car-chase"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/8ccdf73f531182f7459a677448122d9a9a1a2bc2992368e55c1ab27968e14562.webp" alt="七十年代侦探的追车戏" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#seventies-car-chase"><strong>七十年代侦探的追车戏</strong></a><br>
-<a href="https://x.com/SyntaxDiffusion/status/2129428896974340323">@SyntaxDiffusion</a> · <a href="#prompt-seventies-car-chase">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#seventies-car-chase">视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#seventies-car-chase">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#seventies-car-chase"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/8ccdf73f531182f7459a677448122d9a9a1a2bc2992368e55c1ab27968e14562.webp" alt="七十年代侦探的追车戏" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#seventies-car-chase"><strong>七十年代侦探的追车戏</strong></a><br>
+<a href="https://x.com/SyntaxDiffusion/status/2129428896974340323">@SyntaxDiffusion</a> · <a href="#prompt-seventies-car-chase">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#seventies-car-chase">视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#seventies-car-chase">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dream-parachute"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9fac0acbaa540ee1a3fdcd3ed107a466d56653e0555fa49da0dcdc71b56a094b.webp" alt="公寓里的降落伞梦" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dream-parachute"><strong>公寓里的降落伞梦</strong></a><br>
-<a href="https://x.com/ozansihay/status/2129667644642963519">@ozansihay</a> · <a href="#prompt-dream-parachute">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dream-parachute">视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dream-parachute">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dream-parachute"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9fac0acbaa540ee1a3fdcd3ed107a466d56653e0555fa49da0dcdc71b56a094b.webp" alt="公寓里的降落伞梦" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dream-parachute"><strong>公寓里的降落伞梦</strong></a><br>
+<a href="https://x.com/ozansihay/status/2129667644642963519">@ozansihay</a> · <a href="#prompt-dream-parachute">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dream-parachute">视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dream-parachute">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#alpine-ski-run"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0c7f492306c77435ae61aff9ead05478b68fa2a43f9abf1ca373ec5e7b569506.webp" alt="四张参考图生成的高山滑雪" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#alpine-ski-run"><strong>四张参考图生成的高山滑雪</strong></a><br>
-<a href="https://x.com/wquguru/status/2129784212362264751">@wquguru</a> · <a href="#prompt-alpine-ski-run">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#alpine-ski-run">视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#alpine-ski-run">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#sword-dance-at-kiyomizu"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0c8362ac539bc46c8efa1f5c5ed68d100b561839c38b0bd4c8c988771f7185f8.webp" alt="清水寺的雨中剑舞" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#sword-dance-at-kiyomizu"><strong>清水寺的雨中剑舞</strong></a><br>
-<a href="https://x.com/mi7_crypto/status/2130121079175934252">@mi7_crypto</a> · <a href="#prompt-sword-dance-at-kiyomizu">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#sword-dance-at-kiyomizu">视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#sword-dance-at-kiyomizu">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#floodlit-football"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/996365f0b64eadfc6b6c8e8851a9adbc4d7741358bcb37bab54920674a88e166.webp" alt="球场灯光下的红衣球员" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#floodlit-football"><strong>球场灯光下的红衣球员</strong></a><br>
-<a href="https://x.com/mirochill/status/2128980293163917553">@mirochill</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#floodlit-football">观看视频</a><br>
-<sub>Black Falcon · 7s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#floodlit-football">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pelican-on-a-bmx"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/1961763e40064d326057bab3713a74cf2a3e51aa4370625a5640d51ef2b2d527.webp" alt="海边骑小轮车的鹈鹕" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pelican-on-a-bmx"><strong>海边骑小轮车的鹈鹕</strong></a><br>
-<a href="https://x.com/EianLu/status/2129176458203365841">@EianLu</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pelican-on-a-bmx">观看视频</a><br>
-<sub>Black Falcon · 20s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pelican-on-a-bmx">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#alpine-ski-run"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0c7f492306c77435ae61aff9ead05478b68fa2a43f9abf1ca373ec5e7b569506.webp" alt="四张参考图生成的高山滑雪" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#alpine-ski-run"><strong>四张参考图生成的高山滑雪</strong></a><br>
+<a href="https://x.com/wquguru/status/2129784212362264751">@wquguru</a> · <a href="#prompt-alpine-ski-run">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#alpine-ski-run">视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#alpine-ski-run">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#red-robed-duelist"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/dfa3b2661396680938ff7f46e5d2d99928530c51719a86ec3f07f2c3403d606f.webp" alt="山间庭院里的红衣剑客" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#red-robed-duelist"><strong>山间庭院里的红衣剑客</strong></a><br>
-<a href="https://x.com/Lonely__MH/status/2129183100953670087">@Lonely__MH</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#red-robed-duelist">观看视频</a><br>
-<sub>Black Falcon · 22s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#red-robed-duelist">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#sword-dance-at-kiyomizu"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0c8362ac539bc46c8efa1f5c5ed68d100b561839c38b0bd4c8c988771f7185f8.webp" alt="清水寺的雨中剑舞" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#sword-dance-at-kiyomizu"><strong>清水寺的雨中剑舞</strong></a><br>
+<a href="https://x.com/mi7_crypto/status/2130121079175934252">@mi7_crypto</a> · <a href="#prompt-sword-dance-at-kiyomizu">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#sword-dance-at-kiyomizu">视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#sword-dance-at-kiyomizu">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rain-in-bamboo"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ca4bdf00df55d861018df1b77eb48a8abf81b1a270c2ed1212190d7f22eff417.webp" alt="雨夜竹林交锋" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rain-in-bamboo"><strong>雨夜竹林交锋</strong></a><br>
-<a href="https://x.com/FiniYang/status/2129477971551424853">@FiniYang</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rain-in-bamboo">观看视频</a><br>
-<sub>Black Falcon · 25s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rain-in-bamboo">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#floodlit-football"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/996365f0b64eadfc6b6c8e8851a9adbc4d7741358bcb37bab54920674a88e166.webp" alt="球场灯光下的红衣球员" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#floodlit-football"><strong>球场灯光下的红衣球员</strong></a><br>
+<a href="https://x.com/mirochill/status/2128980293163917553">@mirochill</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#floodlit-football">观看视频</a><br>
+<sub>Black Falcon · 7s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#floodlit-football">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rooftop-helipad"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/c63119037bbb40a836690d92b12443e386e2601f5b8cc2a73012afed54a202dc.webp" alt="楼顶停机坪的急转镜头" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rooftop-helipad"><strong>楼顶停机坪的急转镜头</strong></a><br>
-<a href="https://x.com/MasonMosen/status/2129533428567838963">@MasonMosen</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rooftop-helipad">观看视频</a><br>
-<sub>Black Falcon · 10s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rooftop-helipad">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crown-on-display"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9c4f262ca9a828a7e36270a90ec288335b1399e564fc2413fbd21e6fd950a569.webp" alt="展台上的王冠" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crown-on-display"><strong>展台上的王冠</strong></a><br>
-<a href="https://x.com/BabykillerStud1/status/2129478673229287510">@BabykillerStud1</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crown-on-display">观看视频</a><br>
-<sub>Black Falcon · 44s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crown-on-display">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tempest-duel"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2a0f22909273d2eebd76cee5fc49fb2df85181a86e45f984004d4797eb363535.webp" alt="古堡废墟中的对决" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tempest-duel"><strong>古堡废墟中的对决</strong></a><br>
-<a href="https://x.com/kicknost/status/2129484491748262135">@kicknost</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tempest-duel">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tempest-duel">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tunnel-police-chase"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e419d6e502c5e97de5679a34f643421988cfa8717c53d02d9df69407dcf8a8d2.webp" alt="隧道里的警灯" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tunnel-police-chase"><strong>隧道里的警灯</strong></a><br>
-<a href="https://x.com/AdrianPunk115/status/2129550170434191821">@AdrianPunk115</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tunnel-police-chase">观看视频</a><br>
-<sub>Black Falcon · 19s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tunnel-police-chase">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pelican-on-a-bmx"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/1961763e40064d326057bab3713a74cf2a3e51aa4370625a5640d51ef2b2d527.webp" alt="海边骑小轮车的鹈鹕" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pelican-on-a-bmx"><strong>海边骑小轮车的鹈鹕</strong></a><br>
+<a href="https://x.com/EianLu/status/2129176458203365841">@EianLu</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pelican-on-a-bmx">观看视频</a><br>
+<sub>Black Falcon · 20s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pelican-on-a-bmx">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#samurai-red-maples"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ece3eabd04e691f9d6e03bf8b5505e5edc236d18a9d3b694750fbb4882be5d12.webp" alt="红枫下的武士" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#samurai-red-maples"><strong>红枫下的武士</strong></a><br>
-<a href="https://x.com/aanggaamc/status/2129510859600982325">@aanggaamc</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#samurai-red-maples">观看视频</a><br>
-<sub>Black Falcon · 90s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#samurai-red-maples">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#red-robed-duelist"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/dfa3b2661396680938ff7f46e5d2d99928530c51719a86ec3f07f2c3403d606f.webp" alt="山间庭院里的红衣剑客" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#red-robed-duelist"><strong>山间庭院里的红衣剑客</strong></a><br>
+<a href="https://x.com/Lonely__MH/status/2129183100953670087">@Lonely__MH</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#red-robed-duelist">观看视频</a><br>
+<sub>Black Falcon · 22s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#red-robed-duelist">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crystal-bear"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e77bb3c9e7c6ff8852bc9dde328c1c6b710cc621ad1a9791df5590f618da38fb.webp" alt="冰原上的水晶熊" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crystal-bear"><strong>冰原上的水晶熊</strong></a><br>
-<a href="https://x.com/akiyoshisan/status/2129144827178782968">@akiyoshisan</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crystal-bear">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crystal-bear">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rain-in-bamboo"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ca4bdf00df55d861018df1b77eb48a8abf81b1a270c2ed1212190d7f22eff417.webp" alt="雨夜竹林交锋" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rain-in-bamboo"><strong>雨夜竹林交锋</strong></a><br>
+<a href="https://x.com/FiniYang/status/2129477971551424853">@FiniYang</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rain-in-bamboo">观看视频</a><br>
+<sub>Black Falcon · 25s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rain-in-bamboo">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#swahili-crime-trailer"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/c50352143ad608c329519ccae539c8b0f2cbd46f01f2a723903aed5ec0a2e30f.webp" alt="斯瓦希里语犯罪预告片" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#swahili-crime-trailer"><strong>斯瓦希里语犯罪预告片</strong></a><br>
-<a href="https://x.com/WolfRiccardo/status/2129227005941969070">@WolfRiccardo</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#swahili-crime-trailer">观看视频</a><br>
-<sub>Black Falcon · 46s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#swahili-crime-trailer">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#samurai-western"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/1ba07306bdf30bc64166c1ac2d8f155b548166afdf40765bd6086daa4359ffc8.webp" alt="走进西部片的武士" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#samurai-western"><strong>走进西部片的武士</strong></a><br>
-<a href="https://x.com/challenger_ND/status/2129585555403051175">@challenger_ND</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#samurai-western">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#samurai-western">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#xianxia-water-spell"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ba4f8aa7871caf0304a76dd84984f32a0d3ad1efd86933de4ceb65e1aa9b006d.webp" alt="仙侠对决中的水系术法" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#xianxia-water-spell"><strong>仙侠对决中的水系术法</strong></a><br>
-<a href="https://x.com/Soranlan/status/2129589580877934810">@Soranlan</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#xianxia-water-spell">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#xianxia-water-spell">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#hypercar-fruit-stand"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b107095d5f9d472f28b58ddabc2047983f4a382746a2ffab0ea8356eac15cabb.webp" alt="超跑冲过水果摊" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#hypercar-fruit-stand"><strong>超跑冲过水果摊</strong></a><br>
-<a href="https://x.com/niki2ai/status/2129607520415293798">@niki2ai</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#hypercar-fruit-stand">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#hypercar-fruit-stand">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rooftop-helipad"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/c63119037bbb40a836690d92b12443e386e2601f5b8cc2a73012afed54a202dc.webp" alt="楼顶停机坪的急转镜头" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rooftop-helipad"><strong>楼顶停机坪的急转镜头</strong></a><br>
+<a href="https://x.com/MasonMosen/status/2129533428567838963">@MasonMosen</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rooftop-helipad">观看视频</a><br>
+<sub>Black Falcon · 10s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rooftop-helipad">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rooftop-spider-heroes"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/89a36b3ca180d1d91314e9d3d78f537c4dbed24c81a686b38994db00264a17e5.webp" alt="日落屋顶上的两位蜘蛛英雄" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rooftop-spider-heroes"><strong>日落屋顶上的两位蜘蛛英雄</strong></a><br>
-<a href="https://x.com/Lars_pragmata/status/2129659309068095931">@Lars_pragmata</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rooftop-spider-heroes">观看视频</a><br>
-<sub>Black Falcon · 20s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rooftop-spider-heroes">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crown-on-display"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9c4f262ca9a828a7e36270a90ec288335b1399e564fc2413fbd21e6fd950a569.webp" alt="展台上的王冠" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crown-on-display"><strong>展台上的王冠</strong></a><br>
+<a href="https://x.com/BabykillerStud1/status/2129478673229287510">@BabykillerStud1</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crown-on-display">观看视频</a><br>
+<sub>Black Falcon · 44s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crown-on-display">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#desert-rescue"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5a8c5b193ad1f24c7a6015ce00dac5119772562ca4b61d3d0da042172e83a4a3.webp" alt="沙漠加油站的营救" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#desert-rescue"><strong>沙漠加油站的营救</strong></a><br>
-<a href="https://x.com/ozansihay/status/2129679508509011993">@ozansihay</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#desert-rescue">观看视频</a><br>
-<sub>HappyWan · 41s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#desert-rescue">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tempest-duel"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2a0f22909273d2eebd76cee5fc49fb2df85181a86e45f984004d4797eb363535.webp" alt="古堡废墟中的对决" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tempest-duel"><strong>古堡废墟中的对决</strong></a><br>
+<a href="https://x.com/kicknost/status/2129484491748262135">@kicknost</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tempest-duel">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tempest-duel">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rio-greatsword"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cff4db4947f58f620b2746ca54896984da40b821911ae8fd622a797921d85cf4.webp" alt="莉央挥动巨剑" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rio-greatsword"><strong>莉央挥动巨剑</strong></a><br>
-<a href="https://x.com/eijo_AIart/status/2129711925944824195">@eijo_AIart</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rio-greatsword">观看视频</a><br>
-<sub>Black Falcon · 40s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rio-greatsword">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#gion-sword-duel"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/99a80655a8762a641dad0b52832328d9cac2c55b91bc9328506a1e54c6e423c2.webp" alt="雨后巷弄的剑斗" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#gion-sword-duel"><strong>雨后巷弄的剑斗</strong></a><br>
-<a href="https://x.com/noriyang_crypt/status/2129721282333987309">@noriyang_crypt</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#gion-sword-duel">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#gion-sword-duel">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#book-of-eli"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/910d99c0dbb6554e3f817ee045923c9bf6aa938dfe9392d6243aa2aad23f9ae1.webp" alt="废墟中的《艾利之书》" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#book-of-eli"><strong>废墟中的《艾利之书》</strong></a><br>
-<a href="https://x.com/neuralshockwave/status/2129747056055259424">@neuralshockwave</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#book-of-eli">观看视频</a><br>
-<sub>Black Falcon · 84s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#book-of-eli">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#kitchen-fight"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2c8051dd9a516354da980818feb68d94e88212f5b05776498e89f90a112db7ba.webp" alt="后厨追逐战" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#kitchen-fight"><strong>后厨追逐战</strong></a><br>
-<a href="https://x.com/stevezhen98/status/2129776357341282713">@stevezhen98</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#kitchen-fight">观看视频</a><br>
-<sub>Black Falcon · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#kitchen-fight">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tunnel-police-chase"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e419d6e502c5e97de5679a34f643421988cfa8717c53d02d9df69407dcf8a8d2.webp" alt="隧道里的警灯" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tunnel-police-chase"><strong>隧道里的警灯</strong></a><br>
+<a href="https://x.com/AdrianPunk115/status/2129550170434191821">@AdrianPunk115</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tunnel-police-chase">观看视频</a><br>
+<sub>Black Falcon · 19s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tunnel-police-chase">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#bamboo-grove"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/8d90a8fa1c64d78d4f868359d3242ce71fc6723a311d6424820fb209a1e1ffe5.webp" alt="竹林之上" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#bamboo-grove"><strong>竹林之上</strong></a><br>
-<a href="https://x.com/berryxia/status/2129599885553139748">@berryxia</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#bamboo-grove">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#bamboo-grove">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#samurai-red-maples"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ece3eabd04e691f9d6e03bf8b5505e5edc236d18a9d3b694750fbb4882be5d12.webp" alt="红枫下的武士" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#samurai-red-maples"><strong>红枫下的武士</strong></a><br>
+<a href="https://x.com/aanggaamc/status/2129510859600982325">@aanggaamc</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#samurai-red-maples">观看视频</a><br>
+<sub>Black Falcon · 90s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#samurai-red-maples">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#jungle-clearing"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/947aca0962c4f366fc8b53cc463178722c4f07d63e43ac1d8a8aec35ba0ee037.webp" alt="丛林空地" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#jungle-clearing"><strong>丛林空地</strong></a><br>
-<a href="https://x.com/MaAyyoub/status/2129398013223428562">@MaAyyoub</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#jungle-clearing">观看视频</a><br>
-<sub>Black Falcon · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#jungle-clearing">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crystal-bear"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e77bb3c9e7c6ff8852bc9dde328c1c6b710cc621ad1a9791df5590f618da38fb.webp" alt="冰原上的水晶熊" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crystal-bear"><strong>冰原上的水晶熊</strong></a><br>
+<a href="https://x.com/akiyoshisan/status/2129144827178782968">@akiyoshisan</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crystal-bear">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crystal-bear">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#kael-in-the-dust"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b739726587d8d3decf31d2ee54ee1825a19192675e56229716032c48ed402418.webp" alt="沙尘中的凯尔" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#kael-in-the-dust"><strong>沙尘中的凯尔</strong></a><br>
-<a href="https://x.com/CharaspowerAI/status/2130009043989397699">@CharaspowerAI</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#kael-in-the-dust">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#kael-in-the-dust">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crossed-blades-in-bamboo"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/63ceb48edd72ac3e95b0ecbe7b8c5e92b6e39f42396d9cb983ff729471024388.webp" alt="竹林双刀" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crossed-blades-in-bamboo"><strong>竹林双刀</strong></a><br>
-<a href="https://x.com/viktorcarterr/status/2129969342636843340">@viktorcarterr</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crossed-blades-in-bamboo">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crossed-blades-in-bamboo">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#downhill-in-tandem"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/bc3e52d7a958883716d496fb6413b74d7dfc52ca849cb339f66a2f4dddb976c0.webp" alt="双人速降" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#downhill-in-tandem"><strong>双人速降</strong></a><br>
-<a href="https://x.com/Bianca_AIart_mu/status/2130098784566735110">@Bianca_AIart_mu</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#downhill-in-tandem">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#downhill-in-tandem">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#blades-by-the-farmhouse"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2556827a59b3027f1e613eb9a0995a1d3ae7d26348160b56ca74403ee8789ab2.webp" alt="农舍旁的刀锋" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#blades-by-the-farmhouse"><strong>农舍旁的刀锋</strong></a><br>
-<a href="https://x.com/jerrod_lew/status/2130014852651610225">@jerrod_lew</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#blades-by-the-farmhouse">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#blades-by-the-farmhouse">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#swahili-crime-trailer"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/c50352143ad608c329519ccae539c8b0f2cbd46f01f2a723903aed5ec0a2e30f.webp" alt="斯瓦希里语犯罪预告片" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#swahili-crime-trailer"><strong>斯瓦希里语犯罪预告片</strong></a><br>
+<a href="https://x.com/WolfRiccardo/status/2129227005941969070">@WolfRiccardo</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#swahili-crime-trailer">观看视频</a><br>
+<sub>Black Falcon · 46s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#swahili-crime-trailer">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-snow-courtyard-duel"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b282aad9981ed3ad2e8397ffb72ba27089f8569e77795119ce2590878d529f52.webp" alt="雪院决斗" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-snow-courtyard-duel"><strong>雪院决斗</strong></a><br>
-<a href="https://x.com/aripratama293/status/2130091083812237582">@aripratama293</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-snow-courtyard-duel">观看视频</a><br>
-<sub>HappyWan · 40s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-snow-courtyard-duel">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#samurai-western"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/1ba07306bdf30bc64166c1ac2d8f155b548166afdf40765bd6086daa4359ffc8.webp" alt="走进西部片的武士" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#samurai-western"><strong>走进西部片的武士</strong></a><br>
+<a href="https://x.com/challenger_ND/status/2129585555403051175">@challenger_ND</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#samurai-western">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#samurai-western">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#fire-at-the-frozen-front"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a46e9f33174313f67c8f6e7fb8ea850412bc8d53f5e803cf668a93304768dffa.webp" alt="冰原上的火阵" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#fire-at-the-frozen-front"><strong>冰原上的火阵</strong></a><br>
-<a href="https://x.com/musitsune/status/2130115142407066064">@musitsune</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#fire-at-the-frozen-front">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#fire-at-the-frozen-front">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#xianxia-water-spell"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ba4f8aa7871caf0304a76dd84984f32a0d3ad1efd86933de4ceb65e1aa9b006d.webp" alt="仙侠对决中的水系术法" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#xianxia-water-spell"><strong>仙侠对决中的水系术法</strong></a><br>
+<a href="https://x.com/Soranlan/status/2129589580877934810">@Soranlan</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#xianxia-water-spell">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#xianxia-water-spell">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mayhem-at-reception"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ef46426b92c3f10a3f5e1a02fece583f83763e08eb03851c2e346379f2c57803.webp" alt="酒店前台大混乱" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mayhem-at-reception"><strong>酒店前台大混乱</strong></a><br>
-<a href="https://x.com/Ankit_patel211/status/2130120877731971083">@Ankit_patel211</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mayhem-at-reception">观看视频</a><br>
-<sub>HappyWan · 35s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mayhem-at-reception">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#hypercar-fruit-stand"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b107095d5f9d472f28b58ddabc2047983f4a382746a2ffab0ea8356eac15cabb.webp" alt="超跑冲过水果摊" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#hypercar-fruit-stand"><strong>超跑冲过水果摊</strong></a><br>
+<a href="https://x.com/niki2ai/status/2129607520415293798">@niki2ai</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#hypercar-fruit-stand">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#hypercar-fruit-stand">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rooftop-spider-heroes"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/89a36b3ca180d1d91314e9d3d78f537c4dbed24c81a686b38994db00264a17e5.webp" alt="日落屋顶上的两位蜘蛛英雄" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rooftop-spider-heroes"><strong>日落屋顶上的两位蜘蛛英雄</strong></a><br>
+<a href="https://x.com/Lars_pragmata/status/2129659309068095931">@Lars_pragmata</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rooftop-spider-heroes">观看视频</a><br>
+<sub>Black Falcon · 20s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rooftop-spider-heroes">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#desert-rescue"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5a8c5b193ad1f24c7a6015ce00dac5119772562ca4b61d3d0da042172e83a4a3.webp" alt="沙漠加油站的营救" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#desert-rescue"><strong>沙漠加油站的营救</strong></a><br>
+<a href="https://x.com/ozansihay/status/2129679508509011993">@ozansihay</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#desert-rescue">观看视频</a><br>
+<sub>HappyWan · 41s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#desert-rescue">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rio-greatsword"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cff4db4947f58f620b2746ca54896984da40b821911ae8fd622a797921d85cf4.webp" alt="莉央挥动巨剑" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rio-greatsword"><strong>莉央挥动巨剑</strong></a><br>
+<a href="https://x.com/eijo_AIart/status/2129711925944824195">@eijo_AIart</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rio-greatsword">观看视频</a><br>
+<sub>Black Falcon · 40s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rio-greatsword">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#gion-sword-duel"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/99a80655a8762a641dad0b52832328d9cac2c55b91bc9328506a1e54c6e423c2.webp" alt="雨后巷弄的剑斗" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#gion-sword-duel"><strong>雨后巷弄的剑斗</strong></a><br>
+<a href="https://x.com/noriyang_crypt/status/2129721282333987309">@noriyang_crypt</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#gion-sword-duel">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#gion-sword-duel">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#book-of-eli"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/910d99c0dbb6554e3f817ee045923c9bf6aa938dfe9392d6243aa2aad23f9ae1.webp" alt="废墟中的《艾利之书》" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#book-of-eli"><strong>废墟中的《艾利之书》</strong></a><br>
+<a href="https://x.com/neuralshockwave/status/2129747056055259424">@neuralshockwave</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#book-of-eli">观看视频</a><br>
+<sub>Black Falcon · 84s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#book-of-eli">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#kitchen-fight"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2c8051dd9a516354da980818feb68d94e88212f5b05776498e89f90a112db7ba.webp" alt="后厨追逐战" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#kitchen-fight"><strong>后厨追逐战</strong></a><br>
+<a href="https://x.com/stevezhen98/status/2129776357341282713">@stevezhen98</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#kitchen-fight">观看视频</a><br>
+<sub>Black Falcon · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#kitchen-fight">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#bamboo-grove"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/8d90a8fa1c64d78d4f868359d3242ce71fc6723a311d6424820fb209a1e1ffe5.webp" alt="竹林之上" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#bamboo-grove"><strong>竹林之上</strong></a><br>
+<a href="https://x.com/berryxia/status/2129599885553139748">@berryxia</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#bamboo-grove">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#bamboo-grove">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#jungle-clearing"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/947aca0962c4f366fc8b53cc463178722c4f07d63e43ac1d8a8aec35ba0ee037.webp" alt="丛林空地" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#jungle-clearing"><strong>丛林空地</strong></a><br>
+<a href="https://x.com/MaAyyoub/status/2129398013223428562">@MaAyyoub</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#jungle-clearing">观看视频</a><br>
+<sub>Black Falcon · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#jungle-clearing">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#kael-in-the-dust"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b739726587d8d3decf31d2ee54ee1825a19192675e56229716032c48ed402418.webp" alt="沙尘中的凯尔" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#kael-in-the-dust"><strong>沙尘中的凯尔</strong></a><br>
+<a href="https://x.com/CharaspowerAI/status/2130009043989397699">@CharaspowerAI</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#kael-in-the-dust">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#kael-in-the-dust">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crossed-blades-in-bamboo"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/63ceb48edd72ac3e95b0ecbe7b8c5e92b6e39f42396d9cb983ff729471024388.webp" alt="竹林双刀" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crossed-blades-in-bamboo"><strong>竹林双刀</strong></a><br>
+<a href="https://x.com/viktorcarterr/status/2129969342636843340">@viktorcarterr</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crossed-blades-in-bamboo">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crossed-blades-in-bamboo">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#downhill-in-tandem"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/bc3e52d7a958883716d496fb6413b74d7dfc52ca849cb339f66a2f4dddb976c0.webp" alt="双人速降" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#downhill-in-tandem"><strong>双人速降</strong></a><br>
+<a href="https://x.com/Bianca_AIart_mu/status/2130098784566735110">@Bianca_AIart_mu</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#downhill-in-tandem">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#downhill-in-tandem">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#blades-by-the-farmhouse"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2556827a59b3027f1e613eb9a0995a1d3ae7d26348160b56ca74403ee8789ab2.webp" alt="农舍旁的刀锋" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#blades-by-the-farmhouse"><strong>农舍旁的刀锋</strong></a><br>
+<a href="https://x.com/jerrod_lew/status/2130014852651610225">@jerrod_lew</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#blades-by-the-farmhouse">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#blades-by-the-farmhouse">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-snow-courtyard-duel"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b282aad9981ed3ad2e8397ffb72ba27089f8569e77795119ce2590878d529f52.webp" alt="雪院决斗" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-snow-courtyard-duel"><strong>雪院决斗</strong></a><br>
+<a href="https://x.com/aripratama293/status/2130091083812237582">@aripratama293</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-snow-courtyard-duel">观看视频</a><br>
+<sub>HappyWan · 40s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-snow-courtyard-duel">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#fire-at-the-frozen-front"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a46e9f33174313f67c8f6e7fb8ea850412bc8d53f5e803cf668a93304768dffa.webp" alt="冰原上的火阵" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#fire-at-the-frozen-front"><strong>冰原上的火阵</strong></a><br>
+<a href="https://x.com/musitsune/status/2130115142407066064">@musitsune</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#fire-at-the-frozen-front">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#fire-at-the-frozen-front">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mayhem-at-reception"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ef46426b92c3f10a3f5e1a02fece583f83763e08eb03851c2e346379f2c57803.webp" alt="酒店前台大混乱" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mayhem-at-reception"><strong>酒店前台大混乱</strong></a><br>
+<a href="https://x.com/Ankit_patel211/status/2130120877731971083">@Ankit_patel211</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mayhem-at-reception">观看视频</a><br>
+<sub>HappyWan · 35s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mayhem-at-reception">官网画廊</a></sub>
 </td>
 </tr>
 </table>
@@ -1308,170 +1308,170 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#wave-over-the-skyline"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e02a59cb1069558031bef7236179fecf9719ba862d42054cd509e33999452c45.webp" alt="越过城市天际线的巨浪" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#wave-over-the-skyline"><strong>越过城市天际线的巨浪</strong></a><br>
-<a href="https://x.com/adilinthewild/status/2129371182948569104">@adilinthewild</a> · <a href="#prompt-wave-over-the-skyline">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#wave-over-the-skyline">视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#wave-over-the-skyline">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#wave-over-the-skyline"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e02a59cb1069558031bef7236179fecf9719ba862d42054cd509e33999452c45.webp" alt="越过城市天际线的巨浪" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#wave-over-the-skyline"><strong>越过城市天际线的巨浪</strong></a><br>
+<a href="https://x.com/adilinthewild/status/2129371182948569104">@adilinthewild</a> · <a href="#prompt-wave-over-the-skyline">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#wave-over-the-skyline">视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#wave-over-the-skyline">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#last-storm"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cc90ce6dfe75000e3a357518fea2a83df40db7bc1bcabbcc510cf4311689162b.webp" alt="纽约上空的最后一场风暴" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#last-storm"><strong>纽约上空的最后一场风暴</strong></a><br>
-<a href="https://x.com/Stellakjbk/status/2129566862677872762">@Stellakjbk</a> · <a href="#prompt-last-storm">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#last-storm">视频</a><br>
-<sub>Black Falcon · 36s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#last-storm">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#last-storm"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cc90ce6dfe75000e3a357518fea2a83df40db7bc1bcabbcc510cf4311689162b.webp" alt="纽约上空的最后一场风暴" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#last-storm"><strong>纽约上空的最后一场风暴</strong></a><br>
+<a href="https://x.com/Stellakjbk/status/2129566862677872762">@Stellakjbk</a> · <a href="#prompt-last-storm">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#last-storm">视频</a><br>
+<sub>Black Falcon · 36s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#last-storm">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#upright-lake"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/03cf4fba82446fa8790047470363819dae107d8043db83ea68cf0493866dc6e5.webp" alt="竖起来的湖泊" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#upright-lake"><strong>竖起来的湖泊</strong></a><br>
-<a href="https://x.com/axultan/status/2129703982604185998">@axultan</a> · <a href="#prompt-upright-lake">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#upright-lake">视频</a><br>
-<sub>Black Falcon · 36s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#upright-lake">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#falcon-market-dive"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e3473edf34dfbbf3747e51c6e685649c06858e3774f9c7f2e4146092211acb57.webp" alt="游隼俯冲穿过集市" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#falcon-market-dive"><strong>游隼俯冲穿过集市</strong></a><br>
-<a href="https://x.com/AITutorZone/status/2129585019492638957">@AITutorZone</a> · <a href="#prompt-falcon-market-dive">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#falcon-market-dive">视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#falcon-market-dive">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#beatbox-in-the-spray"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/eaacd146d90b95f3f4895c2293cf7bea3a002e8bf484810484a522427c8f9f90.webp" alt="水花里的节拍" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#beatbox-in-the-spray"><strong>水花里的节拍</strong></a><br>
-<a href="https://x.com/minmin_4410/status/2130105660063060086">@minmin_4410</a> · <a href="#prompt-beatbox-in-the-spray">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#beatbox-in-the-spray">视频</a><br>
-<sub>HappyWan · 31s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#beatbox-in-the-spray">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#workers-on-the-clock"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e88e5aa0b37d45e985265f28bd8a4c30ddf71a9d2d6107bfc02ceab3c73ba2a0.webp" alt="钟面上的微型工人" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#workers-on-the-clock"><strong>钟面上的微型工人</strong></a><br>
-<a href="https://x.com/chetaslua/status/2129297980960436440">@chetaslua</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#workers-on-the-clock">观看视频</a><br>
-<sub>Black Falcon · 44s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#workers-on-the-clock">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#upright-lake"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/03cf4fba82446fa8790047470363819dae107d8043db83ea68cf0493866dc6e5.webp" alt="竖起来的湖泊" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#upright-lake"><strong>竖起来的湖泊</strong></a><br>
+<a href="https://x.com/axultan/status/2129703982604185998">@axultan</a> · <a href="#prompt-upright-lake">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#upright-lake">视频</a><br>
+<sub>Black Falcon · 36s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#upright-lake">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crimson-mannequins"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a62fdf16511d44bede8e2c332824015945b99ee44473493f65d353218e6488c0.webp" alt="红色人偶之间" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crimson-mannequins"><strong>红色人偶之间</strong></a><br>
-<a href="https://x.com/mirochill/status/2128980293163917553">@mirochill</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crimson-mannequins">观看视频</a><br>
-<sub>Black Falcon · 5s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crimson-mannequins">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#falcon-market-dive"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e3473edf34dfbbf3747e51c6e685649c06858e3774f9c7f2e4146092211acb57.webp" alt="游隼俯冲穿过集市" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#falcon-market-dive"><strong>游隼俯冲穿过集市</strong></a><br>
+<a href="https://x.com/AITutorZone/status/2129585019492638957">@AITutorZone</a> · <a href="#prompt-falcon-market-dive">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#falcon-market-dive">视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#falcon-market-dive">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#moving-through-a-room"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ccfb8447b32f4521bef83e60cb63bb43422df3bf2eba4f0cab35dd0f5717f26a.webp" alt="穿过洒满阳光的房间" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#moving-through-a-room"><strong>穿过洒满阳光的房间</strong></a><br>
-<a href="https://x.com/calsaistudio/status/2129437097282994402">@calsaistudio</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#moving-through-a-room">观看视频</a><br>
-<sub>Black Falcon · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#moving-through-a-room">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#beatbox-in-the-spray"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/eaacd146d90b95f3f4895c2293cf7bea3a002e8bf484810484a522427c8f9f90.webp" alt="水花里的节拍" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#beatbox-in-the-spray"><strong>水花里的节拍</strong></a><br>
+<a href="https://x.com/minmin_4410/status/2130105660063060086">@minmin_4410</a> · <a href="#prompt-beatbox-in-the-spray">原词</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#beatbox-in-the-spray">视频</a><br>
+<sub>HappyWan · 31s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#beatbox-in-the-spray">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#revolving-door"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/6fabf802e4f7e5439c7ca1ad17dc660ad7d09eb669a2e2fffbfe5ab0f041bc8b.webp" alt="穿过旋转门" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#revolving-door"><strong>穿过旋转门</strong></a><br>
-<a href="https://x.com/nanyuan0412/status/2129553779867664819">@nanyuan0412</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#revolving-door">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#revolving-door">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#motion-blockout"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a3be5396ee87a96fa73a8663077dfb382815ba8b1405c9dff40b84fbd95b2a21.webp" alt="从动作捕捉到成片" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#motion-blockout"><strong>从动作捕捉到成片</strong></a><br>
-<a href="https://x.com/8bit_e/status/2129463024528367960">@8bit_e</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#motion-blockout">观看视频</a><br>
-<sub>Black Falcon · 17s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#motion-blockout">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#night-city-loop"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0d7057e8ab6685d91c51656486bad5cfda1ac7bf36e3621d6f2824ec2a0599ea.webp" alt="跟着光点穿过夜城" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#night-city-loop"><strong>跟着光点穿过夜城</strong></a><br>
-<a href="https://x.com/su_nagomi/status/2129503690688213502">@su_nagomi</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#night-city-loop">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#night-city-loop">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#scarlet-fabric"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2af4c1496a8bc1000b075b60c81d328a21dec3e5f5f3f3f71d53b26044f6b128.webp" alt="红布铺成的秀场" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#scarlet-fabric"><strong>红布铺成的秀场</strong></a><br>
-<a href="https://x.com/yyyole/status/2129207499765289399">@yyyole</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#scarlet-fabric">观看视频</a><br>
-<sub>Black Falcon · 15s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#scarlet-fabric">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#workers-on-the-clock"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e88e5aa0b37d45e985265f28bd8a4c30ddf71a9d2d6107bfc02ceab3c73ba2a0.webp" alt="钟面上的微型工人" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#workers-on-the-clock"><strong>钟面上的微型工人</strong></a><br>
+<a href="https://x.com/chetaslua/status/2129297980960436440">@chetaslua</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#workers-on-the-clock">观看视频</a><br>
+<sub>Black Falcon · 44s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#workers-on-the-clock">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#moonlit-shrine"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b237454e9bc36ee6f37e4c7cc7a0c91fafe7288be3507dad21519f2b6eb6c482.webp" alt="月下神社的怨灵" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#moonlit-shrine"><strong>月下神社的怨灵</strong></a><br>
-<a href="https://x.com/0xkuuu/status/2129340044226036219">@0xkuuu</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#moonlit-shrine">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#moonlit-shrine">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crimson-mannequins"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a62fdf16511d44bede8e2c332824015945b99ee44473493f65d353218e6488c0.webp" alt="红色人偶之间" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crimson-mannequins"><strong>红色人偶之间</strong></a><br>
+<a href="https://x.com/mirochill/status/2128980293163917553">@mirochill</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crimson-mannequins">观看视频</a><br>
+<sub>Black Falcon · 5s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crimson-mannequins">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#aurora-pines"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/24227c4f91c300d1dbb88dd53efe7d9e30423834fea6affd81d89f9d94a5ae0a.webp" alt="从雪松林到极光" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#aurora-pines"><strong>从雪松林到极光</strong></a><br>
-<a href="https://x.com/NoOneIsHere2603/status/2129539330108510236">@NoOneIsHere2603</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#aurora-pines">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#aurora-pines">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#moving-through-a-room"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ccfb8447b32f4521bef83e60cb63bb43422df3bf2eba4f0cab35dd0f5717f26a.webp" alt="穿过洒满阳光的房间" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#moving-through-a-room"><strong>穿过洒满阳光的房间</strong></a><br>
+<a href="https://x.com/calsaistudio/status/2129437097282994402">@calsaistudio</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#moving-through-a-room">观看视频</a><br>
+<sub>Black Falcon · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#moving-through-a-room">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ten-worlds"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/d0a4a81bf329fc75df3e636771be002cb24b200241d6784aa584057e592a8fab.webp" alt="一只镜头穿过十个世界" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ten-worlds"><strong>一只镜头穿过十个世界</strong></a><br>
-<a href="https://x.com/lanshu/status/2129585301282750468">@lanshu</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ten-worlds">观看视频</a><br>
-<sub>Black Falcon · 40s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ten-worlds">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#underwater-sauna"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/10cb9a0cda2fd4d0a391c17edeb8682c10284be5b230d717572b5baf74d6bfd0.webp" alt="水下桑拿房" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#underwater-sauna"><strong>水下桑拿房</strong></a><br>
-<a href="https://x.com/adilinthewild/status/2129704339107447293">@adilinthewild</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#underwater-sauna">观看视频</a><br>
-<sub>Black Falcon · 35s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#underwater-sauna">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#moving-kana"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/4c8411cb58350828703bee23f84d4209d174c494137fdfdacd8c4424f6d99450.webp" alt="随声音运动的日文字符" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#moving-kana"><strong>随声音运动的日文字符</strong></a><br>
-<a href="https://x.com/su_nagomi/status/2129725042489725012">@su_nagomi</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#moving-kana">观看视频</a><br>
-<sub>Black Falcon · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#moving-kana">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#graphic-wardrobe"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e8094bfc512e0670724024c1c418ec8043a763ca95086e041651177fcd4f380f.webp" alt="跟着图形节拍变装" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#graphic-wardrobe"><strong>跟着图形节拍变装</strong></a><br>
-<a href="https://x.com/shitunote/status/2129777625971433940">@shitunote</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#graphic-wardrobe">观看视频</a><br>
-<sub>Black Falcon · 5s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#graphic-wardrobe">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#revolving-door"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/6fabf802e4f7e5439c7ca1ad17dc660ad7d09eb669a2e2fffbfe5ab0f041bc8b.webp" alt="穿过旋转门" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#revolving-door"><strong>穿过旋转门</strong></a><br>
+<a href="https://x.com/nanyuan0412/status/2129553779867664819">@nanyuan0412</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#revolving-door">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#revolving-door">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#folding-city-street"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/d3aa2fa3fe73be3a89a902f7af9a475670e8fda9c6601dc5d9f0544ea0cb6899.webp" alt="向上折叠的街道" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#folding-city-street"><strong>向上折叠的街道</strong></a><br>
-<a href="https://x.com/MasonMosen/status/2129526772152819780">@MasonMosen</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#folding-city-street">观看视频</a><br>
-<sub>Black Falcon · 10s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#folding-city-street">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#motion-blockout"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a3be5396ee87a96fa73a8663077dfb382815ba8b1405c9dff40b84fbd95b2a21.webp" alt="从动作捕捉到成片" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#motion-blockout"><strong>从动作捕捉到成片</strong></a><br>
+<a href="https://x.com/8bit_e/status/2129463024528367960">@8bit_e</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#motion-blockout">观看视频</a><br>
+<sub>Black Falcon · 17s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#motion-blockout">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#inside-the-star-factory"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/99bb4900f84d832d4c4765585fa3c36d842f9e36d9e5a2f95682cbe7d945883b.webp" alt="走进星星工厂" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#inside-the-star-factory"><strong>走进星星工厂</strong></a><br>
-<a href="https://x.com/sunra_ai/status/2129886136294060328">@sunra_ai</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#inside-the-star-factory">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#inside-the-star-factory">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#night-city-loop"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0d7057e8ab6685d91c51656486bad5cfda1ac7bf36e3621d6f2824ec2a0599ea.webp" alt="跟着光点穿过夜城" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#night-city-loop"><strong>跟着光点穿过夜城</strong></a><br>
+<a href="https://x.com/su_nagomi/status/2129503690688213502">@su_nagomi</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#night-city-loop">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#night-city-loop">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#an-ice-age-in-traffic"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0d83a98f4df682da63b22765b93f6e8e85432d945f56cf2fdeba147593a473ab.webp" alt="街上的冰河时代" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#an-ice-age-in-traffic"><strong>街上的冰河时代</strong></a><br>
-<a href="https://x.com/sunra_ai/status/2129882359571030401">@sunra_ai</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#an-ice-age-in-traffic">观看视频</a><br>
-<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#an-ice-age-in-traffic">官网画廊</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-glass-sphere"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/467dcea81dc5b27695af9426cb3dbdc6d9926a94268b18f41f2b1a556e2ba62e.webp" alt="冰面上的玻璃球" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-glass-sphere"><strong>冰面上的玻璃球</strong></a><br>
-<a href="https://x.com/TeserDawn/status/2130030277397557273">@TeserDawn</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-glass-sphere">观看视频</a><br>
-<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-glass-sphere">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cello-in-the-rising-rain"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/28b3ae20e2de60141d90eb1ecdbc7e147bb5e135f6fbd36c8c3a420da7aebfcf.webp" alt="大提琴与逆行的雨" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cello-in-the-rising-rain"><strong>大提琴与逆行的雨</strong></a><br>
-<a href="https://x.com/WolfRiccardo/status/2130075399732310283">@WolfRiccardo</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cello-in-the-rising-rain">观看视频</a><br>
-<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cello-in-the-rising-rain">官网画廊</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#beneath-the-big-top"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/bb5266d52a50be434ccff94a7deac071b8b9dafbb03d652978c98505578ec95d.webp" alt="马戏棚顶之下" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#beneath-the-big-top"><strong>马戏棚顶之下</strong></a><br>
-<a href="https://x.com/MO_IAI/status/2130116245668393226">@MO_IAI</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#beneath-the-big-top">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#beneath-the-big-top">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#scarlet-fabric"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2af4c1496a8bc1000b075b60c81d328a21dec3e5f5f3f3f71d53b26044f6b128.webp" alt="红布铺成的秀场" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#scarlet-fabric"><strong>红布铺成的秀场</strong></a><br>
+<a href="https://x.com/yyyole/status/2129207499765289399">@yyyole</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#scarlet-fabric">观看视频</a><br>
+<sub>Black Falcon · 15s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#scarlet-fabric">官网画廊</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#christmas-above-the-clouds"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/044c9dd8d4226a02caa439113223cd6f7ca4eb59d3a304df676e19cbecb7c1b0.webp" alt="云海上的圣诞树" width="100%" /></a><br>
-<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#christmas-above-the-clouds"><strong>云海上的圣诞树</strong></a><br>
-<a href="https://x.com/Reina_Bunny_ai/status/2130117004501864462">@Reina_Bunny_ai</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#christmas-above-the-clouds">观看视频</a><br>
-<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#christmas-above-the-clouds">官网画廊</a></sub>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#moonlit-shrine"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b237454e9bc36ee6f37e4c7cc7a0c91fafe7288be3507dad21519f2b6eb6c482.webp" alt="月下神社的怨灵" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#moonlit-shrine"><strong>月下神社的怨灵</strong></a><br>
+<a href="https://x.com/0xkuuu/status/2129340044226036219">@0xkuuu</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#moonlit-shrine">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#moonlit-shrine">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#aurora-pines"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/24227c4f91c300d1dbb88dd53efe7d9e30423834fea6affd81d89f9d94a5ae0a.webp" alt="从雪松林到极光" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#aurora-pines"><strong>从雪松林到极光</strong></a><br>
+<a href="https://x.com/NoOneIsHere2603/status/2129539330108510236">@NoOneIsHere2603</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#aurora-pines">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#aurora-pines">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ten-worlds"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/d0a4a81bf329fc75df3e636771be002cb24b200241d6784aa584057e592a8fab.webp" alt="一只镜头穿过十个世界" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ten-worlds"><strong>一只镜头穿过十个世界</strong></a><br>
+<a href="https://x.com/lanshu/status/2129585301282750468">@lanshu</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ten-worlds">观看视频</a><br>
+<sub>Black Falcon · 40s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ten-worlds">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#underwater-sauna"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/10cb9a0cda2fd4d0a391c17edeb8682c10284be5b230d717572b5baf74d6bfd0.webp" alt="水下桑拿房" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#underwater-sauna"><strong>水下桑拿房</strong></a><br>
+<a href="https://x.com/adilinthewild/status/2129704339107447293">@adilinthewild</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#underwater-sauna">观看视频</a><br>
+<sub>Black Falcon · 35s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#underwater-sauna">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#moving-kana"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/4c8411cb58350828703bee23f84d4209d174c494137fdfdacd8c4424f6d99450.webp" alt="随声音运动的日文字符" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#moving-kana"><strong>随声音运动的日文字符</strong></a><br>
+<a href="https://x.com/su_nagomi/status/2129725042489725012">@su_nagomi</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#moving-kana">观看视频</a><br>
+<sub>Black Falcon · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#moving-kana">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#graphic-wardrobe"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e8094bfc512e0670724024c1c418ec8043a763ca95086e041651177fcd4f380f.webp" alt="跟着图形节拍变装" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#graphic-wardrobe"><strong>跟着图形节拍变装</strong></a><br>
+<a href="https://x.com/shitunote/status/2129777625971433940">@shitunote</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#graphic-wardrobe">观看视频</a><br>
+<sub>Black Falcon · 5s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#graphic-wardrobe">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#folding-city-street"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/d3aa2fa3fe73be3a89a902f7af9a475670e8fda9c6601dc5d9f0544ea0cb6899.webp" alt="向上折叠的街道" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#folding-city-street"><strong>向上折叠的街道</strong></a><br>
+<a href="https://x.com/MasonMosen/status/2129526772152819780">@MasonMosen</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#folding-city-street">观看视频</a><br>
+<sub>Black Falcon · 10s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#folding-city-street">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#inside-the-star-factory"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/99bb4900f84d832d4c4765585fa3c36d842f9e36d9e5a2f95682cbe7d945883b.webp" alt="走进星星工厂" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#inside-the-star-factory"><strong>走进星星工厂</strong></a><br>
+<a href="https://x.com/sunra_ai/status/2129886136294060328">@sunra_ai</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#inside-the-star-factory">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#inside-the-star-factory">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#an-ice-age-in-traffic"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0d83a98f4df682da63b22765b93f6e8e85432d945f56cf2fdeba147593a473ab.webp" alt="街上的冰河时代" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#an-ice-age-in-traffic"><strong>街上的冰河时代</strong></a><br>
+<a href="https://x.com/sunra_ai/status/2129882359571030401">@sunra_ai</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#an-ice-age-in-traffic">观看视频</a><br>
+<sub>Black Falcon · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#an-ice-age-in-traffic">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-glass-sphere"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/467dcea81dc5b27695af9426cb3dbdc6d9926a94268b18f41f2b1a556e2ba62e.webp" alt="冰面上的玻璃球" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-glass-sphere"><strong>冰面上的玻璃球</strong></a><br>
+<a href="https://x.com/TeserDawn/status/2130030277397557273">@TeserDawn</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-glass-sphere">观看视频</a><br>
+<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-glass-sphere">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cello-in-the-rising-rain"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/28b3ae20e2de60141d90eb1ecdbc7e147bb5e135f6fbd36c8c3a420da7aebfcf.webp" alt="大提琴与逆行的雨" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cello-in-the-rising-rain"><strong>大提琴与逆行的雨</strong></a><br>
+<a href="https://x.com/WolfRiccardo/status/2130075399732310283">@WolfRiccardo</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cello-in-the-rising-rain">观看视频</a><br>
+<sub>HappyWan · 30s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cello-in-the-rising-rain">官网画廊</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#beneath-the-big-top"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/bb5266d52a50be434ccff94a7deac071b8b9dafbb03d652978c98505578ec95d.webp" alt="马戏棚顶之下" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#beneath-the-big-top"><strong>马戏棚顶之下</strong></a><br>
+<a href="https://x.com/MO_IAI/status/2130116245668393226">@MO_IAI</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#beneath-the-big-top">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#beneath-the-big-top">官网画廊</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#christmas-above-the-clouds"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/044c9dd8d4226a02caa439113223cd6f7ca4eb59d3a304df676e19cbecb7c1b0.webp" alt="云海上的圣诞树" width="100%" /></a><br>
+<a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#christmas-above-the-clouds"><strong>云海上的圣诞树</strong></a><br>
+<a href="https://x.com/Reina_Bunny_ai/status/2130117004501864462">@Reina_Bunny_ai</a> · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#christmas-above-the-clouds">观看视频</a><br>
+<sub>HappyWan · 45s · 含音轨 · <a href="https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#christmas-above-the-clouds">官网画廊</a></sub>
 </td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
@@ -3188,21 +3188,21 @@ STRICTLY EXCLUDE: no other people; no Death speaking; no jaw or skull animation 
 
 HappyWan 曾在 Higgsfield Arena 以 Black Falcon 为代号匿名测试。阿里发布的模型正式名称为 **HappyWan**，**Wan 4.0** 是社区称呼。[Higgsfield](https://x.com/higgsfield/status/2129964158141775933) · [Arena](https://higgsfield.ai/arena)
 
-**BeatAPI 单价速览（2026-12-08 核对网关价）。** 模型 ID `happywan`：480p **$0.0353/秒** · 720p **$0.0706/秒** · 1080p **$0.1412/秒**（比阿里云新加坡常规价低约 29%）。单次生成 4–45 秒同步音视频，最多支持 50 张图、10 段视频、10 段音频共 70 份参考素材（参考视频时长计入费用）。[HappyWan API](https://beatapi.io/zh/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [价格方案](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [网关实时价格](https://api.beatapi.io/v1/pricing)
+**BeatAPI 单价速览（2026-12-08 核对网关价）。** 模型 ID `happywan`：480p **$0.0353/秒** · 720p **$0.0706/秒** · 1080p **$0.1412/秒**（比阿里云新加坡常规价低约 29%）。单次生成 4–45 秒同步音视频，最多支持 50 张图、10 段视频、10 段音频共 70 份参考素材（参考视频时长计入费用）。[HappyWan API](https://beatapi.io/zh/happywan-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts) · [价格方案](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts) · [网关实时价格](https://api.beatapi.io/v1/pricing)
 
 **视频与播客：** [YouTube 实测：45 秒 1080p 价格对比（$6.35 vs $9.00）](https://www.youtube.com/watch?v=Qnx6AUbfR9Y) · [Spotify EP03（HappyWan vs. Seedance 2.5）](https://open.spotify.com/episode/2kii9XG2Zqzkv6Bv00CXoa)
 
 ## 开发者生态与集成
 
-[HappyWan API 官网](https://beatapi.io/zh/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [API 文档](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [API 客户端](https://github.com/BeatAPI/happywan-api) · [本地 MCP 服务](https://github.com/BeatAPI/happywan-mcp) · [ComfyUI 节点](https://github.com/BeatAPI/happywan-comfyui) · [n8n 节点](https://github.com/BeatAPI/n8n-nodes-happywan)
+[HappyWan API 官网](https://beatapi.io/zh/happywan-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts) · [API 文档](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts) · [API 客户端](https://github.com/BeatAPI/happywan-api) · [本地 MCP 服务](https://github.com/BeatAPI/happywan-mcp) · [ComfyUI 节点](https://github.com/BeatAPI/happywan-comfyui) · [n8n 节点](https://github.com/BeatAPI/n8n-nodes-happywan)
 
 ## HappyWan（Black Falcon）、Seedance 2.5 与 Wan 3.0 对比
 
 | 模型 | 画面与声音 | API 状态 |
 | --- | --- | --- |
-| HappyWan / Black Falcon | Arena 实片与作者测试中均可见多镜头剪辑。卡片按成片记录有无音轨。 | [HappyWan API](https://beatapi.io/zh/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) |
-| Seedance 2.5 | 从文本或参考素材生成场景和同步音频。 | [Seedance 2.5 API](https://beatapi.io/zh/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) |
-| Wan 3.0 | 从文字或视觉参考素材生成带声音的视频。 | [Wan 3.0 API](https://beatapi.io/zh/wan-3-0-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) |
+| HappyWan / Black Falcon | Arena 实片与作者测试中均可见多镜头剪辑。卡片按成片记录有无音轨。 | [HappyWan API](https://beatapi.io/zh/happywan-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts) |
+| Seedance 2.5 | 从文本或参考素材生成场景和同步音频。 | [Seedance 2.5 API](https://beatapi.io/zh/seedance-2.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts) |
+| Wan 3.0 | 从文字或视觉参考素材生成带声音的视频。 | [Wan 3.0 API](https://beatapi.io/zh/wan-3-0-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts) |
 
 ## 常见问题
 
@@ -3210,12 +3210,12 @@ HappyWan 曾在 Higgsfield Arena 以 Black Falcon 为代号匿名测试。阿里
 
 **Black Falcon 就是 Wan 4.0 吗？** Higgsfield 已确认 Black Falcon 是 HappyWan 的测试代号。阿里采用 HappyWan 作为产品名，Wan 4.0 是社区简称。 [Higgsfield](https://x.com/higgsfield/status/2129964158141775933)
 
-**BeatAPI 已开放 HappyWan API 吗？** 已开放。BeatAPI 价格目录列有模型 `happywan` 的三种分辨率。查看 [HappyWan API](https://beatapi.io/zh/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)。
+**BeatAPI 已开放 HappyWan API 吗？** 已开放。BeatAPI 价格目录列有模型 `happywan` 的三种分辨率。查看 [HappyWan API](https://beatapi.io/zh/happywan-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts)。
 
-**目前可以调用哪些替代模型？** [Seedance 2.5](https://beatapi.io/zh/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [Seedance 2.5 Flash](https://beatapi.io/zh/seedance-2.5-flash-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [MAGI-2](https://beatapi.io/zh/magi-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [Wan 3.0](https://beatapi.io/zh/wan-3-0-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)。
+**目前可以调用哪些替代模型？** [Seedance 2.5](https://beatapi.io/zh/seedance-2.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts) · [Seedance 2.5 Flash](https://beatapi.io/zh/seedance-2.5-flash-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts) · [MAGI-2](https://beatapi.io/zh/magi-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts) · [Wan 3.0](https://beatapi.io/zh/wan-3-0-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts)。
 
 ## 更多 BeatAPI 画廊
 
-**在 BeatAPI 观看** · [前往 BeatAPI 观看全部 214 段视频 →](https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [Seedance 2.5](https://beatapi.io/zh/seedance-2-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [MAGI-2](https://beatapi.io/zh/magi-2-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)
+**在 BeatAPI 观看** · [前往 BeatAPI 观看全部 214 段视频 →](https://beatapi.io/zh/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts) · [Seedance 2.5](https://beatapi.io/zh/seedance-2-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts) · [MAGI-2](https://beatapi.io/zh/magi-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts)
 
 **GitHub 开源仓库** · [Nano Banana 3](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) · [Seedance 3](https://github.com/BeatAPI/awesome-seedance-3-prompts) · [Seedance 2.5](https://github.com/BeatAPI/awesome-seedance-2-5-prompts) · [MAGI-2](https://github.com/BeatAPI/awesome-magi-2-prompts) · [FLUX 3.1](https://github.com/BeatAPI/awesome-flux-3-1-prompts) · [Wan 3.0](https://github.com/BeatAPI/awesome-wan-3-0-prompts)

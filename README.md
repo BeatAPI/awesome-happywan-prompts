@@ -1,10 +1,10 @@
-<p align="center"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts"><img src="./assets/readme-hero.webp" alt="Awesome HappyWan / Black Falcon Prompts — BeatAPI video gallery" width="100%" /></a></p>
+<p align="center"><a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts"><img src="./assets/readme-hero.webp" alt="Awesome HappyWan / Black Falcon Prompts — BeatAPI video gallery" width="100%" /></a></p>
 
 # Awesome HappyWan Prompts
 
-Source-backed **HappyWan** (formerly **Black Falcon** in Higgsfield Arena; community shorthand **Wan 4.0**) video prompts and 214 creator-verified clips, curated by [BeatAPI](https://beatapi.io?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts).
+Source-backed **HappyWan** (formerly **Black Falcon** in Higgsfield Arena; community shorthand **Wan 4.0**) video prompts and 214 creator-verified clips, curated by [BeatAPI](https://beatapi.io?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts).
 
-**[Live Prompt Gallery](https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[Use HappyWan API](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[API Docs](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)** · **[简体中文](./README.zh-CN.md)** · **[All 214 Clips & 38 Prompts](#original-prompts)** · **[RapidAPI](https://rapidapi.com/kh844257437/api/happywan-api-ai-video-generator-with-native-audio)**
+**[Live Prompt Gallery](https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts)** · **[Use HappyWan API](https://beatapi.io/happywan-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts)** · **[API Docs](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts)** · **[简体中文](./README.zh-CN.md)** · **[All 214 Clips & 38 Prompts](#original-prompts)** · **[RapidAPI](https://rapidapi.com/kh844257437/api/happywan-api-ai-video-generator-with-native-audio)**
 
 [Animation (62)](#cat-animation) · [Everyday life (58)](#cat-everyday) · [Science fiction (36)](#cat-scifi) · [Action (33)](#cat-action) · [Visual effects (25)](#cat-visual) · [Original Prompts (38)](#original-prompts)
 
@@ -15,416 +15,416 @@ Source-backed **HappyWan** (formerly **Black Falcon** in Higgsfield Arena; commu
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#graffiti-kid"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/470793b989ffd01aeeaef717cf5f5186aa456a5223ad2f1dbdb493b603bb113e.webp" alt="The graffiti kid paints a grey city" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#graffiti-kid"><strong>The graffiti kid paints a grey city</strong></a><br>
-<a href="https://x.com/hellorob/status/2129413632870216115">@hellorob</a> · <a href="#prompt-graffiti-kid">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#graffiti-kid">Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#graffiti-kid">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#graffiti-kid"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/470793b989ffd01aeeaef717cf5f5186aa456a5223ad2f1dbdb493b603bb113e.webp" alt="The graffiti kid paints a grey city" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#graffiti-kid"><strong>The graffiti kid paints a grey city</strong></a><br>
+<a href="https://x.com/hellorob/status/2129413632870216115">@hellorob</a> · <a href="#prompt-graffiti-kid">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#graffiti-kid">Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#graffiti-kid">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#classroom-idol"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5aa4b55a9e70b0a6cf159bde7503e320de2757c5022f0e19e435a52cc589ec9e.webp" alt="A classroom turns into an idol stage" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#classroom-idol"><strong>A classroom turns into an idol stage</strong></a><br>
-<a href="https://x.com/Naonekozamurai/status/2129529184385126715">@Naonekozamurai</a> · <a href="#prompt-classroom-idol">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#classroom-idol">Video</a><br>
-<sub>Black Falcon · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#classroom-idol">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#classroom-idol"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5aa4b55a9e70b0a6cf159bde7503e320de2757c5022f0e19e435a52cc589ec9e.webp" alt="A classroom turns into an idol stage" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#classroom-idol"><strong>A classroom turns into an idol stage</strong></a><br>
+<a href="https://x.com/Naonekozamurai/status/2129529184385126715">@Naonekozamurai</a> · <a href="#prompt-classroom-idol">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#classroom-idol">Video</a><br>
+<sub>Black Falcon · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#classroom-idol">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#golden-dragon-sheet"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9cdfd7645a9ccbbce1b5ab7391597d3dc118c097b1380e30d769786279fcbe96.webp" alt="A dragon above the character sheet" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#golden-dragon-sheet"><strong>A dragon above the character sheet</strong></a><br>
-<a href="https://x.com/Mayz1169/status/2129514196308246939">@Mayz1169</a> · <a href="#prompt-golden-dragon-sheet">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#golden-dragon-sheet">Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#golden-dragon-sheet">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-woollen-forecast"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/585ae063dc992abc1177c2aba28832363f10f60cfb320f0179052dd6e10eae3b.webp" alt="Forecast from a wool village" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-woollen-forecast"><strong>Forecast from a wool village</strong></a><br>
-<a href="https://x.com/ailker/status/2129702325921173649">@ailker</a> · <a href="#prompt-the-woollen-forecast">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-woollen-forecast">Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-woollen-forecast">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#midnight-flame"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/48ce964bec66bedcb05d54feb6139208c9850f2f4b0df004e7178c08b4305108.webp" alt="Midnight flame" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#midnight-flame"><strong>Midnight flame</strong></a><br>
-<a href="https://x.com/maell55/status/2130120520104284583">@maell55</a> · <a href="#prompt-midnight-flame">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#midnight-flame">Video</a><br>
-<sub>HappyWan · 10s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#midnight-flame">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pink-helicopter"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a5059ab2078cd08630c4b14ff15c6de6ce4a75a41693291bf9515a0f0d7af296.webp" alt="A pink helicopter in the jungle" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pink-helicopter"><strong>A pink helicopter in the jungle</strong></a><br>
-<a href="https://x.com/axultan/status/2129350181812568210">@axultan</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pink-helicopter">Watch Video</a><br>
-<sub>Black Falcon · 44s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pink-helicopter">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#golden-dragon-sheet"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9cdfd7645a9ccbbce1b5ab7391597d3dc118c097b1380e30d769786279fcbe96.webp" alt="A dragon above the character sheet" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#golden-dragon-sheet"><strong>A dragon above the character sheet</strong></a><br>
+<a href="https://x.com/Mayz1169/status/2129514196308246939">@Mayz1169</a> · <a href="#prompt-golden-dragon-sheet">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#golden-dragon-sheet">Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#golden-dragon-sheet">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woodland-foragers"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/f68f67b3052f052dba72892b69002fb5662c60f9afc1fd987ddeece90c8a46ee.webp" alt="Woodland friends and a red berry" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woodland-foragers"><strong>Woodland friends and a red berry</strong></a><br>
-<a href="https://x.com/ModengSir/status/2129152518433222969">@ModengSir</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woodland-foragers">Watch Video</a><br>
-<sub>Black Falcon · 55s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woodland-foragers">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-woollen-forecast"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/585ae063dc992abc1177c2aba28832363f10f60cfb320f0179052dd6e10eae3b.webp" alt="Forecast from a wool village" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-woollen-forecast"><strong>Forecast from a wool village</strong></a><br>
+<a href="https://x.com/ailker/status/2129702325921173649">@ailker</a> · <a href="#prompt-the-woollen-forecast">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-woollen-forecast">Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-woollen-forecast">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woodland-sequel"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/da62f62646e357c96f836da34c0732ef54aa75e65ca12c8744d9457c534c5429.webp" alt="Scavenger friends in the autumn woods" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woodland-sequel"><strong>Scavenger friends in the autumn woods</strong></a><br>
-<a href="https://x.com/ModengSir/status/2129387003972133071">@ModengSir</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woodland-sequel">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woodland-sequel">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#midnight-flame"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/48ce964bec66bedcb05d54feb6139208c9850f2f4b0df004e7178c08b4305108.webp" alt="Midnight flame" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#midnight-flame"><strong>Midnight flame</strong></a><br>
+<a href="https://x.com/maell55/status/2130120520104284583">@maell55</a> · <a href="#prompt-midnight-flame">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#midnight-flame">Video</a><br>
+<sub>HappyWan · 10s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#midnight-flame">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#city-energy-duel"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/faff6d4b26a7ff623fca02dee89002fb76ebc2a40379c8c8d313d5e4d588aafa.webp" alt="An energy burst over the city" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#city-energy-duel"><strong>An energy burst over the city</strong></a><br>
-<a href="https://x.com/Ayu_AI_0912/status/2129415153880011028">@Ayu_AI_0912</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#city-energy-duel">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#city-energy-duel">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#violin-forest"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/c8b3c488581a6112f7727dd0da8c6827afb4db0a13d46f534b5a7c1686d63cce.webp" alt="A violinist in a luminous forest" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#violin-forest"><strong>A violinist in a luminous forest</strong></a><br>
-<a href="https://x.com/x_nonotan/status/2129430594555891775">@x_nonotan</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#violin-forest">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#violin-forest">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ice-blue-arena"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/417cadd162ce86634d8542921bc4b6187e4cff24d72fbcac84036bc431601aa3.webp" alt="A blue-lit arena battle" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ice-blue-arena"><strong>A blue-lit arena battle</strong></a><br>
-<a href="https://x.com/aidoga_lab/status/2129490573820383258">@aidoga_lab</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ice-blue-arena">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ice-blue-arena">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#facing-a-double"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0a521465c2d04040ab07b8ea3dee2047064ad6cb6f807c20fec53c371f1213c5.webp" alt="Facing her double at sunset" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#facing-a-double"><strong>Facing her double at sunset</strong></a><br>
-<a href="https://x.com/Ayu_AI_0912/status/2129510014356435390">@Ayu_AI_0912</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#facing-a-double">Watch Video</a><br>
-<sub>Black Falcon · 43s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#facing-a-double">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pink-helicopter"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a5059ab2078cd08630c4b14ff15c6de6ce4a75a41693291bf9515a0f0d7af296.webp" alt="A pink helicopter in the jungle" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pink-helicopter"><strong>A pink helicopter in the jungle</strong></a><br>
+<a href="https://x.com/axultan/status/2129350181812568210">@axultan</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pink-helicopter">Watch Video</a><br>
+<sub>Black Falcon · 44s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pink-helicopter">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#water-and-fire"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/302cd53c3705250de8aa86a2219f4fe56fe8c3200f586951d38cf110b85647f7.webp" alt="A character study in water and fire" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#water-and-fire"><strong>A character study in water and fire</strong></a><br>
-<a href="https://x.com/yudotanaka/status/2129511414138278154">@yudotanaka</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#water-and-fire">Watch Video</a><br>
-<sub>Black Falcon · 15s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#water-and-fire">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woodland-foragers"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/f68f67b3052f052dba72892b69002fb5662c60f9afc1fd987ddeece90c8a46ee.webp" alt="Woodland friends and a red berry" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woodland-foragers"><strong>Woodland friends and a red berry</strong></a><br>
+<a href="https://x.com/ModengSir/status/2129152518433222969">@ModengSir</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woodland-foragers">Watch Video</a><br>
+<sub>Black Falcon · 55s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woodland-foragers">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#runway-dance"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e865787b368aa3d297a636c22b732d9d6b570748bb3745d7dfd918fa015c4628.webp" alt="Dancing on the airfield with two dogs" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#runway-dance"><strong>Dancing on the airfield with two dogs</strong></a><br>
-<a href="https://x.com/Nezko2026/status/2129441089035936083">@Nezko2026</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#runway-dance">Watch Video</a><br>
-<sub>Black Falcon · 21s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#runway-dance">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woodland-sequel"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/da62f62646e357c96f836da34c0732ef54aa75e65ca12c8744d9457c534c5429.webp" alt="Scavenger friends in the autumn woods" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woodland-sequel"><strong>Scavenger friends in the autumn woods</strong></a><br>
+<a href="https://x.com/ModengSir/status/2129387003972133071">@ModengSir</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woodland-sequel">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woodland-sequel">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#santa-falcon"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/45c898a0062ff2d943cab750ea327fb1ad5b2d099810792e4f2b7260c3983963.webp" alt="A falcon in a Santa hat" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#santa-falcon"><strong>A falcon in a Santa hat</strong></a><br>
-<a href="https://x.com/jAlpha_create/status/2129536176868704354">@jAlpha_create</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#santa-falcon">Watch Video</a><br>
-<sub>Black Falcon · 50s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#santa-falcon">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#three-at-the-mic"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e2905f77e96fccf9a5f88d3cc9f9c7d652153e1edbb03b3a25e8770d6c551b0d.webp" alt="Three characters at the stage microphone" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#three-at-the-mic"><strong>Three characters at the stage microphone</strong></a><br>
-<a href="https://x.com/x_nonotan/status/2129489158993223805">@x_nonotan</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#three-at-the-mic">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#three-at-the-mic">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#anime-sparring"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/fac1412fbac73d0fb41f819ec9a789ab15850cd484b990377eb60f59534bafbf.webp" alt="Anime sparring match" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#anime-sparring"><strong>Anime sparring match</strong></a><br>
-<a href="https://x.com/AutoIntelliMode/status/2129125370570170673">@AutoIntelliMode</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#anime-sparring">Watch Video</a><br>
-<sub>HappyWan · 15s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#anime-sparring">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#little-yellow-hat"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cf337bb6ec28cccb7229c33571cd97c7eccb4406d9816a5830bcf8fee2496f4c.webp" alt="The little yellow hat at sunset" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#little-yellow-hat"><strong>The little yellow hat at sunset</strong></a><br>
-<a href="https://x.com/Kashiko_AIart/status/2129152793655255093">@Kashiko_AIart</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#little-yellow-hat">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#little-yellow-hat">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#city-energy-duel"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/faff6d4b26a7ff623fca02dee89002fb76ebc2a40379c8c8d313d5e4d588aafa.webp" alt="An energy burst over the city" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#city-energy-duel"><strong>An energy burst over the city</strong></a><br>
+<a href="https://x.com/Ayu_AI_0912/status/2129415153880011028">@Ayu_AI_0912</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#city-energy-duel">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#city-energy-duel">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#coffee-mascot"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ed07db2af392952f26da61db93eba782c47c05cb4299422a5cfd29e87ceaf693.webp" alt="One sip of iced coffee" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#coffee-mascot"><strong>One sip of iced coffee</strong></a><br>
-<a href="https://x.com/bbkirstry/status/2129159496866173086">@bbkirstry</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#coffee-mascot">Watch Video</a><br>
-<sub>Black Falcon · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#coffee-mascot">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#violin-forest"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/c8b3c488581a6112f7727dd0da8c6827afb4db0a13d46f534b5a7c1686d63cce.webp" alt="A violinist in a luminous forest" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#violin-forest"><strong>A violinist in a luminous forest</strong></a><br>
+<a href="https://x.com/x_nonotan/status/2129430594555891775">@x_nonotan</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#violin-forest">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#violin-forest">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#purple-serpent"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/d9711efe15f2d3be1550ea04a4b1c28e11b8e78de8c1d5fd2eac50e545cae178.webp" alt="The serpent under a violet sky" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#purple-serpent"><strong>The serpent under a violet sky</strong></a><br>
-<a href="https://x.com/Naonekozamurai/status/2129352901651054803">@Naonekozamurai</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#purple-serpent">Watch Video</a><br>
-<sub>Black Falcon · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#purple-serpent">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ice-blue-arena"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/417cadd162ce86634d8542921bc4b6187e4cff24d72fbcac84036bc431601aa3.webp" alt="A blue-lit arena battle" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ice-blue-arena"><strong>A blue-lit arena battle</strong></a><br>
+<a href="https://x.com/aidoga_lab/status/2129490573820383258">@aidoga_lab</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ice-blue-arena">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ice-blue-arena">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crayon-relay"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cc040ee6da78a76c65968870bdb4744812265281c2844e01cb7f7f96377db377.webp" alt="Ten drawings in a character relay" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crayon-relay"><strong>Ten drawings in a character relay</strong></a><br>
-<a href="https://x.com/akiyoshisan/status/2129374863567855761">@akiyoshisan</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crayon-relay">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crayon-relay">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#green-forest-magic"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/12a15e7905d8a955dddf520ceee6e9e39ba2557580fef86c4715effeb53cc4ee.webp" alt="Green magic in the forest" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#green-forest-magic"><strong>Green magic in the forest</strong></a><br>
-<a href="https://x.com/kicknost/status/2129549226216681626">@kicknost</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#green-forest-magic">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#green-forest-magic">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#airborne-robots"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/28f944739b28575e6266388c8c5e2628aaf092947e0eef804126aefd26dc84dc.webp" alt="Robots in an aerial chase" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#airborne-robots"><strong>Robots in an aerial chase</strong></a><br>
-<a href="https://x.com/nyanmayade/status/2129697398499004555">@nyanmayade</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#airborne-robots">Watch Video</a><br>
-<sub>Black Falcon · 48s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#airborne-robots">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woven-world"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/7773b3d7d9b535b8a093ccb0017f6131cb24883ca52f85399495bd04e365d7ab.webp" alt="A landscape woven from wool" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woven-world"><strong>A landscape woven from wool</strong></a><br>
-<a href="https://x.com/ailker/status/2129197046758613120">@ailker</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woven-world">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woven-world">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#facing-a-double"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0a521465c2d04040ab07b8ea3dee2047064ad6cb6f807c20fec53c371f1213c5.webp" alt="Facing her double at sunset" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#facing-a-double"><strong>Facing her double at sunset</strong></a><br>
+<a href="https://x.com/Ayu_AI_0912/status/2129510014356435390">@Ayu_AI_0912</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#facing-a-double">Watch Video</a><br>
+<sub>Black Falcon · 43s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#facing-a-double">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crystal-ballroom"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9d017f4a669469060613f17ea9fc8e2449d649a4326b573f9a5131ac7ec0a3e5.webp" alt="Three characters at the crystal ball" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crystal-ballroom"><strong>Three characters at the crystal ball</strong></a><br>
-<a href="https://x.com/SORAY_AI/status/2129248519517356108">@SORAY_AI</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crystal-ballroom">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crystal-ballroom">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#water-and-fire"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/302cd53c3705250de8aa86a2219f4fe56fe8c3200f586951d38cf110b85647f7.webp" alt="A character study in water and fire" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#water-and-fire"><strong>A character study in water and fire</strong></a><br>
+<a href="https://x.com/yudotanaka/status/2129511414138278154">@yudotanaka</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#water-and-fire">Watch Video</a><br>
+<sub>Black Falcon · 15s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#water-and-fire">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#violet-sigil"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/36841cb100909a5eee25892a7695be79998a0f93651f31e5454805ca90740767.webp" alt="Duel inside a violet sigil" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#violet-sigil"><strong>Duel inside a violet sigil</strong></a><br>
-<a href="https://x.com/OpreliaAI/status/2129262706645487710">@OpreliaAI</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#violet-sigil">Watch Video</a><br>
-<sub>Black Falcon · 40s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#violet-sigil">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#runway-dance"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e865787b368aa3d297a636c22b732d9d6b570748bb3745d7dfd918fa015c4628.webp" alt="Dancing on the airfield with two dogs" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#runway-dance"><strong>Dancing on the airfield with two dogs</strong></a><br>
+<a href="https://x.com/Nezko2026/status/2129441089035936083">@Nezko2026</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#runway-dance">Watch Video</a><br>
+<sub>Black Falcon · 21s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#runway-dance">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crystal-palace"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/568c04d307d9909002fec2f96713f79903ec558c1ce4d6e0b44dfbbba85b4a04.webp" alt="A palace made of ice" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crystal-palace"><strong>A palace made of ice</strong></a><br>
-<a href="https://x.com/SORAY_AI/status/2129271210567454907">@SORAY_AI</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crystal-palace">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crystal-palace">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-armour"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/69962bafe47ce4dd35ba8394f5f853842905029b46fc9d967b982149764a8118.webp" alt="Ice dragon armour" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-armour"><strong>Ice dragon armour</strong></a><br>
-<a href="https://x.com/SORAY_AI/status/2129291984929955964">@SORAY_AI</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-armour">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-armour">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#angel-reference-test"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/d1e98a92bb32c723e36e5e1f3fccb4adf56db0aaa90aa9774d337fbdd0a2885e.webp" alt="An angel made from two reference images" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#angel-reference-test"><strong>An angel made from two reference images</strong></a><br>
-<a href="https://x.com/Naonekozamurai/status/2129378366231068760">@Naonekozamurai</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#angel-reference-test">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#angel-reference-test">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#anime-sword-crossing"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/6b74ed12a61452e463eaef473b78b2eeb80952c04b49442c8841e7e09c47935b.webp" alt="Crossed swords in the courtyard" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#anime-sword-crossing"><strong>Crossed swords in the courtyard</strong></a><br>
-<a href="https://x.com/manualdeia/status/2129553349246697854">@manualdeia</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#anime-sword-crossing">Watch Video</a><br>
-<sub>HappyWan · 38s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#anime-sword-crossing">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#santa-falcon"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/45c898a0062ff2d943cab750ea327fb1ad5b2d099810792e4f2b7260c3983963.webp" alt="A falcon in a Santa hat" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#santa-falcon"><strong>A falcon in a Santa hat</strong></a><br>
+<a href="https://x.com/jAlpha_create/status/2129536176868704354">@jAlpha_create</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#santa-falcon">Watch Video</a><br>
+<sub>Black Falcon · 50s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#santa-falcon">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#snowy-courtyard"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cfeb51a3f0df5cfa704867afb884c87e6422db3324a6d49c10f31b235de89357.webp" alt="Silver hair in the snow" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#snowy-courtyard"><strong>Silver hair in the snow</strong></a><br>
-<a href="https://x.com/berryxia/status/2129566979833180537">@berryxia</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#snowy-courtyard">Watch Video</a><br>
-<sub>Black Falcon · 61s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#snowy-courtyard">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#three-at-the-mic"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e2905f77e96fccf9a5f88d3cc9f9c7d652153e1edbb03b3a25e8770d6c551b0d.webp" alt="Three characters at the stage microphone" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#three-at-the-mic"><strong>Three characters at the stage microphone</strong></a><br>
+<a href="https://x.com/x_nonotan/status/2129489158993223805">@x_nonotan</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#three-at-the-mic">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#three-at-the-mic">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#village-miniature"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/39dd94d6c4cbb4dfc98e311308dcfeaf20594cfa47c305941d098c0fde942791.webp" alt="A visitor to a miniature village" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#village-miniature"><strong>A visitor to a miniature village</strong></a><br>
-<a href="https://x.com/manualdeia/status/2129576912897163762">@manualdeia</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#village-miniature">Watch Video</a><br>
-<sub>HappyWan · 10s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#village-miniature">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#anime-sparring"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/fac1412fbac73d0fb41f819ec9a789ab15850cd484b990377eb60f59534bafbf.webp" alt="Anime sparring match" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#anime-sparring"><strong>Anime sparring match</strong></a><br>
+<a href="https://x.com/AutoIntelliMode/status/2129125370570170673">@AutoIntelliMode</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#anime-sparring">Watch Video</a><br>
+<sub>HappyWan · 15s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#anime-sparring">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cat-dance-crew"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9ad4c9a17b62a00aeddebfe44aee726627953258727844e5c8652bdaa6776b34.webp" alt="The cat and the dance crew" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cat-dance-crew"><strong>The cat and the dance crew</strong></a><br>
-<a href="https://x.com/marco_a_b_c/status/2129594494152835571">@marco_a_b_c</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cat-dance-crew">Watch Video</a><br>
-<sub>HappyWan · 35s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cat-dance-crew">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#sink-microphone"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/bb70fc325281b9d923dd634fc1ab1282c8644519196b964be8d3ef724b37f32d.webp" alt="A kitchen tap becomes a microphone" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#sink-microphone"><strong>A kitchen tap becomes a microphone</strong></a><br>
-<a href="https://x.com/marco_a_b_c/status/2129613771941573100">@marco_a_b_c</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#sink-microphone">Watch Video</a><br>
-<sub>HappyWan · 33s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#sink-microphone">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#laundromat-bass"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b0fcbd6732b167a443a9261add90a470c24e442271c99aab1877c69e3aab116b.webp" alt="Bass in the laundromat" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#laundromat-bass"><strong>Bass in the laundromat</strong></a><br>
-<a href="https://x.com/marco_a_b_c/status/2129683612534534206">@marco_a_b_c</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#laundromat-bass">Watch Video</a><br>
-<sub>HappyWan · 31s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#laundromat-bass">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-painted-valley"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/28436bd0275915c2ad0285852640b684e157b325218259a298f0d1e35a3efb11.webp" alt="Over the painted valley" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-painted-valley"><strong>Over the painted valley</strong></a><br>
-<a href="https://x.com/OdinLovis/status/2129741761593671977">@OdinLovis</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-painted-valley">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-painted-valley">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#little-yellow-hat"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cf337bb6ec28cccb7229c33571cd97c7eccb4406d9816a5830bcf8fee2496f4c.webp" alt="The little yellow hat at sunset" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#little-yellow-hat"><strong>The little yellow hat at sunset</strong></a><br>
+<a href="https://x.com/Kashiko_AIart/status/2129152793655255093">@Kashiko_AIart</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#little-yellow-hat">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#little-yellow-hat">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#neon-arena"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/f2276c295a68da84ab4d8992824c87e0dcde74c0d1e5327456f5f04508f51a23.webp" alt="Neon fighters in the arena" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#neon-arena"><strong>Neon fighters in the arena</strong></a><br>
-<a href="https://x.com/berryxia/status/2129788435544350819">@berryxia</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#neon-arena">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#neon-arena">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#coffee-mascot"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ed07db2af392952f26da61db93eba782c47c05cb4299422a5cfd29e87ceaf693.webp" alt="One sip of iced coffee" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#coffee-mascot"><strong>One sip of iced coffee</strong></a><br>
+<a href="https://x.com/bbkirstry/status/2129159496866173086">@bbkirstry</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#coffee-mascot">Watch Video</a><br>
+<sub>Black Falcon · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#coffee-mascot">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#goddess-in-moonlight"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/81e245c2f8738154c1611dc06d017a4f0930747e0955733b66ef9940e2bdb84a.webp" alt="A moonlit transformation" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#goddess-in-moonlight"><strong>A moonlit transformation</strong></a><br>
-<a href="https://x.com/SORAY_AI/status/2129259492370231431">@SORAY_AI</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#goddess-in-moonlight">Watch Video</a><br>
-<sub>Black Falcon · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#goddess-in-moonlight">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#purple-serpent"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/d9711efe15f2d3be1550ea04a4b1c28e11b8e78de8c1d5fd2eac50e545cae178.webp" alt="The serpent under a violet sky" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#purple-serpent"><strong>The serpent under a violet sky</strong></a><br>
+<a href="https://x.com/Naonekozamurai/status/2129352901651054803">@Naonekozamurai</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#purple-serpent">Watch Video</a><br>
+<sub>Black Falcon · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#purple-serpent">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rooster-in-a-leather-jacket"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/fa5cc3a8b0dfb11b9c3c3f2424f855774f0c1cfff10b3da1e02ec47219c6653c.webp" alt="The rooster in a leather jacket" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rooster-in-a-leather-jacket"><strong>The rooster in a leather jacket</strong></a><br>
-<a href="https://x.com/oniwave_art/status/2129768781639725520">@oniwave_art</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rooster-in-a-leather-jacket">Watch Video</a><br>
-<sub>HappyWan · 31s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rooster-in-a-leather-jacket">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#shattered-reflections"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5a6673fea5bcff3fd98bb536aae3c15ae119d0ba2919105a8715859157ae06ca.webp" alt="Shattered reflections" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#shattered-reflections"><strong>Shattered reflections</strong></a><br>
-<a href="https://www.douyin.com/video/7716224517232054498">Tingyu不会做片子</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#shattered-reflections">Watch Video</a><br>
-<sub>HappyWan · 47s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#shattered-reflections">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#meetings-on-the-village-path"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/39fc0e2524ef1bd7cf3623647da06a32f8229e7889f15783fbe963dc7d880cf1.webp" alt="Visitors on the village path" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#meetings-on-the-village-path"><strong>Visitors on the village path</strong></a><br>
-<a href="https://x.com/naoyuki_okada/status/2129837174162158057">@naoyuki_okada</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#meetings-on-the-village-path">Watch Video</a><br>
-<sub>Black Falcon · 27s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#meetings-on-the-village-path">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woodland-friends-red-noses"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/fe82b34f8f52d30fa7276d90db0e2f73839d5c8879abfb359e7e6e17c77d2989.webp" alt="Red noses in the autumn woods" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woodland-friends-red-noses"><strong>Red noses in the autumn woods</strong></a><br>
-<a href="https://x.com/ModengSir/status/2129253108073087125">@ModengSir</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woodland-friends-red-noses">Watch Video</a><br>
-<sub>Black Falcon · 55s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#woodland-friends-red-noses">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crayon-relay"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cc040ee6da78a76c65968870bdb4744812265281c2844e01cb7f7f96377db377.webp" alt="Ten drawings in a character relay" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crayon-relay"><strong>Ten drawings in a character relay</strong></a><br>
+<a href="https://x.com/akiyoshisan/status/2129374863567855761">@akiyoshisan</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crayon-relay">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crayon-relay">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-empanada-chorus"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/14fedb04df78c6e631cf3cc5aeed707469aedd65099497eb2251013ea67ea55e.webp" alt="An empanada interrupts the chorus" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-empanada-chorus"><strong>An empanada interrupts the chorus</strong></a><br>
-<a href="https://x.com/marco_a_b_c/status/2129660752692920754">@marco_a_b_c</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-empanada-chorus">Watch Video</a><br>
-<sub>HappyWan · 33s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-empanada-chorus">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#green-forest-magic"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/12a15e7905d8a955dddf520ceee6e9e39ba2557580fef86c4715effeb53cc4ee.webp" alt="Green magic in the forest" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#green-forest-magic"><strong>Green magic in the forest</strong></a><br>
+<a href="https://x.com/kicknost/status/2129549226216681626">@kicknost</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#green-forest-magic">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#green-forest-magic">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rhino-on-the-loose"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/7c5a5c7e6fcb7dcc9a369db33658137ba00a0e167309f3365f0b5fb9c37f1339.webp" alt="Rhino on the loose" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rhino-on-the-loose"><strong>Rhino on the loose</strong></a><br>
-<a href="https://x.com/liambraus/status/2130002568294371779">@liambraus</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rhino-on-the-loose">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rhino-on-the-loose">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#airborne-robots"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/28f944739b28575e6266388c8c5e2628aaf092947e0eef804126aefd26dc84dc.webp" alt="Robots in an aerial chase" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#airborne-robots"><strong>Robots in an aerial chase</strong></a><br>
+<a href="https://x.com/nyanmayade/status/2129697398499004555">@nyanmayade</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#airborne-robots">Watch Video</a><br>
+<sub>Black Falcon · 48s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#airborne-robots">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#shattered-crystal-arena"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/1536c0431cce5ca0cf58faa3d0c37f948a985e42f8740df02644161b3db922a4.webp" alt="Shattered crystal arena" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#shattered-crystal-arena"><strong>Shattered crystal arena</strong></a><br>
-<a href="https://x.com/_3912657840/status/2129987120593076638">@_3912657840</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#shattered-crystal-arena">Watch Video</a><br>
-<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#shattered-crystal-arena">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#machines-on-a-neon-street"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/39fe8b794f612b4af20b3ca9318755da4b591fcd2807b2236a2ad5e17cb5138b.webp" alt="Machines on a neon street" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#machines-on-a-neon-street"><strong>Machines on a neon street</strong></a><br>
-<a href="https://x.com/wakawakkachan/status/2130098591549342120">@wakawakkachan</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#machines-on-a-neon-street">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#machines-on-a-neon-street">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-ink-map"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/85b24a469cfed2d33ad1dd0c7c173590e04ae32a9117aa4f24b67769021ad572.webp" alt="The ink map" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-ink-map"><strong>The ink map</strong></a><br>
-<a href="https://x.com/airina_xyz/status/2130060163768054113">@airina_xyz</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-ink-map">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-ink-map">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#hounds-made-of-thread"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cb8d19858f3888738fa9e4cf73197af801936bedb40f78492f68e1fef5ea9476.webp" alt="Hounds made of thread" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#hounds-made-of-thread"><strong>Hounds made of thread</strong></a><br>
-<a href="https://x.com/noriyang_crypt/status/2130108385014235490">@noriyang_crypt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#hounds-made-of-thread">Watch Video</a><br>
-<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#hounds-made-of-thread">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woven-world"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/7773b3d7d9b535b8a093ccb0017f6131cb24883ca52f85399495bd04e365d7ab.webp" alt="A landscape woven from wool" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woven-world"><strong>A landscape woven from wool</strong></a><br>
+<a href="https://x.com/ailker/status/2129197046758613120">@ailker</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woven-world">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woven-world">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#three-against-doom"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9bf0b5813976d00fd14da590489eaafef5127688ccba51be43f94b8d3da4da3b.webp" alt="Three against Doom" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#three-against-doom"><strong>Three against Doom</strong></a><br>
-<a href="https://x.com/plottwistlab/status/2130037883503624664">@plottwistlab</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#three-against-doom">Watch Video</a><br>
-<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#three-against-doom">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crystal-ballroom"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9d017f4a669469060613f17ea9fc8e2449d649a4326b573f9a5131ac7ec0a3e5.webp" alt="Three characters at the crystal ball" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crystal-ballroom"><strong>Three characters at the crystal ball</strong></a><br>
+<a href="https://x.com/SORAY_AI/status/2129248519517356108">@SORAY_AI</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crystal-ballroom">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crystal-ballroom">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-silver-serpent-circle"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/6fd036f0ad009121e1acef10531ab5ebf2019bd3c60151822cd29ec6b48ad001.webp" alt="The silver serpent circle" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-silver-serpent-circle"><strong>The silver serpent circle</strong></a><br>
-<a href="https://x.com/noriyang_crypt/status/2130098353686171785">@noriyang_crypt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-silver-serpent-circle">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-silver-serpent-circle">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#violet-sigil"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/36841cb100909a5eee25892a7695be79998a0f93651f31e5454805ca90740767.webp" alt="Duel inside a violet sigil" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#violet-sigil"><strong>Duel inside a violet sigil</strong></a><br>
+<a href="https://x.com/OpreliaAI/status/2129262706645487710">@OpreliaAI</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#violet-sigil">Watch Video</a><br>
+<sub>Black Falcon · 40s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#violet-sigil">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lights-in-the-forest"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5ea450720cbffa9c8bb0be790a426c0e40443b4e3a5e06fc1f1563a1ed221cc6.webp" alt="Lights in the forest" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lights-in-the-forest"><strong>Lights in the forest</strong></a><br>
-<a href="https://x.com/kattlatte/status/2130020339149308376">@kattlatte</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lights-in-the-forest">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lights-in-the-forest">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#guts-meets-gojo"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0812ab1c3a75781cc13566e878ac42ecbf77b9a1f3c71e0a4b34ebca6268e00a.webp" alt="Guts meets Gojo" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#guts-meets-gojo"><strong>Guts meets Gojo</strong></a><br>
-<a href="https://x.com/jboogx_creative/status/2129879158838976655">@jboogx_creative</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#guts-meets-gojo">Watch Video</a><br>
-<sub>HappyWan · 33s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#guts-meets-gojo">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-forest-party"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5b797f0f66708f5201edd66e0215cfcc5ef70eed6e3ff0aa3317729441cb54f4.webp" alt="The forest party" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-forest-party"><strong>The forest party</strong></a><br>
-<a href="https://x.com/alfariz220/status/2129879860000735396">@alfariz220</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-forest-party">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-forest-party">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-elf-at-the-arm-wrestling-table"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/521b110ff28b9e8055fd1acb82af601b49b412bc955946ef853465a1b468780d.webp" alt="The elf at the arm-wrestling table" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-elf-at-the-arm-wrestling-table"><strong>The elf at the arm-wrestling table</strong></a><br>
-<a href="https://x.com/RyuPixelAi/status/2130078290484293974">@RyuPixelAi</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-elf-at-the-arm-wrestling-table">Watch Video</a><br>
-<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-elf-at-the-arm-wrestling-table">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crystal-palace"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/568c04d307d9909002fec2f96713f79903ec558c1ce4d6e0b44dfbbba85b4a04.webp" alt="A palace made of ice" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crystal-palace"><strong>A palace made of ice</strong></a><br>
+<a href="https://x.com/SORAY_AI/status/2129271210567454907">@SORAY_AI</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crystal-palace">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crystal-palace">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-puppeteers-threads"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/bb053a66e26e3915a9001fee38e1f07ca0c9dd1de7e6178fc9eb2b8308689ed5.webp" alt="The puppeteer’s threads" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-puppeteers-threads"><strong>The puppeteer’s threads</strong></a><br>
-<a href="https://x.com/neonnights11_11/status/2130101835415617916">@neonnights11_11</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-puppeteers-threads">Watch Video</a><br>
-<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-puppeteers-threads">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-armour"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/69962bafe47ce4dd35ba8394f5f853842905029b46fc9d967b982149764a8118.webp" alt="Ice dragon armour" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-armour"><strong>Ice dragon armour</strong></a><br>
+<a href="https://x.com/SORAY_AI/status/2129291984929955964">@SORAY_AI</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-armour">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-armour">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#fried-chicken-ambush"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/161be3a7b2af90ba9fe3338ef8c021f89709c55c539c56364fd261c5e81e780c.webp" alt="Fried chicken ambush" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#fried-chicken-ambush"><strong>Fried chicken ambush</strong></a><br>
-<a href="https://x.com/Kashiko_AIart/status/2130120177320906804">@Kashiko_AIart</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#fried-chicken-ambush">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#fried-chicken-ambush">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#angel-reference-test"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/d1e98a92bb32c723e36e5e1f3fccb4adf56db0aaa90aa9774d337fbdd0a2885e.webp" alt="An angel made from two reference images" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#angel-reference-test"><strong>An angel made from two reference images</strong></a><br>
+<a href="https://x.com/Naonekozamurai/status/2129378366231068760">@Naonekozamurai</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#angel-reference-test">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#angel-reference-test">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-runaway-clockwork-horse"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/63462dac12ee4e754cf2f2f96094284f54f6d81aca3b33e7389daf213aadd1ed.webp" alt="The runaway clockwork horse" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-runaway-clockwork-horse"><strong>The runaway clockwork horse</strong></a><br>
-<a href="https://x.com/szounft/status/2130117490848190873">@szounft</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-runaway-clockwork-horse">Watch Video</a><br>
-<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-runaway-clockwork-horse">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-ball-of-red-yarn"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b8d01c8de93fe082f7e2bdaa72833444b0a5a3847f66cc1ea0d805d4ff6c0d4a.webp" alt="A ball of red yarn" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-ball-of-red-yarn"><strong>A ball of red yarn</strong></a><br>
-<a href="https://x.com/whorange__/status/2130116400949723591">@whorange__</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-ball-of-red-yarn">Watch Video</a><br>
-<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-ball-of-red-yarn">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tokyo-folds-at-the-crossing"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/48dd7b17d62dc800ae9b9184b79e6996b71ec964739ea0c0a5cc7b40710d9770.webp" alt="Tokyo folds at the crossing" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tokyo-folds-at-the-crossing"><strong>Tokyo folds at the crossing</strong></a><br>
-<a href="https://x.com/IwayanLeonardo/status/2130115774882934828">@IwayanLeonardo</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tokyo-folds-at-the-crossing">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tokyo-folds-at-the-crossing">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-witch-and-the-spellbook"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5a8f9c408fa9adfd2e5241d1bfab8f029ced8a71af0ca8d3c618921dff954601.webp" alt="The witch and the spellbook" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-witch-and-the-spellbook"><strong>The witch and the spellbook</strong></a><br>
-<a href="https://x.com/VirgowatiShema/status/2130117580505616803">@VirgowatiShema</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-witch-and-the-spellbook">Watch Video</a><br>
-<sub>HappyWan · 37s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-witch-and-the-spellbook">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#anime-sword-crossing"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/6b74ed12a61452e463eaef473b78b2eeb80952c04b49442c8841e7e09c47935b.webp" alt="Crossed swords in the courtyard" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#anime-sword-crossing"><strong>Crossed swords in the courtyard</strong></a><br>
+<a href="https://x.com/manualdeia/status/2129553349246697854">@manualdeia</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#anime-sword-crossing">Watch Video</a><br>
+<sub>HappyWan · 38s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#anime-sword-crossing">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#horn-for-the-northern-lights"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/660aa7d965201d7b62d7a4962126be81fc6debed7420ca352a09b315a0878ee4.webp" alt="Horn for the northern lights" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#horn-for-the-northern-lights"><strong>Horn for the northern lights</strong></a><br>
-<a href="https://x.com/szounft/status/2130116122234306854">@szounft</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#horn-for-the-northern-lights">Watch Video</a><br>
-<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#horn-for-the-northern-lights">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#snowy-courtyard"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cfeb51a3f0df5cfa704867afb884c87e6422db3324a6d49c10f31b235de89357.webp" alt="Silver hair in the snow" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#snowy-courtyard"><strong>Silver hair in the snow</strong></a><br>
+<a href="https://x.com/berryxia/status/2129566979833180537">@berryxia</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#snowy-courtyard">Watch Video</a><br>
+<sub>Black Falcon · 61s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#snowy-courtyard">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-apprentices-first-swing"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/19784a0fb7bd2c159d06a12e0f2d4199b1901d13b6fbb38dc41af0cc87232033.webp" alt="The apprentice’s first swing" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-apprentices-first-swing"><strong>The apprentice’s first swing</strong></a><br>
-<a href="https://x.com/TechTalkNAVI/status/2130120175433515274">@TechTalkNAVI</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-apprentices-first-swing">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-apprentices-first-swing">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#village-miniature"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/39dd94d6c4cbb4dfc98e311308dcfeaf20594cfa47c305941d098c0fde942791.webp" alt="A visitor to a miniature village" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#village-miniature"><strong>A visitor to a miniature village</strong></a><br>
+<a href="https://x.com/manualdeia/status/2129576912897163762">@manualdeia</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#village-miniature">Watch Video</a><br>
+<sub>HappyWan · 10s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#village-miniature">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cat-dance-crew"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9ad4c9a17b62a00aeddebfe44aee726627953258727844e5c8652bdaa6776b34.webp" alt="The cat and the dance crew" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cat-dance-crew"><strong>The cat and the dance crew</strong></a><br>
+<a href="https://x.com/marco_a_b_c/status/2129594494152835571">@marco_a_b_c</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cat-dance-crew">Watch Video</a><br>
+<sub>HappyWan · 35s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cat-dance-crew">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#sink-microphone"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/bb70fc325281b9d923dd634fc1ab1282c8644519196b964be8d3ef724b37f32d.webp" alt="A kitchen tap becomes a microphone" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#sink-microphone"><strong>A kitchen tap becomes a microphone</strong></a><br>
+<a href="https://x.com/marco_a_b_c/status/2129613771941573100">@marco_a_b_c</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#sink-microphone">Watch Video</a><br>
+<sub>HappyWan · 33s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#sink-microphone">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#laundromat-bass"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b0fcbd6732b167a443a9261add90a470c24e442271c99aab1877c69e3aab116b.webp" alt="Bass in the laundromat" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#laundromat-bass"><strong>Bass in the laundromat</strong></a><br>
+<a href="https://x.com/marco_a_b_c/status/2129683612534534206">@marco_a_b_c</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#laundromat-bass">Watch Video</a><br>
+<sub>HappyWan · 31s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#laundromat-bass">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-painted-valley"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/28436bd0275915c2ad0285852640b684e157b325218259a298f0d1e35a3efb11.webp" alt="Over the painted valley" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-painted-valley"><strong>Over the painted valley</strong></a><br>
+<a href="https://x.com/OdinLovis/status/2129741761593671977">@OdinLovis</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-painted-valley">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-painted-valley">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#neon-arena"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/f2276c295a68da84ab4d8992824c87e0dcde74c0d1e5327456f5f04508f51a23.webp" alt="Neon fighters in the arena" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#neon-arena"><strong>Neon fighters in the arena</strong></a><br>
+<a href="https://x.com/berryxia/status/2129788435544350819">@berryxia</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#neon-arena">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#neon-arena">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#goddess-in-moonlight"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/81e245c2f8738154c1611dc06d017a4f0930747e0955733b66ef9940e2bdb84a.webp" alt="A moonlit transformation" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#goddess-in-moonlight"><strong>A moonlit transformation</strong></a><br>
+<a href="https://x.com/SORAY_AI/status/2129259492370231431">@SORAY_AI</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#goddess-in-moonlight">Watch Video</a><br>
+<sub>Black Falcon · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#goddess-in-moonlight">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rooster-in-a-leather-jacket"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/fa5cc3a8b0dfb11b9c3c3f2424f855774f0c1cfff10b3da1e02ec47219c6653c.webp" alt="The rooster in a leather jacket" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rooster-in-a-leather-jacket"><strong>The rooster in a leather jacket</strong></a><br>
+<a href="https://x.com/oniwave_art/status/2129768781639725520">@oniwave_art</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rooster-in-a-leather-jacket">Watch Video</a><br>
+<sub>HappyWan · 31s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rooster-in-a-leather-jacket">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#shattered-reflections"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5a6673fea5bcff3fd98bb536aae3c15ae119d0ba2919105a8715859157ae06ca.webp" alt="Shattered reflections" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#shattered-reflections"><strong>Shattered reflections</strong></a><br>
+<a href="https://www.douyin.com/video/7716224517232054498">Tingyu不会做片子</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#shattered-reflections">Watch Video</a><br>
+<sub>HappyWan · 47s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#shattered-reflections">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#meetings-on-the-village-path"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/39fc0e2524ef1bd7cf3623647da06a32f8229e7889f15783fbe963dc7d880cf1.webp" alt="Visitors on the village path" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#meetings-on-the-village-path"><strong>Visitors on the village path</strong></a><br>
+<a href="https://x.com/naoyuki_okada/status/2129837174162158057">@naoyuki_okada</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#meetings-on-the-village-path">Watch Video</a><br>
+<sub>Black Falcon · 27s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#meetings-on-the-village-path">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woodland-friends-red-noses"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/fe82b34f8f52d30fa7276d90db0e2f73839d5c8879abfb359e7e6e17c77d2989.webp" alt="Red noses in the autumn woods" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woodland-friends-red-noses"><strong>Red noses in the autumn woods</strong></a><br>
+<a href="https://x.com/ModengSir/status/2129253108073087125">@ModengSir</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woodland-friends-red-noses">Watch Video</a><br>
+<sub>Black Falcon · 55s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#woodland-friends-red-noses">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-empanada-chorus"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/14fedb04df78c6e631cf3cc5aeed707469aedd65099497eb2251013ea67ea55e.webp" alt="An empanada interrupts the chorus" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-empanada-chorus"><strong>An empanada interrupts the chorus</strong></a><br>
+<a href="https://x.com/marco_a_b_c/status/2129660752692920754">@marco_a_b_c</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-empanada-chorus">Watch Video</a><br>
+<sub>HappyWan · 33s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-empanada-chorus">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rhino-on-the-loose"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/7c5a5c7e6fcb7dcc9a369db33658137ba00a0e167309f3365f0b5fb9c37f1339.webp" alt="Rhino on the loose" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rhino-on-the-loose"><strong>Rhino on the loose</strong></a><br>
+<a href="https://x.com/liambraus/status/2130002568294371779">@liambraus</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rhino-on-the-loose">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rhino-on-the-loose">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#shattered-crystal-arena"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/1536c0431cce5ca0cf58faa3d0c37f948a985e42f8740df02644161b3db922a4.webp" alt="Shattered crystal arena" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#shattered-crystal-arena"><strong>Shattered crystal arena</strong></a><br>
+<a href="https://x.com/_3912657840/status/2129987120593076638">@_3912657840</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#shattered-crystal-arena">Watch Video</a><br>
+<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#shattered-crystal-arena">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#machines-on-a-neon-street"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/39fe8b794f612b4af20b3ca9318755da4b591fcd2807b2236a2ad5e17cb5138b.webp" alt="Machines on a neon street" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#machines-on-a-neon-street"><strong>Machines on a neon street</strong></a><br>
+<a href="https://x.com/wakawakkachan/status/2130098591549342120">@wakawakkachan</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#machines-on-a-neon-street">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#machines-on-a-neon-street">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-ink-map"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/85b24a469cfed2d33ad1dd0c7c173590e04ae32a9117aa4f24b67769021ad572.webp" alt="The ink map" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-ink-map"><strong>The ink map</strong></a><br>
+<a href="https://x.com/airina_xyz/status/2130060163768054113">@airina_xyz</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-ink-map">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-ink-map">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#hounds-made-of-thread"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cb8d19858f3888738fa9e4cf73197af801936bedb40f78492f68e1fef5ea9476.webp" alt="Hounds made of thread" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#hounds-made-of-thread"><strong>Hounds made of thread</strong></a><br>
+<a href="https://x.com/noriyang_crypt/status/2130108385014235490">@noriyang_crypt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#hounds-made-of-thread">Watch Video</a><br>
+<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#hounds-made-of-thread">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#three-against-doom"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9bf0b5813976d00fd14da590489eaafef5127688ccba51be43f94b8d3da4da3b.webp" alt="Three against Doom" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#three-against-doom"><strong>Three against Doom</strong></a><br>
+<a href="https://x.com/plottwistlab/status/2130037883503624664">@plottwistlab</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#three-against-doom">Watch Video</a><br>
+<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#three-against-doom">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-silver-serpent-circle"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/6fd036f0ad009121e1acef10531ab5ebf2019bd3c60151822cd29ec6b48ad001.webp" alt="The silver serpent circle" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-silver-serpent-circle"><strong>The silver serpent circle</strong></a><br>
+<a href="https://x.com/noriyang_crypt/status/2130098353686171785">@noriyang_crypt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-silver-serpent-circle">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-silver-serpent-circle">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lights-in-the-forest"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5ea450720cbffa9c8bb0be790a426c0e40443b4e3a5e06fc1f1563a1ed221cc6.webp" alt="Lights in the forest" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lights-in-the-forest"><strong>Lights in the forest</strong></a><br>
+<a href="https://x.com/kattlatte/status/2130020339149308376">@kattlatte</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lights-in-the-forest">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lights-in-the-forest">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#guts-meets-gojo"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0812ab1c3a75781cc13566e878ac42ecbf77b9a1f3c71e0a4b34ebca6268e00a.webp" alt="Guts meets Gojo" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#guts-meets-gojo"><strong>Guts meets Gojo</strong></a><br>
+<a href="https://x.com/jboogx_creative/status/2129879158838976655">@jboogx_creative</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#guts-meets-gojo">Watch Video</a><br>
+<sub>HappyWan · 33s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#guts-meets-gojo">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-forest-party"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5b797f0f66708f5201edd66e0215cfcc5ef70eed6e3ff0aa3317729441cb54f4.webp" alt="The forest party" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-forest-party"><strong>The forest party</strong></a><br>
+<a href="https://x.com/alfariz220/status/2129879860000735396">@alfariz220</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-forest-party">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-forest-party">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-elf-at-the-arm-wrestling-table"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/521b110ff28b9e8055fd1acb82af601b49b412bc955946ef853465a1b468780d.webp" alt="The elf at the arm-wrestling table" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-elf-at-the-arm-wrestling-table"><strong>The elf at the arm-wrestling table</strong></a><br>
+<a href="https://x.com/RyuPixelAi/status/2130078290484293974">@RyuPixelAi</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-elf-at-the-arm-wrestling-table">Watch Video</a><br>
+<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-elf-at-the-arm-wrestling-table">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-puppeteers-threads"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/bb053a66e26e3915a9001fee38e1f07ca0c9dd1de7e6178fc9eb2b8308689ed5.webp" alt="The puppeteer’s threads" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-puppeteers-threads"><strong>The puppeteer’s threads</strong></a><br>
+<a href="https://x.com/neonnights11_11/status/2130101835415617916">@neonnights11_11</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-puppeteers-threads">Watch Video</a><br>
+<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-puppeteers-threads">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#fried-chicken-ambush"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/161be3a7b2af90ba9fe3338ef8c021f89709c55c539c56364fd261c5e81e780c.webp" alt="Fried chicken ambush" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#fried-chicken-ambush"><strong>Fried chicken ambush</strong></a><br>
+<a href="https://x.com/Kashiko_AIart/status/2130120177320906804">@Kashiko_AIart</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#fried-chicken-ambush">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#fried-chicken-ambush">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-runaway-clockwork-horse"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/63462dac12ee4e754cf2f2f96094284f54f6d81aca3b33e7389daf213aadd1ed.webp" alt="The runaway clockwork horse" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-runaway-clockwork-horse"><strong>The runaway clockwork horse</strong></a><br>
+<a href="https://x.com/szounft/status/2130117490848190873">@szounft</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-runaway-clockwork-horse">Watch Video</a><br>
+<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-runaway-clockwork-horse">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-ball-of-red-yarn"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b8d01c8de93fe082f7e2bdaa72833444b0a5a3847f66cc1ea0d805d4ff6c0d4a.webp" alt="A ball of red yarn" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-ball-of-red-yarn"><strong>A ball of red yarn</strong></a><br>
+<a href="https://x.com/whorange__/status/2130116400949723591">@whorange__</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-ball-of-red-yarn">Watch Video</a><br>
+<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-ball-of-red-yarn">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tokyo-folds-at-the-crossing"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/48dd7b17d62dc800ae9b9184b79e6996b71ec964739ea0c0a5cc7b40710d9770.webp" alt="Tokyo folds at the crossing" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tokyo-folds-at-the-crossing"><strong>Tokyo folds at the crossing</strong></a><br>
+<a href="https://x.com/IwayanLeonardo/status/2130115774882934828">@IwayanLeonardo</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tokyo-folds-at-the-crossing">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tokyo-folds-at-the-crossing">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-witch-and-the-spellbook"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5a8f9c408fa9adfd2e5241d1bfab8f029ced8a71af0ca8d3c618921dff954601.webp" alt="The witch and the spellbook" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-witch-and-the-spellbook"><strong>The witch and the spellbook</strong></a><br>
+<a href="https://x.com/VirgowatiShema/status/2130117580505616803">@VirgowatiShema</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-witch-and-the-spellbook">Watch Video</a><br>
+<sub>HappyWan · 37s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-witch-and-the-spellbook">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#horn-for-the-northern-lights"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/660aa7d965201d7b62d7a4962126be81fc6debed7420ca352a09b315a0878ee4.webp" alt="Horn for the northern lights" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#horn-for-the-northern-lights"><strong>Horn for the northern lights</strong></a><br>
+<a href="https://x.com/szounft/status/2130116122234306854">@szounft</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#horn-for-the-northern-lights">Watch Video</a><br>
+<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#horn-for-the-northern-lights">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-apprentices-first-swing"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/19784a0fb7bd2c159d06a12e0f2d4199b1901d13b6fbb38dc41af0cc87232033.webp" alt="The apprentice’s first swing" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-apprentices-first-swing"><strong>The apprentice’s first swing</strong></a><br>
+<a href="https://x.com/TechTalkNAVI/status/2130120175433515274">@TechTalkNAVI</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-apprentices-first-swing">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-apprentices-first-swing">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top"></td>
 </tr>
@@ -437,390 +437,390 @@ Source-backed **HappyWan** (formerly **Black Falcon** in Higgsfield Arena; commu
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dinner-bill"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a83c1d907944b37dfb2fabbae5ab5b7d89a8771ecb442df583eec519f5250392.webp" alt="An art lecture and an unpaid bill" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dinner-bill"><strong>An art lecture and an unpaid bill</strong></a><br>
-<a href="https://x.com/AlphaByPablo/status/2129519801521578478">@AlphaByPablo</a> · <a href="#prompt-dinner-bill">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dinner-bill">Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dinner-bill">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dinner-bill"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a83c1d907944b37dfb2fabbae5ab5b7d89a8771ecb442df583eec519f5250392.webp" alt="An art lecture and an unpaid bill" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dinner-bill"><strong>An art lecture and an unpaid bill</strong></a><br>
+<a href="https://x.com/AlphaByPablo/status/2129519801521578478">@AlphaByPablo</a> · <a href="#prompt-dinner-bill">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dinner-bill">Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dinner-bill">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#flower-shop-walk"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/94ac9c9499dffc1dd668288c86f8043df2cf0a1d7719b759c61da0f4ac8e5557.webp" alt="A walk past the flower shop" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#flower-shop-walk"><strong>A walk past the flower shop</strong></a><br>
-<a href="https://x.com/niki2ai/status/2129425663941922951">@niki2ai</a> · <a href="#prompt-flower-shop-walk">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#flower-shop-walk">Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#flower-shop-walk">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#flower-shop-walk"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/94ac9c9499dffc1dd668288c86f8043df2cf0a1d7719b759c61da0f4ac8e5557.webp" alt="A walk past the flower shop" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#flower-shop-walk"><strong>A walk past the flower shop</strong></a><br>
+<a href="https://x.com/niki2ai/status/2129425663941922951">@niki2ai</a> · <a href="#prompt-flower-shop-walk">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#flower-shop-walk">Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#flower-shop-walk">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#violin-on-tour"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/acd6f4ae0d819871f5988c5e60f3ec42f3523f92c184f83eb35cde5ab0397ce7.webp" alt="A violin travels from mountain to fair" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#violin-on-tour"><strong>A violin travels from mountain to fair</strong></a><br>
-<a href="https://x.com/CrazyKaomei/status/2129211787186937898">@CrazyKaomei</a> · <a href="#prompt-violin-on-tour">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#violin-on-tour">Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#violin-on-tour">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#yoruba-greeting"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/f39bb39f38884f65a49082ea175d8698c081bea8fb30987fce87b8529714bb82.webp" alt="A mother greets her daughter in Yoruba" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#yoruba-greeting"><strong>A mother greets her daughter in Yoruba</strong></a><br>
-<a href="https://x.com/Boluwatifeolad7/status/2129700929729376559">@Boluwatifeolad7</a> · <a href="#prompt-yoruba-greeting">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#yoruba-greeting">Video</a><br>
-<sub>Black Falcon · 5s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#yoruba-greeting">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#monster-commute"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9d0a873b099cebbdd76305e739249fba313c00fb0873c62dcb944cc90374d0fc.webp" alt="The monster is late for work" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#monster-commute"><strong>The monster is late for work</strong></a><br>
-<a href="https://x.com/ailker/status/2129247319342166516">@ailker</a> · <a href="#prompt-monster-commute">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#monster-commute">Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#monster-commute">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#nine-second-portrait"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/aa3b01d75e9627fc20d83e5d01736655a605c0cb10962c30ddad5fc04f0a02b0.webp" alt="A nine-second portrait" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#nine-second-portrait"><strong>A nine-second portrait</strong></a><br>
-<a href="https://x.com/leaf_sanren/status/2129534312806810063">@leaf_sanren</a> · <a href="#prompt-nine-second-portrait">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#nine-second-portrait">Video</a><br>
-<sub>Black Falcon · 9s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#nine-second-portrait">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#violin-on-tour"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/acd6f4ae0d819871f5988c5e60f3ec42f3523f92c184f83eb35cde5ab0397ce7.webp" alt="A violin travels from mountain to fair" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#violin-on-tour"><strong>A violin travels from mountain to fair</strong></a><br>
+<a href="https://x.com/CrazyKaomei/status/2129211787186937898">@CrazyKaomei</a> · <a href="#prompt-violin-on-tour">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#violin-on-tour">Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#violin-on-tour">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cast-interview"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b126810a967a9064e7d71fca637a105a9ca6b79bdf692c299c3438b607b48123.webp" alt="A film cast answers the interviewer" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cast-interview"><strong>A film cast answers the interviewer</strong></a><br>
-<a href="https://x.com/pan_dot_hironi3/status/2129489337427567012">@pan_dot_hironi3</a> · <a href="#prompt-cast-interview">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cast-interview">Video</a><br>
-<sub>Black Falcon · 48s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cast-interview">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#yoruba-greeting"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/f39bb39f38884f65a49082ea175d8698c081bea8fb30987fce87b8529714bb82.webp" alt="A mother greets her daughter in Yoruba" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#yoruba-greeting"><strong>A mother greets her daughter in Yoruba</strong></a><br>
+<a href="https://x.com/Boluwatifeolad7/status/2129700929729376559">@Boluwatifeolad7</a> · <a href="#prompt-yoruba-greeting">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#yoruba-greeting">Video</a><br>
+<sub>Black Falcon · 5s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#yoruba-greeting">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#maternity-cover"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/eb8f4c5db16390aeab88bffebd77266e933049ae2483d9b0ec2215696d374504.webp" alt="Maternity cover" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#maternity-cover"><strong>Maternity cover</strong></a><br>
-<a href="https://x.com/TheRogueA1/status/2130048131639488541">@TheRogueA1</a> · <a href="#prompt-maternity-cover">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#maternity-cover">Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#maternity-cover">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#monster-commute"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9d0a873b099cebbdd76305e739249fba313c00fb0873c62dcb944cc90374d0fc.webp" alt="The monster is late for work" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#monster-commute"><strong>The monster is late for work</strong></a><br>
+<a href="https://x.com/ailker/status/2129247319342166516">@ailker</a> · <a href="#prompt-monster-commute">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#monster-commute">Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#monster-commute">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-perfect-delivery"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/3119538aa8be30101e7a0ba93e4485bf7afd8de10ed037288963fe7809284be3.webp" alt="The perfect delivery" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-perfect-delivery"><strong>The perfect delivery</strong></a><br>
-<a href="https://x.com/bmx_ai13/status/2130108955171172435">@bmx_ai13</a> · <a href="#prompt-the-perfect-delivery">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-perfect-delivery">Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-perfect-delivery">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-red-paper-boat"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/adc98dfcdd93845e3d1db75f9a0c9430fbb2319898ad4136666dbdeb27906a35.webp" alt="A red paper boat" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-red-paper-boat"><strong>A red paper boat</strong></a><br>
-<a href="https://x.com/morphedai/status/2129986368831197639">@morphedai</a> · <a href="#prompt-a-red-paper-boat">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-red-paper-boat">Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-red-paper-boat">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#gym-mirror-side-bends"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/71de729253cde993fa978927baf089c09de745ce734c831e17d289c955ee7401.webp" alt="Gym mirror side bends" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#gym-mirror-side-bends"><strong>Gym mirror side bends</strong></a><br>
-<a href="https://x.com/simonecanciello/status/2129991220868813283">@simonecanciello</a> · <a href="#prompt-gym-mirror-side-bends">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#gym-mirror-side-bends">Video</a><br>
-<sub>HappyWan · 10s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#gym-mirror-side-bends">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#jogging-past-the-brownstones"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/46f40a09f1f9db636dc2e5c3ff5e1b52af265c68cca7aff1646ff3d63697d703.webp" alt="Jogging past the brownstones" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#jogging-past-the-brownstones"><strong>Jogging past the brownstones</strong></a><br>
-<a href="https://x.com/Timmysofine/status/2130077632926548439">@Timmysofine</a> · <a href="#prompt-jogging-past-the-brownstones">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#jogging-past-the-brownstones">Video</a><br>
-<sub>HappyWan · 24s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#jogging-past-the-brownstones">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#nine-second-portrait"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/aa3b01d75e9627fc20d83e5d01736655a605c0cb10962c30ddad5fc04f0a02b0.webp" alt="A nine-second portrait" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#nine-second-portrait"><strong>A nine-second portrait</strong></a><br>
+<a href="https://x.com/leaf_sanren/status/2129534312806810063">@leaf_sanren</a> · <a href="#prompt-nine-second-portrait">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#nine-second-portrait">Video</a><br>
+<sub>Black Falcon · 9s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#nine-second-portrait">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-day-before-the-wedding"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/1b23f4a9784e838b22b8eb852094edac0e5580b5f59c9821e21f5ec1a978929f.webp" alt="The day before the wedding" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-day-before-the-wedding"><strong>The day before the wedding</strong></a><br>
-<a href="https://x.com/morphedai/status/2129983974374298028">@morphedai</a> · <a href="#prompt-the-day-before-the-wedding">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-day-before-the-wedding">Video</a><br>
-<sub>HappyWan · 15s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-day-before-the-wedding">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cast-interview"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b126810a967a9064e7d71fca637a105a9ca6b79bdf692c299c3438b607b48123.webp" alt="A film cast answers the interviewer" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cast-interview"><strong>A film cast answers the interviewer</strong></a><br>
+<a href="https://x.com/pan_dot_hironi3/status/2129489337427567012">@pan_dot_hironi3</a> · <a href="#prompt-cast-interview">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cast-interview">Video</a><br>
+<sub>Black Falcon · 48s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cast-interview">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#death-on-the-dance-floor"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/6e91e61701718b19a42e99d219944c79ac0b808ed1ab4f5125ca1ac3295b1450.webp" alt="Death on the dance floor" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#death-on-the-dance-floor"><strong>Death on the dance floor</strong></a><br>
-<a href="https://x.com/PJaccetturo/status/2129977597060960366">@PJaccetturo</a> · <a href="#prompt-death-on-the-dance-floor">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#death-on-the-dance-floor">Video</a><br>
-<sub>HappyWan · 14s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#death-on-the-dance-floor">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#maternity-cover"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/eb8f4c5db16390aeab88bffebd77266e933049ae2483d9b0ec2215696d374504.webp" alt="Maternity cover" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#maternity-cover"><strong>Maternity cover</strong></a><br>
+<a href="https://x.com/TheRogueA1/status/2130048131639488541">@TheRogueA1</a> · <a href="#prompt-maternity-cover">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#maternity-cover">Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#maternity-cover">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-daisy-for-death"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/083aa7daeaaf442240c6eeee88be6acf9581eec956427b6d6a8b8fc7dbdad1fd.webp" alt="A daisy for Death" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-daisy-for-death"><strong>A daisy for Death</strong></a><br>
-<a href="https://x.com/PJaccetturo/status/2129977593625784754">@PJaccetturo</a> · <a href="#prompt-a-daisy-for-death">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-daisy-for-death">Video</a><br>
-<sub>HappyWan · 15s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-daisy-for-death">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pigeons-in-the-square"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/baa476935c0bf5aa21d1a61650baef94973129faf16b1affbb16637c2ef429f4.webp" alt="Pigeons in a stone courtyard" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pigeons-in-the-square"><strong>Pigeons in a stone courtyard</strong></a><br>
-<a href="https://x.com/mirochill/status/2128993313717944800">@mirochill</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pigeons-in-the-square">Watch Video</a><br>
-<sub>Black Falcon · 8s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pigeons-in-the-square">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#city-selfie"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/c178bd4f31cc1305a08b44cf67e420346ca8280dba8b567dcaf0bb98c20201c7.webp" alt="A red jacket and a city view" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#city-selfie"><strong>A red jacket and a city view</strong></a><br>
-<a href="https://x.com/mirochill/status/2128993313717944800">@mirochill</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#city-selfie">Watch Video</a><br>
-<sub>Black Falcon · 8s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#city-selfie">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#late-for-work"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/bf5bf5c23c2c6ba851ad7579dc1b4111d5a0b243a8aae244684c5595be9189f0.webp" alt="Late for work" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#late-for-work"><strong>Late for work</strong></a><br>
-<a href="https://x.com/Takaftxl3/status/2129578908769304944">@Takaftxl3</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#late-for-work">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#late-for-work">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-perfect-delivery"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/3119538aa8be30101e7a0ba93e4485bf7afd8de10ed037288963fe7809284be3.webp" alt="The perfect delivery" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-perfect-delivery"><strong>The perfect delivery</strong></a><br>
+<a href="https://x.com/bmx_ai13/status/2130108955171172435">@bmx_ai13</a> · <a href="#prompt-the-perfect-delivery">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-perfect-delivery">Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-perfect-delivery">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#face-off-rap"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b948320c2f101b9c3a7db1d9a0dc539b1490f364d6bd73c1c28b07f134dac94f.webp" alt="Rap battle in close-up" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#face-off-rap"><strong>Rap battle in close-up</strong></a><br>
-<a href="https://x.com/TomaAIbijo/status/2129583020357349420">@TomaAIbijo</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#face-off-rap">Watch Video</a><br>
-<sub>Black Falcon · 33s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#face-off-rap">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-red-paper-boat"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/adc98dfcdd93845e3d1db75f9a0c9430fbb2319898ad4136666dbdeb27906a35.webp" alt="A red paper boat" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-red-paper-boat"><strong>A red paper boat</strong></a><br>
+<a href="https://x.com/morphedai/status/2129986368831197639">@morphedai</a> · <a href="#prompt-a-red-paper-boat">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-red-paper-boat">Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-red-paper-boat">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#turkish-dialogue"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/893074c4e03501b98c10edb29fd2348e5c6dfe1de464f840c06dd928579f45ef.webp" alt="Turkish dialogue and changing accents" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#turkish-dialogue"><strong>Turkish dialogue and changing accents</strong></a><br>
-<a href="https://x.com/WolfRiccardo/status/2129571284648341779">@WolfRiccardo</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#turkish-dialogue">Watch Video</a><br>
-<sub>Black Falcon · 91s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#turkish-dialogue">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#gym-mirror-side-bends"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/71de729253cde993fa978927baf089c09de745ce734c831e17d289c955ee7401.webp" alt="Gym mirror side bends" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#gym-mirror-side-bends"><strong>Gym mirror side bends</strong></a><br>
+<a href="https://x.com/simonecanciello/status/2129991220868813283">@simonecanciello</a> · <a href="#prompt-gym-mirror-side-bends">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#gym-mirror-side-bends">Video</a><br>
+<sub>HappyWan · 10s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#gym-mirror-side-bends">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#torn-letter"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/8b8bc1ea746b550393a19d5db7afc3ff18e07efffbb0622d7b48d24b51a65ba3.webp" alt="A torn letter in the classroom" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#torn-letter"><strong>A torn letter in the classroom</strong></a><br>
-<a href="https://x.com/manibuildsAI/status/2129414405834338688">@manibuildsAI</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#torn-letter">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#torn-letter">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cat-fish-market"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/22204b4423040097582d76a9146375f48ea9bc8061417ae21650ec694b2c9a05.webp" alt="A cat escapes the fish market" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cat-fish-market"><strong>A cat escapes the fish market</strong></a><br>
-<a href="https://x.com/nesaivideo/status/2129506406588178848">@nesaivideo</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cat-fish-market">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cat-fish-market">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#street-fashion-dialogue"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/d27df292e7446f0e3745c176b9e0f8a8fd4b12839e7efe7701fcc75bf45ade39.webp" alt="A street conversation in Japanese" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#street-fashion-dialogue"><strong>A street conversation in Japanese</strong></a><br>
-<a href="https://x.com/ai6vyy/status/2129519503294038335">@ai6vyy</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#street-fashion-dialogue">Watch Video</a><br>
-<sub>Black Falcon · 20s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#street-fashion-dialogue">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#zombie-hair-salon"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2da27a0f4382e09fbdeca706572d34d85164c7739c7c63b10375574a89cf945f.webp" alt="The zombie hair salon" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#zombie-hair-salon"><strong>The zombie hair salon</strong></a><br>
-<a href="https://x.com/RootingTV/status/2129557995117809786">@RootingTV</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#zombie-hair-salon">Watch Video</a><br>
-<sub>Black Falcon · 71s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#zombie-hair-salon">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#jogging-past-the-brownstones"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/46f40a09f1f9db636dc2e5c3ff5e1b52af265c68cca7aff1646ff3d63697d703.webp" alt="Jogging past the brownstones" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#jogging-past-the-brownstones"><strong>Jogging past the brownstones</strong></a><br>
+<a href="https://x.com/Timmysofine/status/2130077632926548439">@Timmysofine</a> · <a href="#prompt-jogging-past-the-brownstones">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#jogging-past-the-brownstones">Video</a><br>
+<sub>HappyWan · 24s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#jogging-past-the-brownstones">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#explorer-in-ravine"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/feffdaf8b1ca8b11e59a69c5a5b826c748171d6c7278b6aec3f3a19564527e9b.webp" alt="A traveller in the narrow ravine" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#explorer-in-ravine"><strong>A traveller in the narrow ravine</strong></a><br>
-<a href="https://x.com/HuyLuongAI/status/2129567622245265754">@HuyLuongAI</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#explorer-in-ravine">Watch Video</a><br>
-<sub>Black Falcon · 15s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#explorer-in-ravine">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-day-before-the-wedding"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/1b23f4a9784e838b22b8eb852094edac0e5580b5f59c9821e21f5ec1a978929f.webp" alt="The day before the wedding" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-day-before-the-wedding"><strong>The day before the wedding</strong></a><br>
+<a href="https://x.com/morphedai/status/2129983974374298028">@morphedai</a> · <a href="#prompt-the-day-before-the-wedding">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-day-before-the-wedding">Video</a><br>
+<sub>HappyWan · 15s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-day-before-the-wedding">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ring-at-the-table"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/bcc6d62a153018488ff520de7a733fac5a8b6f7ddbf4d1b3d821a83280f0aa5f.webp" alt="A ring at the table" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ring-at-the-table"><strong>A ring at the table</strong></a><br>
-<a href="https://x.com/lanshu/status/2129165193540452539">@lanshu</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ring-at-the-table">Watch Video</a><br>
-<sub>Black Falcon · 42s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ring-at-the-table">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#death-on-the-dance-floor"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/6e91e61701718b19a42e99d219944c79ac0b808ed1ab4f5125ca1ac3295b1450.webp" alt="Death on the dance floor" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#death-on-the-dance-floor"><strong>Death on the dance floor</strong></a><br>
+<a href="https://x.com/PJaccetturo/status/2129977597060960366">@PJaccetturo</a> · <a href="#prompt-death-on-the-dance-floor">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#death-on-the-dance-floor">Video</a><br>
+<sub>HappyWan · 14s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#death-on-the-dance-floor">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cartel-dialogue"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a0e424472eb61bbb14aecc1428dd3595e47849e44c0b7aa754ed8324f12fbcde.webp" alt="A cartel conversation in Spanish" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cartel-dialogue"><strong>A cartel conversation in Spanish</strong></a><br>
-<a href="https://x.com/WolfRiccardo/status/2129273348915859697">@WolfRiccardo</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cartel-dialogue">Watch Video</a><br>
-<sub>Black Falcon · 35s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cartel-dialogue">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#snow-village-spaghetti"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b44e10349627b65643201a661952b84f8459fd0dbc49c438187bc0e6f4bd8b10.webp" alt="Spaghetti in the snow" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#snow-village-spaghetti"><strong>Spaghetti in the snow</strong></a><br>
-<a href="https://x.com/WolfRiccardo/status/2129295550906265806">@WolfRiccardo</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#snow-village-spaghetti">Watch Video</a><br>
-<sub>Black Falcon · 44s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#snow-village-spaghetti">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#beach-microdrama"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/80777e65986d1d5ecd9ea2c3e4af9c821b7b117120d86ee7ebbf6b7cacfe070f.webp" alt="A beachside microdrama" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#beach-microdrama"><strong>A beachside microdrama</strong></a><br>
-<a href="https://x.com/Boluwatifeolad7/status/2129637521256587552">@Boluwatifeolad7</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#beach-microdrama">Watch Video</a><br>
-<sub>Black Falcon · 28s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#beach-microdrama">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#market-interview"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/78e8c51943992339266a3ea453a29f33712ab7e5b1657c3f607097aa35dd84ea.webp" alt="Interview at a Turkish market" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#market-interview"><strong>Interview at a Turkish market</strong></a><br>
-<a href="https://x.com/ozansihay/status/2129662757406388320">@ozansihay</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#market-interview">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#market-interview">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-daisy-for-death"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/083aa7daeaaf442240c6eeee88be6acf9581eec956427b6d6a8b8fc7dbdad1fd.webp" alt="A daisy for Death" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-daisy-for-death"><strong>A daisy for Death</strong></a><br>
+<a href="https://x.com/PJaccetturo/status/2129977593625784754">@PJaccetturo</a> · <a href="#prompt-a-daisy-for-death">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-daisy-for-death">Video</a><br>
+<sub>HappyWan · 15s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-daisy-for-death">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#coffee-machine-roast"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2c2d9120b872f752c14432277f1627dc6a7cc53abeea3438a4846403e2957616.webp" alt="A roast by the coffee machine" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#coffee-machine-roast"><strong>A roast by the coffee machine</strong></a><br>
-<a href="https://x.com/OdinLovis/status/2129743877187985524">@OdinLovis</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#coffee-machine-roast">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#coffee-machine-roast">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pigeons-in-the-square"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/baa476935c0bf5aa21d1a61650baef94973129faf16b1affbb16637c2ef429f4.webp" alt="Pigeons in a stone courtyard" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pigeons-in-the-square"><strong>Pigeons in a stone courtyard</strong></a><br>
+<a href="https://x.com/mirochill/status/2128993313717944800">@mirochill</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pigeons-in-the-square">Watch Video</a><br>
+<sub>Black Falcon · 8s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pigeons-in-the-square">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#on-the-green-screen-stage"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a2cd02847b9928342eb23ecae3d73cede59c160935beda48278b9ad169d685e6.webp" alt="Between takes on a green-screen stage" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#on-the-green-screen-stage"><strong>Between takes on a green-screen stage</strong></a><br>
-<a href="https://x.com/nanyuan0412/status/2129086041940471850">@nanyuan0412</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#on-the-green-screen-stage">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#on-the-green-screen-stage">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#city-selfie"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/c178bd4f31cc1305a08b44cf67e420346ca8280dba8b567dcaf0bb98c20201c7.webp" alt="A red jacket and a city view" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#city-selfie"><strong>A red jacket and a city view</strong></a><br>
+<a href="https://x.com/mirochill/status/2128993313717944800">@mirochill</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#city-selfie">Watch Video</a><br>
+<sub>Black Falcon · 8s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#city-selfie">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#professors-dilemma"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2022c01391d4a85450127b46595924998a9f1a12b213eac326d0d341ababba12.webp" alt="The professor’s dilemma" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#professors-dilemma"><strong>The professor’s dilemma</strong></a><br>
-<a href="https://x.com/drjoetw/status/2129160764523155605">@drjoetw</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#professors-dilemma">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#professors-dilemma">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#table-cantina"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/74a0156790d52bcb8618522211191d6f94123bf37370b43d4fc69231d3f4da74.webp" alt="At the café table" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#table-cantina"><strong>At the café table</strong></a><br>
-<a href="https://x.com/manualdeia/status/2129576912897163762">@manualdeia</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#table-cantina">Watch Video</a><br>
-<sub>HappyWan · 10s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#table-cantina">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#watermelon-in-the-garden"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/601efaa7b5cb3ab59f6dcfc0de19dbf25294ca9dbc5c760c11d3bce9f7b6230d.webp" alt="A watermelon in the garden" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#watermelon-in-the-garden"><strong>A watermelon in the garden</strong></a><br>
-<a href="https://x.com/manualdeia/status/2129576912897163762">@manualdeia</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#watermelon-in-the-garden">Watch Video</a><br>
-<sub>HappyWan · 10s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#watermelon-in-the-garden">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#fishing-from-the-pier"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ce1c3208c406f822e17e30b8a3f382b909772849d0cbe10ef3ea561f526686c2.webp" alt="Fishing from a wooden pier" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#fishing-from-the-pier"><strong>Fishing from a wooden pier</strong></a><br>
-<a href="https://x.com/manualdeia/status/2129576912897163762">@manualdeia</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#fishing-from-the-pier">Watch Video</a><br>
-<sub>HappyWan · 10s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#fishing-from-the-pier">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#late-for-work"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/bf5bf5c23c2c6ba851ad7579dc1b4111d5a0b243a8aae244684c5595be9189f0.webp" alt="Late for work" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#late-for-work"><strong>Late for work</strong></a><br>
+<a href="https://x.com/Takaftxl3/status/2129578908769304944">@Takaftxl3</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#late-for-work">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#late-for-work">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#midnight-neighbours"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/f1268a179685b8494a2a4b0a8d88952c1114f7a53d3d71d05d637ccf726a132c.webp" alt="The neighbours at midnight" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#midnight-neighbours"><strong>The neighbours at midnight</strong></a><br>
-<a href="https://x.com/marco_a_b_c/status/2129697895657902267">@marco_a_b_c</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#midnight-neighbours">Watch Video</a><br>
-<sub>HappyWan · 31s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#midnight-neighbours">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#face-off-rap"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b948320c2f101b9c3a7db1d9a0dc539b1490f364d6bd73c1c28b07f134dac94f.webp" alt="Rap battle in close-up" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#face-off-rap"><strong>Rap battle in close-up</strong></a><br>
+<a href="https://x.com/TomaAIbijo/status/2129583020357349420">@TomaAIbijo</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#face-off-rap">Watch Video</a><br>
+<sub>Black Falcon · 33s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#face-off-rap">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#last-summer-camera"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9bb723bc9089cffa8f9ec22eb28b5767f1c2598919e086221fe2c4072fc04528.webp" alt="The last photograph of summer" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#last-summer-camera"><strong>The last photograph of summer</strong></a><br>
-<a href="https://x.com/joshesye/status/2129787528223801817">@joshesye</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#last-summer-camera">Watch Video</a><br>
-<sub>Black Falcon · 42s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#last-summer-camera">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#turkish-dialogue"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/893074c4e03501b98c10edb29fd2348e5c6dfe1de464f840c06dd928579f45ef.webp" alt="Turkish dialogue and changing accents" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#turkish-dialogue"><strong>Turkish dialogue and changing accents</strong></a><br>
+<a href="https://x.com/WolfRiccardo/status/2129571284648341779">@WolfRiccardo</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#turkish-dialogue">Watch Video</a><br>
+<sub>Black Falcon · 91s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#turkish-dialogue">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#welcome-to-california"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/6fa050268997738d5a8c1104123ea2ea503c348c54ecb3b1c77ff0a836bb80d9.webp" alt="Welcome to California" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#welcome-to-california"><strong>Welcome to California</strong></a><br>
-<a href="https://x.com/ChrisGwinnLA/status/2129799751860457832">@ChrisGwinnLA</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#welcome-to-california">Watch Video</a><br>
-<sub>HappyWan · 40s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#welcome-to-california">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pastel-dance-line"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2b8058f03fd2dc565fe0f1bd0f7d8004b221a6a790d003de57625b1e56d3a05c.webp" alt="A dance line in pastels" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pastel-dance-line"><strong>A dance line in pastels</strong></a><br>
-<a href="https://x.com/AI__TSUBAKI/status/2129801141060005914">@AI__TSUBAKI</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pastel-dance-line">Watch Video</a><br>
-<sub>Black Falcon · 15s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pastel-dance-line">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ten-marks-at-the-door"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/209cabcc0428c4409943a2c002ee18dbb0ccc46a81722f28f69d6526021d436a.webp" alt="Ten marks at the disco door" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ten-marks-at-the-door"><strong>Ten marks at the disco door</strong></a><br>
-<a href="https://x.com/marco_a_b_c/status/2129806723720318986">@marco_a_b_c</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ten-marks-at-the-door">Watch Video</a><br>
-<sub>HappyWan · 35s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ten-marks-at-the-door">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#battle-heart"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/06381c50df725b92c6522adc40e9b69d91bee466dd6b98ae798fd0c8fcc0d6fd.webp" alt="Battle Heart" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#battle-heart"><strong>Battle Heart</strong></a><br>
-<a href="https://www.youtube.com/watch?v=IbpxETJMeVQ">@Arkatech1</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#battle-heart">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#battle-heart">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#torn-letter"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/8b8bc1ea746b550393a19d5db7afc3ff18e07efffbb0622d7b48d24b51a65ba3.webp" alt="A torn letter in the classroom" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#torn-letter"><strong>A torn letter in the classroom</strong></a><br>
+<a href="https://x.com/manibuildsAI/status/2129414405834338688">@manibuildsAI</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#torn-letter">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#torn-letter">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cafe-window"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/78b75a3bf6c4663a9b7a561a29e3ce5e765dc1de817b9d65372d6480b009d3b3.webp" alt="By the café window" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cafe-window"><strong>By the café window</strong></a><br>
-<a href="https://www.bilibili.com/video/BV1mrCMzbEWs/">Silas小羽日记A</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cafe-window">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cafe-window">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cat-fish-market"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/22204b4423040097582d76a9146375f48ea9bc8061417ae21650ec694b2c9a05.webp" alt="A cat escapes the fish market" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cat-fish-market"><strong>A cat escapes the fish market</strong></a><br>
+<a href="https://x.com/nesaivideo/status/2129506406588178848">@nesaivideo</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cat-fish-market">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cat-fish-market">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#winter-awakening"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ac86ac3539c8508b0ae0126f38ce1ae5136f5264dae65f7bfe3610d4abcb0b4d.webp" alt="Awakening in the woods" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#winter-awakening"><strong>Awakening in the woods</strong></a><br>
-<a href="https://x.com/MaAyyoub/status/2129400549837525391">@MaAyyoub</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#winter-awakening">Watch Video</a><br>
-<sub>Black Falcon · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#winter-awakening">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#street-fashion-dialogue"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/d27df292e7446f0e3745c176b9e0f8a8fd4b12839e7efe7701fcc75bf45ade39.webp" alt="A street conversation in Japanese" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#street-fashion-dialogue"><strong>A street conversation in Japanese</strong></a><br>
+<a href="https://x.com/ai6vyy/status/2129519503294038335">@ai6vyy</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#street-fashion-dialogue">Watch Video</a><br>
+<sub>Black Falcon · 20s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#street-fashion-dialogue">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#late-night-diner"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a24b1eb43b08f7a22d141c255f5ae298d81a903f800826d03b72feb32e8e04a5.webp" alt="A conversation at the diner" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#late-night-diner"><strong>A conversation at the diner</strong></a><br>
-<a href="https://x.com/ailker/status/2129232924033839531">@ailker</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#late-night-diner">Watch Video</a><br>
-<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#late-night-diner">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-pink-sock"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cb85ae946617ce8f40b7c1861d26b1483517cd001b8c86b5f04b6a5e7f896c7f.webp" alt="The pink sock wins" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-pink-sock"><strong>The pink sock wins</strong></a><br>
-<a href="https://x.com/marco_a_b_c/status/2129710396877783331">@marco_a_b_c</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-pink-sock">Watch Video</a><br>
-<sub>HappyWan · 31s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-pink-sock">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#three-dancers-one-song"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0bd5b11515e9f6bd81c3c5e568dd42f898266c8dc11eb3851bddb37f1511a198.webp" alt="Three dancers, one song" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#three-dancers-one-song"><strong>Three dancers, one song</strong></a><br>
-<a href="https://x.com/DeepForest_Inc/status/2129831284591775938">@DeepForest_Inc</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#three-dancers-one-song">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#three-dancers-one-song">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#shelter-in-the-snow"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b19332beaf3625452facc6568712a61d83a0d3942b9459e4df3330b553b47461.webp" alt="Shelter in the snow" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#shelter-in-the-snow"><strong>Shelter in the snow</strong></a><br>
-<a href="https://x.com/woleswoosh/status/2129462768378245605">@woleswoosh</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#shelter-in-the-snow">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#shelter-in-the-snow">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#zombie-hair-salon"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2da27a0f4382e09fbdeca706572d34d85164c7739c7c63b10375574a89cf945f.webp" alt="The zombie hair salon" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#zombie-hair-salon"><strong>The zombie hair salon</strong></a><br>
+<a href="https://x.com/RootingTV/status/2129557995117809786">@RootingTV</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#zombie-hair-salon">Watch Video</a><br>
+<sub>Black Falcon · 71s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#zombie-hair-salon">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#two-friends-on-the-sofa"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/1d7dcd55a3c3891c750147e7d487e5edb851a8e596f47ff80fc105304eff76aa.webp" alt="Two friends on the sofa" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#two-friends-on-the-sofa"><strong>Two friends on the sofa</strong></a><br>
-<a href="https://x.com/Delroy715/status/2129561390046384198">@Delroy715</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#two-friends-on-the-sofa">Watch Video</a><br>
-<sub>Black Falcon · 26s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#two-friends-on-the-sofa">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#explorer-in-ravine"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/feffdaf8b1ca8b11e59a69c5a5b826c748171d6c7278b6aec3f3a19564527e9b.webp" alt="A traveller in the narrow ravine" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#explorer-in-ravine"><strong>A traveller in the narrow ravine</strong></a><br>
+<a href="https://x.com/HuyLuongAI/status/2129567622245265754">@HuyLuongAI</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#explorer-in-ravine">Watch Video</a><br>
+<sub>Black Falcon · 15s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#explorer-in-ravine">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#on-the-green-lit-mic"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0189edee1ea6712a8d1c9cf894954825f2c518ab66da9c4ba86ae62da30c1ea8.webp" alt="On the green-lit mic" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#on-the-green-lit-mic"><strong>On the green-lit mic</strong></a><br>
-<a href="https://x.com/varien/status/2130025219825754277">@varien</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#on-the-green-lit-mic">Watch Video</a><br>
-<sub>HappyWan · 39s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#on-the-green-lit-mic">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ring-at-the-table"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/bcc6d62a153018488ff520de7a733fac5a8b6f7ddbf4d1b3d821a83280f0aa5f.webp" alt="A ring at the table" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ring-at-the-table"><strong>A ring at the table</strong></a><br>
+<a href="https://x.com/lanshu/status/2129165193540452539">@lanshu</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ring-at-the-table">Watch Video</a><br>
+<sub>Black Falcon · 42s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ring-at-the-table">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-red-scarf-at-the-bus-stop"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/7c02b13fb11efc4f209c2acbe29bf715d3fb29f6422395db4142f69af20151b4.webp" alt="The red scarf at the bus stop" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-red-scarf-at-the-bus-stop"><strong>The red scarf at the bus stop</strong></a><br>
-<a href="https://x.com/Takaftxl3/status/2130079042770735341">@Takaftxl3</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-red-scarf-at-the-bus-stop">Watch Video</a><br>
-<sub>HappyWan · 32s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-red-scarf-at-the-bus-stop">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lamb-in-a-whiteout"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b9518dbe595a51d837f9b72bdac9cf4eb6ba5405bb8ee7f6fd9088d96ae2cc77.webp" alt="Lamb in a whiteout" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lamb-in-a-whiteout"><strong>Lamb in a whiteout</strong></a><br>
-<a href="https://x.com/angeldot_/status/2129985495585390714">@angeldot_</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lamb-in-a-whiteout">Watch Video</a><br>
-<sub>HappyWan · 33s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lamb-in-a-whiteout">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#peach-soda"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e8d8ef4a3ad3dfca1f635ac5807431782a0ff89ed224a8e80b4331e62563ae4b.webp" alt="Peach Soda" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#peach-soda"><strong>Peach Soda</strong></a><br>
-<a href="https://x.com/oden_ai_ai/status/2130109638641349074">@oden_ai_ai</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#peach-soda">Watch Video</a><br>
-<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#peach-soda">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-day-out-in-the-city"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/3ae61f0df8632d253810f8dcc0e7e4ee9b1d7b7bea529733f6298e44fb3090a1.webp" alt="A day out in the city" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-day-out-in-the-city"><strong>A day out in the city</strong></a><br>
-<a href="https://x.com/iX00AI/status/2130106167032779131">@iX00AI</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-day-out-in-the-city">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#a-day-out-in-the-city">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cartel-dialogue"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a0e424472eb61bbb14aecc1428dd3595e47849e44c0b7aa754ed8324f12fbcde.webp" alt="A cartel conversation in Spanish" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cartel-dialogue"><strong>A cartel conversation in Spanish</strong></a><br>
+<a href="https://x.com/WolfRiccardo/status/2129273348915859697">@WolfRiccardo</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cartel-dialogue">Watch Video</a><br>
+<sub>Black Falcon · 35s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cartel-dialogue">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lessons-in-the-courtyard"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a381a0df3bc1076247c90b1301d4302b7e1ed534c37bb79060fec49bee3d5556.webp" alt="Lessons in the courtyard" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lessons-in-the-courtyard"><strong>Lessons in the courtyard</strong></a><br>
-<a href="https://x.com/manushak17/status/2130109102537748724">@manushak17</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lessons-in-the-courtyard">Watch Video</a><br>
-<sub>HappyWan · 31s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lessons-in-the-courtyard">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#snow-village-spaghetti"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b44e10349627b65643201a661952b84f8459fd0dbc49c438187bc0e6f4bd8b10.webp" alt="Spaghetti in the snow" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#snow-village-spaghetti"><strong>Spaghetti in the snow</strong></a><br>
+<a href="https://x.com/WolfRiccardo/status/2129295550906265806">@WolfRiccardo</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#snow-village-spaghetti">Watch Video</a><br>
+<sub>Black Falcon · 44s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#snow-village-spaghetti">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#supper-by-the-lagoon"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5e0222b6131b5f0a8c8cbe6944dbb4d21e97e8887b34dfa71eac223736503554.webp" alt="Supper by the lagoon" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#supper-by-the-lagoon"><strong>Supper by the lagoon</strong></a><br>
-<a href="https://x.com/Bianca_AIart_mu/status/2130116449067024645">@Bianca_AIart_mu</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#supper-by-the-lagoon">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#supper-by-the-lagoon">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#beach-microdrama"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/80777e65986d1d5ecd9ea2c3e4af9c821b7b117120d86ee7ebbf6b7cacfe070f.webp" alt="A beachside microdrama" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#beach-microdrama"><strong>A beachside microdrama</strong></a><br>
+<a href="https://x.com/Boluwatifeolad7/status/2129637521256587552">@Boluwatifeolad7</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#beach-microdrama">Watch Video</a><br>
+<sub>Black Falcon · 28s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#beach-microdrama">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ribbon-in-the-night-fog"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/1691bb43582c92e43a25b56f68e87310ee6e5c156cc41c2929cd53369bd61be8.webp" alt="Ribbon in the night fog" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ribbon-in-the-night-fog"><strong>Ribbon in the night fog</strong></a><br>
-<a href="https://x.com/oden_ai_ai/status/2130118512962355282">@oden_ai_ai</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ribbon-in-the-night-fog">Watch Video</a><br>
-<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ribbon-in-the-night-fog">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#market-interview"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/78e8c51943992339266a3ea453a29f33712ab7e5b1657c3f607097aa35dd84ea.webp" alt="Interview at a Turkish market" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#market-interview"><strong>Interview at a Turkish market</strong></a><br>
+<a href="https://x.com/ozansihay/status/2129662757406388320">@ozansihay</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#market-interview">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#market-interview">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lanterns-at-the-night-market"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2a1f8b896c81ec6a439f984e9a70becf9afc0820cd7360a1180287cded9983a7.webp" alt="Lanterns at the night market" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lanterns-at-the-night-market"><strong>Lanterns at the night market</strong></a><br>
-<a href="https://x.com/SOUTSULab/status/2130120680318628324">@SOUTSULab</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lanterns-at-the-night-market">Watch Video</a><br>
-<sub>HappyWan · 32s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lanterns-at-the-night-market">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#coffee-machine-roast"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2c2d9120b872f752c14432277f1627dc6a7cc53abeea3438a4846403e2957616.webp" alt="A roast by the coffee machine" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#coffee-machine-roast"><strong>A roast by the coffee machine</strong></a><br>
+<a href="https://x.com/OdinLovis/status/2129743877187985524">@OdinLovis</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#coffee-machine-roast">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#coffee-machine-roast">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#on-the-green-screen-stage"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a2cd02847b9928342eb23ecae3d73cede59c160935beda48278b9ad169d685e6.webp" alt="Between takes on a green-screen stage" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#on-the-green-screen-stage"><strong>Between takes on a green-screen stage</strong></a><br>
+<a href="https://x.com/nanyuan0412/status/2129086041940471850">@nanyuan0412</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#on-the-green-screen-stage">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#on-the-green-screen-stage">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#professors-dilemma"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2022c01391d4a85450127b46595924998a9f1a12b213eac326d0d341ababba12.webp" alt="The professor’s dilemma" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#professors-dilemma"><strong>The professor’s dilemma</strong></a><br>
+<a href="https://x.com/drjoetw/status/2129160764523155605">@drjoetw</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#professors-dilemma">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#professors-dilemma">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#table-cantina"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/74a0156790d52bcb8618522211191d6f94123bf37370b43d4fc69231d3f4da74.webp" alt="At the café table" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#table-cantina"><strong>At the café table</strong></a><br>
+<a href="https://x.com/manualdeia/status/2129576912897163762">@manualdeia</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#table-cantina">Watch Video</a><br>
+<sub>HappyWan · 10s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#table-cantina">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#watermelon-in-the-garden"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/601efaa7b5cb3ab59f6dcfc0de19dbf25294ca9dbc5c760c11d3bce9f7b6230d.webp" alt="A watermelon in the garden" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#watermelon-in-the-garden"><strong>A watermelon in the garden</strong></a><br>
+<a href="https://x.com/manualdeia/status/2129576912897163762">@manualdeia</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#watermelon-in-the-garden">Watch Video</a><br>
+<sub>HappyWan · 10s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#watermelon-in-the-garden">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#fishing-from-the-pier"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ce1c3208c406f822e17e30b8a3f382b909772849d0cbe10ef3ea561f526686c2.webp" alt="Fishing from a wooden pier" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#fishing-from-the-pier"><strong>Fishing from a wooden pier</strong></a><br>
+<a href="https://x.com/manualdeia/status/2129576912897163762">@manualdeia</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#fishing-from-the-pier">Watch Video</a><br>
+<sub>HappyWan · 10s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#fishing-from-the-pier">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#midnight-neighbours"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/f1268a179685b8494a2a4b0a8d88952c1114f7a53d3d71d05d637ccf726a132c.webp" alt="The neighbours at midnight" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#midnight-neighbours"><strong>The neighbours at midnight</strong></a><br>
+<a href="https://x.com/marco_a_b_c/status/2129697895657902267">@marco_a_b_c</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#midnight-neighbours">Watch Video</a><br>
+<sub>HappyWan · 31s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#midnight-neighbours">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#last-summer-camera"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9bb723bc9089cffa8f9ec22eb28b5767f1c2598919e086221fe2c4072fc04528.webp" alt="The last photograph of summer" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#last-summer-camera"><strong>The last photograph of summer</strong></a><br>
+<a href="https://x.com/joshesye/status/2129787528223801817">@joshesye</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#last-summer-camera">Watch Video</a><br>
+<sub>Black Falcon · 42s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#last-summer-camera">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#welcome-to-california"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/6fa050268997738d5a8c1104123ea2ea503c348c54ecb3b1c77ff0a836bb80d9.webp" alt="Welcome to California" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#welcome-to-california"><strong>Welcome to California</strong></a><br>
+<a href="https://x.com/ChrisGwinnLA/status/2129799751860457832">@ChrisGwinnLA</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#welcome-to-california">Watch Video</a><br>
+<sub>HappyWan · 40s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#welcome-to-california">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pastel-dance-line"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2b8058f03fd2dc565fe0f1bd0f7d8004b221a6a790d003de57625b1e56d3a05c.webp" alt="A dance line in pastels" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pastel-dance-line"><strong>A dance line in pastels</strong></a><br>
+<a href="https://x.com/AI__TSUBAKI/status/2129801141060005914">@AI__TSUBAKI</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pastel-dance-line">Watch Video</a><br>
+<sub>Black Falcon · 15s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pastel-dance-line">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ten-marks-at-the-door"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/209cabcc0428c4409943a2c002ee18dbb0ccc46a81722f28f69d6526021d436a.webp" alt="Ten marks at the disco door" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ten-marks-at-the-door"><strong>Ten marks at the disco door</strong></a><br>
+<a href="https://x.com/marco_a_b_c/status/2129806723720318986">@marco_a_b_c</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ten-marks-at-the-door">Watch Video</a><br>
+<sub>HappyWan · 35s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ten-marks-at-the-door">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#battle-heart"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/06381c50df725b92c6522adc40e9b69d91bee466dd6b98ae798fd0c8fcc0d6fd.webp" alt="Battle Heart" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#battle-heart"><strong>Battle Heart</strong></a><br>
+<a href="https://www.youtube.com/watch?v=IbpxETJMeVQ">@Arkatech1</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#battle-heart">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#battle-heart">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cafe-window"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/78b75a3bf6c4663a9b7a561a29e3ce5e765dc1de817b9d65372d6480b009d3b3.webp" alt="By the café window" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cafe-window"><strong>By the café window</strong></a><br>
+<a href="https://www.bilibili.com/video/BV1mrCMzbEWs/">Silas小羽日记A</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cafe-window">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cafe-window">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#winter-awakening"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ac86ac3539c8508b0ae0126f38ce1ae5136f5264dae65f7bfe3610d4abcb0b4d.webp" alt="Awakening in the woods" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#winter-awakening"><strong>Awakening in the woods</strong></a><br>
+<a href="https://x.com/MaAyyoub/status/2129400549837525391">@MaAyyoub</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#winter-awakening">Watch Video</a><br>
+<sub>Black Falcon · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#winter-awakening">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#late-night-diner"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a24b1eb43b08f7a22d141c255f5ae298d81a903f800826d03b72feb32e8e04a5.webp" alt="A conversation at the diner" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#late-night-diner"><strong>A conversation at the diner</strong></a><br>
+<a href="https://x.com/ailker/status/2129232924033839531">@ailker</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#late-night-diner">Watch Video</a><br>
+<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#late-night-diner">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-pink-sock"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cb85ae946617ce8f40b7c1861d26b1483517cd001b8c86b5f04b6a5e7f896c7f.webp" alt="The pink sock wins" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-pink-sock"><strong>The pink sock wins</strong></a><br>
+<a href="https://x.com/marco_a_b_c/status/2129710396877783331">@marco_a_b_c</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-pink-sock">Watch Video</a><br>
+<sub>HappyWan · 31s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-pink-sock">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#three-dancers-one-song"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0bd5b11515e9f6bd81c3c5e568dd42f898266c8dc11eb3851bddb37f1511a198.webp" alt="Three dancers, one song" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#three-dancers-one-song"><strong>Three dancers, one song</strong></a><br>
+<a href="https://x.com/DeepForest_Inc/status/2129831284591775938">@DeepForest_Inc</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#three-dancers-one-song">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#three-dancers-one-song">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#shelter-in-the-snow"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b19332beaf3625452facc6568712a61d83a0d3942b9459e4df3330b553b47461.webp" alt="Shelter in the snow" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#shelter-in-the-snow"><strong>Shelter in the snow</strong></a><br>
+<a href="https://x.com/woleswoosh/status/2129462768378245605">@woleswoosh</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#shelter-in-the-snow">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#shelter-in-the-snow">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#two-friends-on-the-sofa"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/1d7dcd55a3c3891c750147e7d487e5edb851a8e596f47ff80fc105304eff76aa.webp" alt="Two friends on the sofa" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#two-friends-on-the-sofa"><strong>Two friends on the sofa</strong></a><br>
+<a href="https://x.com/Delroy715/status/2129561390046384198">@Delroy715</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#two-friends-on-the-sofa">Watch Video</a><br>
+<sub>Black Falcon · 26s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#two-friends-on-the-sofa">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#on-the-green-lit-mic"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0189edee1ea6712a8d1c9cf894954825f2c518ab66da9c4ba86ae62da30c1ea8.webp" alt="On the green-lit mic" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#on-the-green-lit-mic"><strong>On the green-lit mic</strong></a><br>
+<a href="https://x.com/varien/status/2130025219825754277">@varien</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#on-the-green-lit-mic">Watch Video</a><br>
+<sub>HappyWan · 39s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#on-the-green-lit-mic">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-red-scarf-at-the-bus-stop"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/7c02b13fb11efc4f209c2acbe29bf715d3fb29f6422395db4142f69af20151b4.webp" alt="The red scarf at the bus stop" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-red-scarf-at-the-bus-stop"><strong>The red scarf at the bus stop</strong></a><br>
+<a href="https://x.com/Takaftxl3/status/2130079042770735341">@Takaftxl3</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-red-scarf-at-the-bus-stop">Watch Video</a><br>
+<sub>HappyWan · 32s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-red-scarf-at-the-bus-stop">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lamb-in-a-whiteout"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b9518dbe595a51d837f9b72bdac9cf4eb6ba5405bb8ee7f6fd9088d96ae2cc77.webp" alt="Lamb in a whiteout" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lamb-in-a-whiteout"><strong>Lamb in a whiteout</strong></a><br>
+<a href="https://x.com/angeldot_/status/2129985495585390714">@angeldot_</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lamb-in-a-whiteout">Watch Video</a><br>
+<sub>HappyWan · 33s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lamb-in-a-whiteout">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#peach-soda"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e8d8ef4a3ad3dfca1f635ac5807431782a0ff89ed224a8e80b4331e62563ae4b.webp" alt="Peach Soda" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#peach-soda"><strong>Peach Soda</strong></a><br>
+<a href="https://x.com/oden_ai_ai/status/2130109638641349074">@oden_ai_ai</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#peach-soda">Watch Video</a><br>
+<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#peach-soda">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-day-out-in-the-city"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/3ae61f0df8632d253810f8dcc0e7e4ee9b1d7b7bea529733f6298e44fb3090a1.webp" alt="A day out in the city" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-day-out-in-the-city"><strong>A day out in the city</strong></a><br>
+<a href="https://x.com/iX00AI/status/2130106167032779131">@iX00AI</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-day-out-in-the-city">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#a-day-out-in-the-city">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lessons-in-the-courtyard"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a381a0df3bc1076247c90b1301d4302b7e1ed534c37bb79060fec49bee3d5556.webp" alt="Lessons in the courtyard" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lessons-in-the-courtyard"><strong>Lessons in the courtyard</strong></a><br>
+<a href="https://x.com/manushak17/status/2130109102537748724">@manushak17</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lessons-in-the-courtyard">Watch Video</a><br>
+<sub>HappyWan · 31s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lessons-in-the-courtyard">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#supper-by-the-lagoon"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5e0222b6131b5f0a8c8cbe6944dbb4d21e97e8887b34dfa71eac223736503554.webp" alt="Supper by the lagoon" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#supper-by-the-lagoon"><strong>Supper by the lagoon</strong></a><br>
+<a href="https://x.com/Bianca_AIart_mu/status/2130116449067024645">@Bianca_AIart_mu</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#supper-by-the-lagoon">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#supper-by-the-lagoon">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ribbon-in-the-night-fog"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/1691bb43582c92e43a25b56f68e87310ee6e5c156cc41c2929cd53369bd61be8.webp" alt="Ribbon in the night fog" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ribbon-in-the-night-fog"><strong>Ribbon in the night fog</strong></a><br>
+<a href="https://x.com/oden_ai_ai/status/2130118512962355282">@oden_ai_ai</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ribbon-in-the-night-fog">Watch Video</a><br>
+<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ribbon-in-the-night-fog">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lanterns-at-the-night-market"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2a1f8b896c81ec6a439f984e9a70becf9afc0820cd7360a1180287cded9983a7.webp" alt="Lanterns at the night market" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lanterns-at-the-night-market"><strong>Lanterns at the night market</strong></a><br>
+<a href="https://x.com/SOUTSULab/status/2130120680318628324">@SOUTSULab</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lanterns-at-the-night-market">Watch Video</a><br>
+<sub>HappyWan · 32s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lanterns-at-the-night-market">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
@@ -834,242 +834,242 @@ Source-backed **HappyWan** (formerly **Black Falcon** in Higgsfield Arena; commu
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mech-at-the-intersection"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/80bd0e7130f14a1ee7111f4fb6b3983535e9d56d2f91e78b46cc814deba21b7e.webp" alt="Mech and kaiju at a San Francisco intersection" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mech-at-the-intersection"><strong>Mech and kaiju at a San Francisco intersection</strong></a><br>
-<a href="https://x.com/adilinthewild/status/2129363479937405438">@adilinthewild</a> · <a href="#prompt-mech-at-the-intersection">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mech-at-the-intersection">Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mech-at-the-intersection">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mech-at-the-intersection"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/80bd0e7130f14a1ee7111f4fb6b3983535e9d56d2f91e78b46cc814deba21b7e.webp" alt="Mech and kaiju at a San Francisco intersection" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mech-at-the-intersection"><strong>Mech and kaiju at a San Francisco intersection</strong></a><br>
+<a href="https://x.com/adilinthewild/status/2129363479937405438">@adilinthewild</a> · <a href="#prompt-mech-at-the-intersection">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mech-at-the-intersection">Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mech-at-the-intersection">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pink-headphones"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/4687182efda1df004bebec696bf67b4c195b179f7087d9a3e3e784fe90e7157f.webp" alt="Pink headphones in a flooded cavern" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pink-headphones"><strong>Pink headphones in a flooded cavern</strong></a><br>
-<a href="https://x.com/axultan/status/2129375101103784168">@axultan</a> · <a href="#prompt-pink-headphones">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pink-headphones">Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pink-headphones">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pink-headphones"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/4687182efda1df004bebec696bf67b4c195b179f7087d9a3e3e784fe90e7157f.webp" alt="Pink headphones in a flooded cavern" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pink-headphones"><strong>Pink headphones in a flooded cavern</strong></a><br>
+<a href="https://x.com/axultan/status/2129375101103784168">@axultan</a> · <a href="#prompt-pink-headphones">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pink-headphones">Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pink-headphones">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#monster-handheld"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/d0df68b2de61ac61c2e74616cc843de69965644ba627888a0d195a9e04e897e0.webp" alt="Monster attack on a handheld camera" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#monster-handheld"><strong>Monster attack on a handheld camera</strong></a><br>
-<a href="https://x.com/peter6759/status/2129167970412929462">@peter6759</a> · <a href="#prompt-monster-handheld">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#monster-handheld">Video</a><br>
-<sub>Black Falcon · 21s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#monster-handheld">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#frost-god"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a2d3b4a15928ae37aa68fa2d7f6e893f8e4d700f2fa528ec40bad42f558d2ca4.webp" alt="The Frost God awakens" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#frost-god"><strong>The Frost God awakens</strong></a><br>
-<a href="https://x.com/bmx_ai13/status/2129209861837902157">@bmx_ai13</a> · <a href="#prompt-frost-god">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#frost-god">Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#frost-god">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-over-the-city"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/270a39f784da83d858c2c7f887d9d29027a3506f4cd11959670692bfcd8d29ab.webp" alt="Dragon over the ruined city" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-over-the-city"><strong>Dragon over the ruined city</strong></a><br>
-<a href="https://x.com/adilinthewild/status/2129721506502791650">@adilinthewild</a> · <a href="#prompt-dragon-over-the-city">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-over-the-city">Video</a><br>
-<sub>Black Falcon · 43s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-over-the-city">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#neon-flight-to-orbit"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/6c28c89af22f83f2eec0c43b573a95f0836ad48595d607ec25dde4103b495855.webp" alt="From neon streets to orbit" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#neon-flight-to-orbit"><strong>From neon streets to orbit</strong></a><br>
-<a href="https://x.com/shitunote/status/2129118308989616544">@shitunote</a> · <a href="#prompt-neon-flight-to-orbit">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#neon-flight-to-orbit">Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#neon-flight-to-orbit">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#monster-handheld"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/d0df68b2de61ac61c2e74616cc843de69965644ba627888a0d195a9e04e897e0.webp" alt="Monster attack on a handheld camera" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#monster-handheld"><strong>Monster attack on a handheld camera</strong></a><br>
+<a href="https://x.com/peter6759/status/2129167970412929462">@peter6759</a> · <a href="#prompt-monster-handheld">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#monster-handheld">Video</a><br>
+<sub>Black Falcon · 21s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#monster-handheld">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#robot-in-the-dust"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/58a45870ae242c75cfaa456862c66ee821a334becad6d7944add91f46ff7c1f9.webp" alt="Something moves in the dust" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#robot-in-the-dust"><strong>Something moves in the dust</strong></a><br>
-<a href="https://x.com/caravfxaigc/status/2129198755140468867">@caravfxaigc</a> · <a href="#prompt-robot-in-the-dust">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#robot-in-the-dust">Video</a><br>
-<sub>Black Falcon · 39s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#robot-in-the-dust">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#frost-god"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a2d3b4a15928ae37aa68fa2d7f6e893f8e4d700f2fa528ec40bad42f558d2ca4.webp" alt="The Frost God awakens" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#frost-god"><strong>The Frost God awakens</strong></a><br>
+<a href="https://x.com/bmx_ai13/status/2129209861837902157">@bmx_ai13</a> · <a href="#prompt-frost-god">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#frost-god">Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#frost-god">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#sandstorm-reunion"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/4090a81ef081ada1c264b75ac11a5d73547e713a56a198470367249ee8f28c28.webp" alt="A reunion in a sandstorm" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#sandstorm-reunion"><strong>A reunion in a sandstorm</strong></a><br>
-<a href="https://x.com/purrdoom/status/2129330451081056282">@purrdoom</a> · <a href="#prompt-sandstorm-reunion">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#sandstorm-reunion">Video</a><br>
-<sub>Black Falcon · 26s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#sandstorm-reunion">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-over-the-city"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/270a39f784da83d858c2c7f887d9d29027a3506f4cd11959670692bfcd8d29ab.webp" alt="Dragon over the ruined city" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-over-the-city"><strong>Dragon over the ruined city</strong></a><br>
+<a href="https://x.com/adilinthewild/status/2129721506502791650">@adilinthewild</a> · <a href="#prompt-dragon-over-the-city">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-over-the-city">Video</a><br>
+<sub>Black Falcon · 43s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-over-the-city">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#giants-on-the-canal"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/74420fa6d10e2f9d4dba47a24516b4f2c6435396d9a14b63a334e8fee5102c6c.webp" alt="Giants on the canal" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#giants-on-the-canal"><strong>Giants on the canal</strong></a><br>
-<a href="https://x.com/mi7_crypto/status/2130094570792997361">@mi7_crypto</a> · <a href="#prompt-giants-on-the-canal">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#giants-on-the-canal">Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#giants-on-the-canal">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#spider-at-the-port"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9003933b00efa985901d1ed2c54a932971decb742cb876f5af65f32afbeb2134.webp" alt="Giant spider at the container port" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#spider-at-the-port"><strong>Giant spider at the container port</strong></a><br>
-<a href="https://x.com/chetaslua/status/2128974830699749835">@chetaslua</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#spider-at-the-port">Watch Video</a><br>
-<sub>Black Falcon · 21s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#spider-at-the-port">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ruins-to-cavern"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/6af8716863826c2ef05ae078eb57c0baa6f44fb092da7035ce3efd8e6466b644.webp" alt="From the ruined street to the cavern" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ruins-to-cavern"><strong>From the ruined street to the cavern</strong></a><br>
-<a href="https://x.com/pankajkumar_dev/status/2128975517542211618">@pankajkumar_dev</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ruins-to-cavern">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ruins-to-cavern">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#creature-on-main-street"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/3d7ed4a16d983082592dd289627a7445f60a2a71ebe67cabcca6384831edf802.webp" alt="A creature above the crowd" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#creature-on-main-street"><strong>A creature above the crowd</strong></a><br>
-<a href="https://x.com/VraserX/status/2129109269043610049">@VraserX</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#creature-on-main-street">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#creature-on-main-street">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#neon-flight-to-orbit"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/6c28c89af22f83f2eec0c43b573a95f0836ad48595d607ec25dde4103b495855.webp" alt="From neon streets to orbit" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#neon-flight-to-orbit"><strong>From neon streets to orbit</strong></a><br>
+<a href="https://x.com/shitunote/status/2129118308989616544">@shitunote</a> · <a href="#prompt-neon-flight-to-orbit">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#neon-flight-to-orbit">Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#neon-flight-to-orbit">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-in-the-yard"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/fffbbd4382490211e6caf635d7073349d6260cdb669927656351a138b76260b3.webp" alt="A dragon lands in the industrial yard" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-in-the-yard"><strong>A dragon lands in the industrial yard</strong></a><br>
-<a href="https://x.com/vproject26/status/2129491547964231948">@vproject26</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-in-the-yard">Watch Video</a><br>
-<sub>Black Falcon · 48s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-in-the-yard">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#robot-in-the-dust"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/58a45870ae242c75cfaa456862c66ee821a334becad6d7944add91f46ff7c1f9.webp" alt="Something moves in the dust" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#robot-in-the-dust"><strong>Something moves in the dust</strong></a><br>
+<a href="https://x.com/caravfxaigc/status/2129198755140468867">@caravfxaigc</a> · <a href="#prompt-robot-in-the-dust">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#robot-in-the-dust">Video</a><br>
+<sub>Black Falcon · 39s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#robot-in-the-dust">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-in-the-woods"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5467d89109e12d8028e42af94e137c4a0e435d0ea1b15c2239338dbf5a243c5e.webp" alt="Meeting a dragon in the woods" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-in-the-woods"><strong>Meeting a dragon in the woods</strong></a><br>
-<a href="https://x.com/keren_studio/status/2129501278342725824">@keren_studio</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-in-the-woods">Watch Video</a><br>
-<sub>Black Falcon · 60s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-in-the-woods">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#sandstorm-reunion"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/4090a81ef081ada1c264b75ac11a5d73547e713a56a198470367249ee8f28c28.webp" alt="A reunion in a sandstorm" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#sandstorm-reunion"><strong>A reunion in a sandstorm</strong></a><br>
+<a href="https://x.com/purrdoom/status/2129330451081056282">@purrdoom</a> · <a href="#prompt-sandstorm-reunion">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#sandstorm-reunion">Video</a><br>
+<sub>Black Falcon · 26s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#sandstorm-reunion">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#snowbound-machine"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/3951763c3187201e06f087133ceebe0975954b2722353fe7510ff922dc174002.webp" alt="Machine in the frozen wastes" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#snowbound-machine"><strong>Machine in the frozen wastes</strong></a><br>
-<a href="https://x.com/momoai_daily/status/2129166202912313710">@momoai_daily</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#snowbound-machine">Watch Video</a><br>
-<sub>Black Falcon · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#snowbound-machine">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#kaiju-falling-tower"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5e2db0d57e6163d424507c0a5f10a55ae3a5c19e025f47b60d799ba6340964b7.webp" alt="A tower tilts in a kaiju fight" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#kaiju-falling-tower"><strong>A tower tilts in a kaiju fight</strong></a><br>
-<a href="https://x.com/OpreliaAI/status/2129331543063859559">@OpreliaAI</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#kaiju-falling-tower">Watch Video</a><br>
-<sub>Black Falcon · 21s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#kaiju-falling-tower">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#night-fool"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/3dc7c263184e05e6a5b6d3b65c5ca6351ad60c9e65d1834340fdadfd55b5974d.webp" alt="Night Fool after dark" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#night-fool"><strong>Night Fool after dark</strong></a><br>
-<a href="https://x.com/astrodynamicsTV/status/2129347443003421174">@astrodynamicsTV</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#night-fool">Watch Video</a><br>
-<sub>Black Falcon · 35s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#night-fool">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#creature-on-the-rig"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/263e5e05e840e066945d81a7730be11e5380c0c86bfdfe1a743fecffeb47bda1.webp" alt="A creature on the industrial rig" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#creature-on-the-rig"><strong>A creature on the industrial rig</strong></a><br>
-<a href="https://x.com/berryxia/status/2129542267589537939">@berryxia</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#creature-on-the-rig">Watch Video</a><br>
-<sub>Black Falcon · 65s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#creature-on-the-rig">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#giants-on-the-canal"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/74420fa6d10e2f9d4dba47a24516b4f2c6435396d9a14b63a334e8fee5102c6c.webp" alt="Giants on the canal" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#giants-on-the-canal"><strong>Giants on the canal</strong></a><br>
+<a href="https://x.com/mi7_crypto/status/2130094570792997361">@mi7_crypto</a> · <a href="#prompt-giants-on-the-canal">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#giants-on-the-canal">Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#giants-on-the-canal">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#blue-core"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/1760f568646b2faafe22bb1af47d2db7981248c5f584c11480a8b8ffc177e7cc.webp" alt="A blue core in the fire" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#blue-core"><strong>A blue core in the fire</strong></a><br>
-<a href="https://x.com/brainbuster_st/status/2129606199649939575">@brainbuster_st</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#blue-core">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#blue-core">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#spider-at-the-port"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9003933b00efa985901d1ed2c54a932971decb742cb876f5af65f32afbeb2134.webp" alt="Giant spider at the container port" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#spider-at-the-port"><strong>Giant spider at the container port</strong></a><br>
+<a href="https://x.com/chetaslua/status/2128974830699749835">@chetaslua</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#spider-at-the-port">Watch Video</a><br>
+<sub>Black Falcon · 21s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#spider-at-the-port">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#last-dinosaurs"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ebf6d06b3ec0a919f42ec4448919d40c2d745c4ea860050c91f143d173e5ab13.webp" alt="The dinosaurs’ last day" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#last-dinosaurs"><strong>The dinosaurs’ last day</strong></a><br>
-<a href="https://x.com/OdinLovis/status/2129682092590248263">@OdinLovis</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#last-dinosaurs">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#last-dinosaurs">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ruins-to-cavern"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/6af8716863826c2ef05ae078eb57c0baa6f44fb092da7035ce3efd8e6466b644.webp" alt="From the ruined street to the cavern" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ruins-to-cavern"><strong>From the ruined street to the cavern</strong></a><br>
+<a href="https://x.com/pankajkumar_dev/status/2128975517542211618">@pankajkumar_dev</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ruins-to-cavern">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ruins-to-cavern">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#astronaut-creature"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/89b0038a37cca3c84cdf759a55d8ef273a9364134a2f42f813023e38a71339fb.webp" alt="An astronaut meets a creature" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#astronaut-creature"><strong>An astronaut meets a creature</strong></a><br>
-<a href="https://x.com/victorpfreitas/status/2129710810729443773">@victorpfreitas</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#astronaut-creature">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#astronaut-creature">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lost-signal"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/c589d9be9cf22d17bf3e0d061b88c7261548f6f938c97daebc557f294316346c.webp" alt="Misaki follows a lost signal" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lost-signal"><strong>Misaki follows a lost signal</strong></a><br>
-<a href="https://x.com/JasminaAi/status/2129721297345167632">@JasminaAi</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lost-signal">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#lost-signal">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#field-under-two-moons"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/267abf368e7027f0f6e5819d254079c14949908797be2170155dc523043a2e31.webp" alt="A field under an alien sky" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#field-under-two-moons"><strong>A field under an alien sky</strong></a><br>
-<a href="https://x.com/muku_sns/status/2129754670201745753">@muku_sns</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#field-under-two-moons">Watch Video</a><br>
-<sub>Black Falcon · 8s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#field-under-two-moons">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#war-of-the-worlds"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/862a1b6ed3e65ec9864b7b77b0e660778d0adb640f12f4d3ab52ce4e8334be33.webp" alt="Tripods over the city" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#war-of-the-worlds"><strong>Tripods over the city</strong></a><br>
-<a href="https://x.com/neuralshockwave/status/2129774875057307825">@neuralshockwave</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#war-of-the-worlds">Watch Video</a><br>
-<sub>Black Falcon · 55s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#war-of-the-worlds">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#creature-on-main-street"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/3d7ed4a16d983082592dd289627a7445f60a2a71ebe67cabcca6384831edf802.webp" alt="A creature above the crowd" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#creature-on-main-street"><strong>A creature above the crowd</strong></a><br>
+<a href="https://x.com/VraserX/status/2129109269043610049">@VraserX</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#creature-on-main-street">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#creature-on-main-street">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#deep-sea-shift"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/72a4f5f96d8b785cb28b310c20ea4c81e58125807f45eeb0bf30b3452833c9c0.webp" alt="The night shift at sea" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#deep-sea-shift"><strong>The night shift at sea</strong></a><br>
-<a href="https://x.com/GeekCatX/status/2129186948379967840">@GeekCatX</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#deep-sea-shift">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#deep-sea-shift">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-in-the-yard"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/fffbbd4382490211e6caf635d7073349d6260cdb669927656351a138b76260b3.webp" alt="A dragon lands in the industrial yard" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-in-the-yard"><strong>A dragon lands in the industrial yard</strong></a><br>
+<a href="https://x.com/vproject26/status/2129491547964231948">@vproject26</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-in-the-yard">Watch Video</a><br>
+<sub>Black Falcon · 48s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-in-the-yard">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mountain-mech-cockpit"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/99503e09abb432d0066674baab0417a764fc0512381c6286821d88fe10c875a0.webp" alt="Inside a mountain mech" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mountain-mech-cockpit"><strong>Inside a mountain mech</strong></a><br>
-<a href="https://x.com/Tanashima_K/status/2129497086186139887">@Tanashima_K</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mountain-mech-cockpit">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mountain-mech-cockpit">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-in-the-woods"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5467d89109e12d8028e42af94e137c4a0e435d0ea1b15c2239338dbf5a243c5e.webp" alt="Meeting a dragon in the woods" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-in-the-woods"><strong>Meeting a dragon in the woods</strong></a><br>
+<a href="https://x.com/keren_studio/status/2129501278342725824">@keren_studio</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-in-the-woods">Watch Video</a><br>
+<sub>Black Falcon · 60s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-in-the-woods">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#machines-above-the-traffic"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cfa1c586adb531094a278dac5b42f5cb140a6acfa623170f83d1f2153f4b833b.webp" alt="A machine above the traffic" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#machines-above-the-traffic"><strong>A machine above the traffic</strong></a><br>
-<a href="https://x.com/berryxia/status/2129545298217484382">@berryxia</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#machines-above-the-traffic">Watch Video</a><br>
-<sub>Black Falcon · 47s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#machines-above-the-traffic">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-at-the-lake"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/99348cab32a8b133323521822b25405aafce22bd31c48797138a835a1c82d99a.webp" alt="A dragon beside the lake" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-at-the-lake"><strong>A dragon beside the lake</strong></a><br>
-<a href="https://x.com/Lars_pragmata/status/2129310585095381106">@Lars_pragmata</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-at-the-lake">Watch Video</a><br>
-<sub>Black Falcon · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dragon-at-the-lake">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#machines-in-the-fire"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/3ee72f52fdbe48e7a4c0878791d7017e60da476c8ca8a0b923904d69e7087e46.webp" alt="Machines in the fire" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#machines-in-the-fire"><strong>Machines in the fire</strong></a><br>
-<a href="https://x.com/neuralshockwave/status/2129715617812906381">@neuralshockwave</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#machines-in-the-fire">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#machines-in-the-fire">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mountain-patrol"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/fcb6ea6eaabb4ecfd58223f5e3e04fb468567d1fc2f7999e5bcdde8bbb27295d.webp" alt="A mountain patrol" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mountain-patrol"><strong>A mountain patrol</strong></a><br>
-<a href="https://x.com/Tanashima_K/status/2129472884569731407">@Tanashima_K</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mountain-patrol">Watch Video</a><br>
-<sub>Black Falcon · 34s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mountain-patrol">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#snowbound-machine"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/3951763c3187201e06f087133ceebe0975954b2722353fe7510ff922dc174002.webp" alt="Machine in the frozen wastes" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#snowbound-machine"><strong>Machine in the frozen wastes</strong></a><br>
+<a href="https://x.com/momoai_daily/status/2129166202912313710">@momoai_daily</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#snowbound-machine">Watch Video</a><br>
+<sub>Black Falcon · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#snowbound-machine">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-masked-sorcerer"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/53825df1b8314043a5776937d001dabc27147e90f42447f8d4e239b386082995.webp" alt="The masked sorcerer" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-masked-sorcerer"><strong>The masked sorcerer</strong></a><br>
-<a href="https://x.com/YapayZekaSerisi/status/2129591206804123681">@YapayZekaSerisi</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-masked-sorcerer">Watch Video</a><br>
-<sub>HappyWan · 9s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-masked-sorcerer">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#kaiju-falling-tower"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5e2db0d57e6163d424507c0a5f10a55ae3a5c19e025f47b60d799ba6340964b7.webp" alt="A tower tilts in a kaiju fight" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#kaiju-falling-tower"><strong>A tower tilts in a kaiju fight</strong></a><br>
+<a href="https://x.com/OpreliaAI/status/2129331543063859559">@OpreliaAI</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#kaiju-falling-tower">Watch Video</a><br>
+<sub>Black Falcon · 21s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#kaiju-falling-tower">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#armor-in-the-rubble"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e8505d4b0bb5a54f72f591a1dd780a8b1bd3a7b2ef0b909610fd766b802e3a68.webp" alt="Armor in the rubble" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#armor-in-the-rubble"><strong>Armor in the rubble</strong></a><br>
-<a href="https://x.com/adilinthewild/status/2129971025416958277">@adilinthewild</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#armor-in-the-rubble">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#armor-in-the-rubble">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#night-fool"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/3dc7c263184e05e6a5b6d3b65c5ca6351ad60c9e65d1834340fdadfd55b5974d.webp" alt="Night Fool after dark" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#night-fool"><strong>Night Fool after dark</strong></a><br>
+<a href="https://x.com/astrodynamicsTV/status/2129347443003421174">@astrodynamicsTV</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#night-fool">Watch Video</a><br>
+<sub>Black Falcon · 35s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#night-fool">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tea-on-the-moon"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/52ce544e0ef4a6c2976e5791dcd3386ac66c80bc85146eaeeca4e648708f1d88.webp" alt="Tea on the moon" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tea-on-the-moon"><strong>Tea on the moon</strong></a><br>
-<a href="https://x.com/0xpromuroo/status/2130012164404789758">@0xpromuroo</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tea-on-the-moon">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tea-on-the-moon">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#creature-on-the-rig"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/263e5e05e840e066945d81a7730be11e5380c0c86bfdfe1a743fecffeb47bda1.webp" alt="A creature on the industrial rig" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#creature-on-the-rig"><strong>A creature on the industrial rig</strong></a><br>
+<a href="https://x.com/berryxia/status/2129542267589537939">@berryxia</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#creature-on-the-rig">Watch Video</a><br>
+<sub>Black Falcon · 65s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#creature-on-the-rig">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#flare-over-the-refinery"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/7722c243e15005d518ba29d4fc477448c377d6a776cf6ca5f5bf6c5d5d5c5196.webp" alt="Flare over the refinery" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#flare-over-the-refinery"><strong>Flare over the refinery</strong></a><br>
-<a href="https://x.com/onofumi_AI/status/2130095814244757599">@onofumi_AI</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#flare-over-the-refinery">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#flare-over-the-refinery">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#blue-core"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/1760f568646b2faafe22bb1af47d2db7981248c5f584c11480a8b8ffc177e7cc.webp" alt="A blue core in the fire" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#blue-core"><strong>A blue core in the fire</strong></a><br>
+<a href="https://x.com/brainbuster_st/status/2129606199649939575">@brainbuster_st</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#blue-core">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#blue-core">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#metal-through-the-high-rises"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5038072847846ff38397330bbc648ce7c3a752fbfd00bc4b3ce8937ecb95c825.webp" alt="Metal through the high-rises" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#metal-through-the-high-rises"><strong>Metal through the high-rises</strong></a><br>
-<a href="https://x.com/SamyazaSpeaks/status/2130090045533192676">@SamyazaSpeaks</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#metal-through-the-high-rises">Watch Video</a><br>
-<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#metal-through-the-high-rises">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#last-dinosaurs"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ebf6d06b3ec0a919f42ec4448919d40c2d745c4ea860050c91f143d173e5ab13.webp" alt="The dinosaurs’ last day" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#last-dinosaurs"><strong>The dinosaurs’ last day</strong></a><br>
+<a href="https://x.com/OdinLovis/status/2129682092590248263">@OdinLovis</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#last-dinosaurs">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#last-dinosaurs">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#an-airship-in-the-storm"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/aff00e8d6c8f84446fbc88e03814f458a495c101bfb10887dd0409b4bf028f05.webp" alt="An airship in the storm" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#an-airship-in-the-storm"><strong>An airship in the storm</strong></a><br>
-<a href="https://x.com/szounft/status/2130117117458710728">@szounft</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#an-airship-in-the-storm">Watch Video</a><br>
-<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#an-airship-in-the-storm">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#astronaut-creature"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/89b0038a37cca3c84cdf759a55d8ef273a9364134a2f42f813023e38a71339fb.webp" alt="An astronaut meets a creature" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#astronaut-creature"><strong>An astronaut meets a creature</strong></a><br>
+<a href="https://x.com/victorpfreitas/status/2129710810729443773">@victorpfreitas</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#astronaut-creature">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#astronaut-creature">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lost-signal"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/c589d9be9cf22d17bf3e0d061b88c7261548f6f938c97daebc557f294316346c.webp" alt="Misaki follows a lost signal" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lost-signal"><strong>Misaki follows a lost signal</strong></a><br>
+<a href="https://x.com/JasminaAi/status/2129721297345167632">@JasminaAi</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lost-signal">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#lost-signal">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#field-under-two-moons"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/267abf368e7027f0f6e5819d254079c14949908797be2170155dc523043a2e31.webp" alt="A field under an alien sky" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#field-under-two-moons"><strong>A field under an alien sky</strong></a><br>
+<a href="https://x.com/muku_sns/status/2129754670201745753">@muku_sns</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#field-under-two-moons">Watch Video</a><br>
+<sub>Black Falcon · 8s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#field-under-two-moons">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#war-of-the-worlds"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/862a1b6ed3e65ec9864b7b77b0e660778d0adb640f12f4d3ab52ce4e8334be33.webp" alt="Tripods over the city" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#war-of-the-worlds"><strong>Tripods over the city</strong></a><br>
+<a href="https://x.com/neuralshockwave/status/2129774875057307825">@neuralshockwave</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#war-of-the-worlds">Watch Video</a><br>
+<sub>Black Falcon · 55s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#war-of-the-worlds">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#deep-sea-shift"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/72a4f5f96d8b785cb28b310c20ea4c81e58125807f45eeb0bf30b3452833c9c0.webp" alt="The night shift at sea" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#deep-sea-shift"><strong>The night shift at sea</strong></a><br>
+<a href="https://x.com/GeekCatX/status/2129186948379967840">@GeekCatX</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#deep-sea-shift">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#deep-sea-shift">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mountain-mech-cockpit"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/99503e09abb432d0066674baab0417a764fc0512381c6286821d88fe10c875a0.webp" alt="Inside a mountain mech" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mountain-mech-cockpit"><strong>Inside a mountain mech</strong></a><br>
+<a href="https://x.com/Tanashima_K/status/2129497086186139887">@Tanashima_K</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mountain-mech-cockpit">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mountain-mech-cockpit">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#machines-above-the-traffic"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cfa1c586adb531094a278dac5b42f5cb140a6acfa623170f83d1f2153f4b833b.webp" alt="A machine above the traffic" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#machines-above-the-traffic"><strong>A machine above the traffic</strong></a><br>
+<a href="https://x.com/berryxia/status/2129545298217484382">@berryxia</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#machines-above-the-traffic">Watch Video</a><br>
+<sub>Black Falcon · 47s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#machines-above-the-traffic">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-at-the-lake"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/99348cab32a8b133323521822b25405aafce22bd31c48797138a835a1c82d99a.webp" alt="A dragon beside the lake" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-at-the-lake"><strong>A dragon beside the lake</strong></a><br>
+<a href="https://x.com/Lars_pragmata/status/2129310585095381106">@Lars_pragmata</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-at-the-lake">Watch Video</a><br>
+<sub>Black Falcon · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dragon-at-the-lake">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#machines-in-the-fire"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/3ee72f52fdbe48e7a4c0878791d7017e60da476c8ca8a0b923904d69e7087e46.webp" alt="Machines in the fire" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#machines-in-the-fire"><strong>Machines in the fire</strong></a><br>
+<a href="https://x.com/neuralshockwave/status/2129715617812906381">@neuralshockwave</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#machines-in-the-fire">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#machines-in-the-fire">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mountain-patrol"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/fcb6ea6eaabb4ecfd58223f5e3e04fb468567d1fc2f7999e5bcdde8bbb27295d.webp" alt="A mountain patrol" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mountain-patrol"><strong>A mountain patrol</strong></a><br>
+<a href="https://x.com/Tanashima_K/status/2129472884569731407">@Tanashima_K</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mountain-patrol">Watch Video</a><br>
+<sub>Black Falcon · 34s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mountain-patrol">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-masked-sorcerer"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/53825df1b8314043a5776937d001dabc27147e90f42447f8d4e239b386082995.webp" alt="The masked sorcerer" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-masked-sorcerer"><strong>The masked sorcerer</strong></a><br>
+<a href="https://x.com/YapayZekaSerisi/status/2129591206804123681">@YapayZekaSerisi</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-masked-sorcerer">Watch Video</a><br>
+<sub>HappyWan · 9s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-masked-sorcerer">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#armor-in-the-rubble"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e8505d4b0bb5a54f72f591a1dd780a8b1bd3a7b2ef0b909610fd766b802e3a68.webp" alt="Armor in the rubble" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#armor-in-the-rubble"><strong>Armor in the rubble</strong></a><br>
+<a href="https://x.com/adilinthewild/status/2129971025416958277">@adilinthewild</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#armor-in-the-rubble">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#armor-in-the-rubble">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tea-on-the-moon"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/52ce544e0ef4a6c2976e5791dcd3386ac66c80bc85146eaeeca4e648708f1d88.webp" alt="Tea on the moon" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tea-on-the-moon"><strong>Tea on the moon</strong></a><br>
+<a href="https://x.com/0xpromuroo/status/2130012164404789758">@0xpromuroo</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tea-on-the-moon">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tea-on-the-moon">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#flare-over-the-refinery"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/7722c243e15005d518ba29d4fc477448c377d6a776cf6ca5f5bf6c5d5d5c5196.webp" alt="Flare over the refinery" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#flare-over-the-refinery"><strong>Flare over the refinery</strong></a><br>
+<a href="https://x.com/onofumi_AI/status/2130095814244757599">@onofumi_AI</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#flare-over-the-refinery">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#flare-over-the-refinery">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#metal-through-the-high-rises"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5038072847846ff38397330bbc648ce7c3a752fbfd00bc4b3ce8937ecb95c825.webp" alt="Metal through the high-rises" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#metal-through-the-high-rises"><strong>Metal through the high-rises</strong></a><br>
+<a href="https://x.com/SamyazaSpeaks/status/2130090045533192676">@SamyazaSpeaks</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#metal-through-the-high-rises">Watch Video</a><br>
+<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#metal-through-the-high-rises">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#an-airship-in-the-storm"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/aff00e8d6c8f84446fbc88e03814f458a495c101bfb10887dd0409b4bf028f05.webp" alt="An airship in the storm" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#an-airship-in-the-storm"><strong>An airship in the storm</strong></a><br>
+<a href="https://x.com/szounft/status/2130117117458710728">@szounft</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#an-airship-in-the-storm">Watch Video</a><br>
+<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#an-airship-in-the-storm">Web Gallery</a></sub>
 </td>
 </tr>
 </table>
@@ -1081,222 +1081,222 @@ Source-backed **HappyWan** (formerly **Black Falcon** in Higgsfield Arena; commu
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#seventies-car-chase"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/8ccdf73f531182f7459a677448122d9a9a1a2bc2992368e55c1ab27968e14562.webp" alt="A 1970s detective takes the wheel" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#seventies-car-chase"><strong>A 1970s detective takes the wheel</strong></a><br>
-<a href="https://x.com/SyntaxDiffusion/status/2129428896974340323">@SyntaxDiffusion</a> · <a href="#prompt-seventies-car-chase">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#seventies-car-chase">Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#seventies-car-chase">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#seventies-car-chase"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/8ccdf73f531182f7459a677448122d9a9a1a2bc2992368e55c1ab27968e14562.webp" alt="A 1970s detective takes the wheel" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#seventies-car-chase"><strong>A 1970s detective takes the wheel</strong></a><br>
+<a href="https://x.com/SyntaxDiffusion/status/2129428896974340323">@SyntaxDiffusion</a> · <a href="#prompt-seventies-car-chase">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#seventies-car-chase">Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#seventies-car-chase">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dream-parachute"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9fac0acbaa540ee1a3fdcd3ed107a466d56653e0555fa49da0dcdc71b56a094b.webp" alt="The apartment parachute dream" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dream-parachute"><strong>The apartment parachute dream</strong></a><br>
-<a href="https://x.com/ozansihay/status/2129667644642963519">@ozansihay</a> · <a href="#prompt-dream-parachute">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dream-parachute">Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#dream-parachute">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dream-parachute"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9fac0acbaa540ee1a3fdcd3ed107a466d56653e0555fa49da0dcdc71b56a094b.webp" alt="The apartment parachute dream" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dream-parachute"><strong>The apartment parachute dream</strong></a><br>
+<a href="https://x.com/ozansihay/status/2129667644642963519">@ozansihay</a> · <a href="#prompt-dream-parachute">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dream-parachute">Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#dream-parachute">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#alpine-ski-run"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0c7f492306c77435ae61aff9ead05478b68fa2a43f9abf1ca373ec5e7b569506.webp" alt="Four references for an alpine ski run" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#alpine-ski-run"><strong>Four references for an alpine ski run</strong></a><br>
-<a href="https://x.com/wquguru/status/2129784212362264751">@wquguru</a> · <a href="#prompt-alpine-ski-run">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#alpine-ski-run">Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#alpine-ski-run">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#sword-dance-at-kiyomizu"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0c8362ac539bc46c8efa1f5c5ed68d100b561839c38b0bd4c8c988771f7185f8.webp" alt="Sword dance at Kiyomizu" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#sword-dance-at-kiyomizu"><strong>Sword dance at Kiyomizu</strong></a><br>
-<a href="https://x.com/mi7_crypto/status/2130121079175934252">@mi7_crypto</a> · <a href="#prompt-sword-dance-at-kiyomizu">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#sword-dance-at-kiyomizu">Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#sword-dance-at-kiyomizu">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#floodlit-football"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/996365f0b64eadfc6b6c8e8851a9adbc4d7741358bcb37bab54920674a88e166.webp" alt="Under the stadium lights" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#floodlit-football"><strong>Under the stadium lights</strong></a><br>
-<a href="https://x.com/mirochill/status/2128980293163917553">@mirochill</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#floodlit-football">Watch Video</a><br>
-<sub>Black Falcon · 7s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#floodlit-football">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pelican-on-a-bmx"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/1961763e40064d326057bab3713a74cf2a3e51aa4370625a5640d51ef2b2d527.webp" alt="A pelican rides BMX on the coast" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pelican-on-a-bmx"><strong>A pelican rides BMX on the coast</strong></a><br>
-<a href="https://x.com/EianLu/status/2129176458203365841">@EianLu</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pelican-on-a-bmx">Watch Video</a><br>
-<sub>Black Falcon · 20s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#pelican-on-a-bmx">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#alpine-ski-run"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0c7f492306c77435ae61aff9ead05478b68fa2a43f9abf1ca373ec5e7b569506.webp" alt="Four references for an alpine ski run" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#alpine-ski-run"><strong>Four references for an alpine ski run</strong></a><br>
+<a href="https://x.com/wquguru/status/2129784212362264751">@wquguru</a> · <a href="#prompt-alpine-ski-run">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#alpine-ski-run">Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#alpine-ski-run">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#red-robed-duelist"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/dfa3b2661396680938ff7f46e5d2d99928530c51719a86ec3f07f2c3403d606f.webp" alt="Red robes in a mountain courtyard" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#red-robed-duelist"><strong>Red robes in a mountain courtyard</strong></a><br>
-<a href="https://x.com/Lonely__MH/status/2129183100953670087">@Lonely__MH</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#red-robed-duelist">Watch Video</a><br>
-<sub>Black Falcon · 22s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#red-robed-duelist">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#sword-dance-at-kiyomizu"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0c8362ac539bc46c8efa1f5c5ed68d100b561839c38b0bd4c8c988771f7185f8.webp" alt="Sword dance at Kiyomizu" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#sword-dance-at-kiyomizu"><strong>Sword dance at Kiyomizu</strong></a><br>
+<a href="https://x.com/mi7_crypto/status/2130121079175934252">@mi7_crypto</a> · <a href="#prompt-sword-dance-at-kiyomizu">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#sword-dance-at-kiyomizu">Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#sword-dance-at-kiyomizu">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rain-in-bamboo"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ca4bdf00df55d861018df1b77eb48a8abf81b1a270c2ed1212190d7f22eff417.webp" alt="A duel in the rain-soaked bamboo" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rain-in-bamboo"><strong>A duel in the rain-soaked bamboo</strong></a><br>
-<a href="https://x.com/FiniYang/status/2129477971551424853">@FiniYang</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rain-in-bamboo">Watch Video</a><br>
-<sub>Black Falcon · 25s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rain-in-bamboo">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#floodlit-football"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/996365f0b64eadfc6b6c8e8851a9adbc4d7741358bcb37bab54920674a88e166.webp" alt="Under the stadium lights" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#floodlit-football"><strong>Under the stadium lights</strong></a><br>
+<a href="https://x.com/mirochill/status/2128980293163917553">@mirochill</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#floodlit-football">Watch Video</a><br>
+<sub>Black Falcon · 7s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#floodlit-football">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rooftop-helipad"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/c63119037bbb40a836690d92b12443e386e2601f5b8cc2a73012afed54a202dc.webp" alt="A camera turn on a rooftop helipad" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rooftop-helipad"><strong>A camera turn on a rooftop helipad</strong></a><br>
-<a href="https://x.com/MasonMosen/status/2129533428567838963">@MasonMosen</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rooftop-helipad">Watch Video</a><br>
-<sub>Black Falcon · 10s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rooftop-helipad">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crown-on-display"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9c4f262ca9a828a7e36270a90ec288335b1399e564fc2413fbd21e6fd950a569.webp" alt="The crown on the plinth" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crown-on-display"><strong>The crown on the plinth</strong></a><br>
-<a href="https://x.com/BabykillerStud1/status/2129478673229287510">@BabykillerStud1</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crown-on-display">Watch Video</a><br>
-<sub>Black Falcon · 44s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crown-on-display">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tempest-duel"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2a0f22909273d2eebd76cee5fc49fb2df85181a86e45f984004d4797eb363535.webp" alt="Tempest in the castle ruins" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tempest-duel"><strong>Tempest in the castle ruins</strong></a><br>
-<a href="https://x.com/kicknost/status/2129484491748262135">@kicknost</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tempest-duel">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tempest-duel">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tunnel-police-chase"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e419d6e502c5e97de5679a34f643421988cfa8717c53d02d9df69407dcf8a8d2.webp" alt="Police lights in the tunnel" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tunnel-police-chase"><strong>Police lights in the tunnel</strong></a><br>
-<a href="https://x.com/AdrianPunk115/status/2129550170434191821">@AdrianPunk115</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tunnel-police-chase">Watch Video</a><br>
-<sub>Black Falcon · 19s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#tunnel-police-chase">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pelican-on-a-bmx"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/1961763e40064d326057bab3713a74cf2a3e51aa4370625a5640d51ef2b2d527.webp" alt="A pelican rides BMX on the coast" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pelican-on-a-bmx"><strong>A pelican rides BMX on the coast</strong></a><br>
+<a href="https://x.com/EianLu/status/2129176458203365841">@EianLu</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pelican-on-a-bmx">Watch Video</a><br>
+<sub>Black Falcon · 20s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#pelican-on-a-bmx">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#samurai-red-maples"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ece3eabd04e691f9d6e03bf8b5505e5edc236d18a9d3b694750fbb4882be5d12.webp" alt="A samurai among red maple leaves" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#samurai-red-maples"><strong>A samurai among red maple leaves</strong></a><br>
-<a href="https://x.com/aanggaamc/status/2129510859600982325">@aanggaamc</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#samurai-red-maples">Watch Video</a><br>
-<sub>Black Falcon · 90s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#samurai-red-maples">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#red-robed-duelist"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/dfa3b2661396680938ff7f46e5d2d99928530c51719a86ec3f07f2c3403d606f.webp" alt="Red robes in a mountain courtyard" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#red-robed-duelist"><strong>Red robes in a mountain courtyard</strong></a><br>
+<a href="https://x.com/Lonely__MH/status/2129183100953670087">@Lonely__MH</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#red-robed-duelist">Watch Video</a><br>
+<sub>Black Falcon · 22s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#red-robed-duelist">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crystal-bear"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e77bb3c9e7c6ff8852bc9dde328c1c6b710cc621ad1a9791df5590f618da38fb.webp" alt="The crystal bear gives chase" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crystal-bear"><strong>The crystal bear gives chase</strong></a><br>
-<a href="https://x.com/akiyoshisan/status/2129144827178782968">@akiyoshisan</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crystal-bear">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crystal-bear">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rain-in-bamboo"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ca4bdf00df55d861018df1b77eb48a8abf81b1a270c2ed1212190d7f22eff417.webp" alt="A duel in the rain-soaked bamboo" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rain-in-bamboo"><strong>A duel in the rain-soaked bamboo</strong></a><br>
+<a href="https://x.com/FiniYang/status/2129477971551424853">@FiniYang</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rain-in-bamboo">Watch Video</a><br>
+<sub>Black Falcon · 25s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rain-in-bamboo">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#swahili-crime-trailer"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/c50352143ad608c329519ccae539c8b0f2cbd46f01f2a723903aed5ec0a2e30f.webp" alt="A Swahili crime trailer" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#swahili-crime-trailer"><strong>A Swahili crime trailer</strong></a><br>
-<a href="https://x.com/WolfRiccardo/status/2129227005941969070">@WolfRiccardo</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#swahili-crime-trailer">Watch Video</a><br>
-<sub>Black Falcon · 46s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#swahili-crime-trailer">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#samurai-western"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/1ba07306bdf30bc64166c1ac2d8f155b548166afdf40765bd6086daa4359ffc8.webp" alt="A samurai walks into a Western" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#samurai-western"><strong>A samurai walks into a Western</strong></a><br>
-<a href="https://x.com/challenger_ND/status/2129585555403051175">@challenger_ND</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#samurai-western">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#samurai-western">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#xianxia-water-spell"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ba4f8aa7871caf0304a76dd84984f32a0d3ad1efd86933de4ceb65e1aa9b006d.webp" alt="A water spell in a xianxia duel" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#xianxia-water-spell"><strong>A water spell in a xianxia duel</strong></a><br>
-<a href="https://x.com/Soranlan/status/2129589580877934810">@Soranlan</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#xianxia-water-spell">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#xianxia-water-spell">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#hypercar-fruit-stand"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b107095d5f9d472f28b58ddabc2047983f4a382746a2ffab0ea8356eac15cabb.webp" alt="Hypercar through the fruit stand" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#hypercar-fruit-stand"><strong>Hypercar through the fruit stand</strong></a><br>
-<a href="https://x.com/niki2ai/status/2129607520415293798">@niki2ai</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#hypercar-fruit-stand">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#hypercar-fruit-stand">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rooftop-helipad"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/c63119037bbb40a836690d92b12443e386e2601f5b8cc2a73012afed54a202dc.webp" alt="A camera turn on a rooftop helipad" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rooftop-helipad"><strong>A camera turn on a rooftop helipad</strong></a><br>
+<a href="https://x.com/MasonMosen/status/2129533428567838963">@MasonMosen</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rooftop-helipad">Watch Video</a><br>
+<sub>Black Falcon · 10s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rooftop-helipad">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rooftop-spider-heroes"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/89a36b3ca180d1d91314e9d3d78f537c4dbed24c81a686b38994db00264a17e5.webp" alt="Two spider heroes at sunset" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rooftop-spider-heroes"><strong>Two spider heroes at sunset</strong></a><br>
-<a href="https://x.com/Lars_pragmata/status/2129659309068095931">@Lars_pragmata</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rooftop-spider-heroes">Watch Video</a><br>
-<sub>Black Falcon · 20s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rooftop-spider-heroes">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crown-on-display"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/9c4f262ca9a828a7e36270a90ec288335b1399e564fc2413fbd21e6fd950a569.webp" alt="The crown on the plinth" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crown-on-display"><strong>The crown on the plinth</strong></a><br>
+<a href="https://x.com/BabykillerStud1/status/2129478673229287510">@BabykillerStud1</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crown-on-display">Watch Video</a><br>
+<sub>Black Falcon · 44s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crown-on-display">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#desert-rescue"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5a8c5b193ad1f24c7a6015ce00dac5119772562ca4b61d3d0da042172e83a4a3.webp" alt="Rescue at the buried gas station" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#desert-rescue"><strong>Rescue at the buried gas station</strong></a><br>
-<a href="https://x.com/ozansihay/status/2129679508509011993">@ozansihay</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#desert-rescue">Watch Video</a><br>
-<sub>HappyWan · 41s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#desert-rescue">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tempest-duel"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2a0f22909273d2eebd76cee5fc49fb2df85181a86e45f984004d4797eb363535.webp" alt="Tempest in the castle ruins" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tempest-duel"><strong>Tempest in the castle ruins</strong></a><br>
+<a href="https://x.com/kicknost/status/2129484491748262135">@kicknost</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tempest-duel">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tempest-duel">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rio-greatsword"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cff4db4947f58f620b2746ca54896984da40b821911ae8fd622a797921d85cf4.webp" alt="Rio tests a greatsword" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rio-greatsword"><strong>Rio tests a greatsword</strong></a><br>
-<a href="https://x.com/eijo_AIart/status/2129711925944824195">@eijo_AIart</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rio-greatsword">Watch Video</a><br>
-<sub>Black Falcon · 40s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#rio-greatsword">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#gion-sword-duel"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/99a80655a8762a641dad0b52832328d9cac2c55b91bc9328506a1e54c6e423c2.webp" alt="Sword duel in a rain-soaked alley" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#gion-sword-duel"><strong>Sword duel in a rain-soaked alley</strong></a><br>
-<a href="https://x.com/noriyang_crypt/status/2129721282333987309">@noriyang_crypt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#gion-sword-duel">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#gion-sword-duel">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#book-of-eli"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/910d99c0dbb6554e3f817ee045923c9bf6aa938dfe9392d6243aa2aad23f9ae1.webp" alt="The Book of Eli in the ruins" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#book-of-eli"><strong>The Book of Eli in the ruins</strong></a><br>
-<a href="https://x.com/neuralshockwave/status/2129747056055259424">@neuralshockwave</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#book-of-eli">Watch Video</a><br>
-<sub>Black Falcon · 84s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#book-of-eli">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#kitchen-fight"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2c8051dd9a516354da980818feb68d94e88212f5b05776498e89f90a112db7ba.webp" alt="A chase through the kitchen" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#kitchen-fight"><strong>A chase through the kitchen</strong></a><br>
-<a href="https://x.com/stevezhen98/status/2129776357341282713">@stevezhen98</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#kitchen-fight">Watch Video</a><br>
-<sub>Black Falcon · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#kitchen-fight">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tunnel-police-chase"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e419d6e502c5e97de5679a34f643421988cfa8717c53d02d9df69407dcf8a8d2.webp" alt="Police lights in the tunnel" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tunnel-police-chase"><strong>Police lights in the tunnel</strong></a><br>
+<a href="https://x.com/AdrianPunk115/status/2129550170434191821">@AdrianPunk115</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tunnel-police-chase">Watch Video</a><br>
+<sub>Black Falcon · 19s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#tunnel-police-chase">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#bamboo-grove"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/8d90a8fa1c64d78d4f868359d3242ce71fc6723a311d6424820fb209a1e1ffe5.webp" alt="Above the bamboo grove" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#bamboo-grove"><strong>Above the bamboo grove</strong></a><br>
-<a href="https://x.com/berryxia/status/2129599885553139748">@berryxia</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#bamboo-grove">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#bamboo-grove">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#samurai-red-maples"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ece3eabd04e691f9d6e03bf8b5505e5edc236d18a9d3b694750fbb4882be5d12.webp" alt="A samurai among red maple leaves" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#samurai-red-maples"><strong>A samurai among red maple leaves</strong></a><br>
+<a href="https://x.com/aanggaamc/status/2129510859600982325">@aanggaamc</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#samurai-red-maples">Watch Video</a><br>
+<sub>Black Falcon · 90s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#samurai-red-maples">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#jungle-clearing"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/947aca0962c4f366fc8b53cc463178722c4f07d63e43ac1d8a8aec35ba0ee037.webp" alt="The jungle clearing" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#jungle-clearing"><strong>The jungle clearing</strong></a><br>
-<a href="https://x.com/MaAyyoub/status/2129398013223428562">@MaAyyoub</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#jungle-clearing">Watch Video</a><br>
-<sub>Black Falcon · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#jungle-clearing">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crystal-bear"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e77bb3c9e7c6ff8852bc9dde328c1c6b710cc621ad1a9791df5590f618da38fb.webp" alt="The crystal bear gives chase" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crystal-bear"><strong>The crystal bear gives chase</strong></a><br>
+<a href="https://x.com/akiyoshisan/status/2129144827178782968">@akiyoshisan</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crystal-bear">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crystal-bear">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#kael-in-the-dust"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b739726587d8d3decf31d2ee54ee1825a19192675e56229716032c48ed402418.webp" alt="Kael in the dust" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#kael-in-the-dust"><strong>Kael in the dust</strong></a><br>
-<a href="https://x.com/CharaspowerAI/status/2130009043989397699">@CharaspowerAI</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#kael-in-the-dust">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#kael-in-the-dust">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crossed-blades-in-bamboo"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/63ceb48edd72ac3e95b0ecbe7b8c5e92b6e39f42396d9cb983ff729471024388.webp" alt="Crossed blades in bamboo" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crossed-blades-in-bamboo"><strong>Crossed blades in bamboo</strong></a><br>
-<a href="https://x.com/viktorcarterr/status/2129969342636843340">@viktorcarterr</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crossed-blades-in-bamboo">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crossed-blades-in-bamboo">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#downhill-in-tandem"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/bc3e52d7a958883716d496fb6413b74d7dfc52ca849cb339f66a2f4dddb976c0.webp" alt="Downhill in tandem" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#downhill-in-tandem"><strong>Downhill in tandem</strong></a><br>
-<a href="https://x.com/Bianca_AIart_mu/status/2130098784566735110">@Bianca_AIart_mu</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#downhill-in-tandem">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#downhill-in-tandem">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#blades-by-the-farmhouse"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2556827a59b3027f1e613eb9a0995a1d3ae7d26348160b56ca74403ee8789ab2.webp" alt="Blades by the farmhouse" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#blades-by-the-farmhouse"><strong>Blades by the farmhouse</strong></a><br>
-<a href="https://x.com/jerrod_lew/status/2130014852651610225">@jerrod_lew</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#blades-by-the-farmhouse">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#blades-by-the-farmhouse">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#swahili-crime-trailer"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/c50352143ad608c329519ccae539c8b0f2cbd46f01f2a723903aed5ec0a2e30f.webp" alt="A Swahili crime trailer" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#swahili-crime-trailer"><strong>A Swahili crime trailer</strong></a><br>
+<a href="https://x.com/WolfRiccardo/status/2129227005941969070">@WolfRiccardo</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#swahili-crime-trailer">Watch Video</a><br>
+<sub>Black Falcon · 46s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#swahili-crime-trailer">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-snow-courtyard-duel"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b282aad9981ed3ad2e8397ffb72ba27089f8569e77795119ce2590878d529f52.webp" alt="The snow courtyard duel" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-snow-courtyard-duel"><strong>The snow courtyard duel</strong></a><br>
-<a href="https://x.com/aripratama293/status/2130091083812237582">@aripratama293</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-snow-courtyard-duel">Watch Video</a><br>
-<sub>HappyWan · 40s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-snow-courtyard-duel">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#samurai-western"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/1ba07306bdf30bc64166c1ac2d8f155b548166afdf40765bd6086daa4359ffc8.webp" alt="A samurai walks into a Western" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#samurai-western"><strong>A samurai walks into a Western</strong></a><br>
+<a href="https://x.com/challenger_ND/status/2129585555403051175">@challenger_ND</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#samurai-western">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#samurai-western">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#fire-at-the-frozen-front"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a46e9f33174313f67c8f6e7fb8ea850412bc8d53f5e803cf668a93304768dffa.webp" alt="Fire at the frozen front" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#fire-at-the-frozen-front"><strong>Fire at the frozen front</strong></a><br>
-<a href="https://x.com/musitsune/status/2130115142407066064">@musitsune</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#fire-at-the-frozen-front">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#fire-at-the-frozen-front">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#xianxia-water-spell"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ba4f8aa7871caf0304a76dd84984f32a0d3ad1efd86933de4ceb65e1aa9b006d.webp" alt="A water spell in a xianxia duel" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#xianxia-water-spell"><strong>A water spell in a xianxia duel</strong></a><br>
+<a href="https://x.com/Soranlan/status/2129589580877934810">@Soranlan</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#xianxia-water-spell">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#xianxia-water-spell">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mayhem-at-reception"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ef46426b92c3f10a3f5e1a02fece583f83763e08eb03851c2e346379f2c57803.webp" alt="Mayhem at reception" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mayhem-at-reception"><strong>Mayhem at reception</strong></a><br>
-<a href="https://x.com/Ankit_patel211/status/2130120877731971083">@Ankit_patel211</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mayhem-at-reception">Watch Video</a><br>
-<sub>HappyWan · 35s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#mayhem-at-reception">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#hypercar-fruit-stand"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b107095d5f9d472f28b58ddabc2047983f4a382746a2ffab0ea8356eac15cabb.webp" alt="Hypercar through the fruit stand" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#hypercar-fruit-stand"><strong>Hypercar through the fruit stand</strong></a><br>
+<a href="https://x.com/niki2ai/status/2129607520415293798">@niki2ai</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#hypercar-fruit-stand">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#hypercar-fruit-stand">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rooftop-spider-heroes"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/89a36b3ca180d1d91314e9d3d78f537c4dbed24c81a686b38994db00264a17e5.webp" alt="Two spider heroes at sunset" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rooftop-spider-heroes"><strong>Two spider heroes at sunset</strong></a><br>
+<a href="https://x.com/Lars_pragmata/status/2129659309068095931">@Lars_pragmata</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rooftop-spider-heroes">Watch Video</a><br>
+<sub>Black Falcon · 20s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rooftop-spider-heroes">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#desert-rescue"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/5a8c5b193ad1f24c7a6015ce00dac5119772562ca4b61d3d0da042172e83a4a3.webp" alt="Rescue at the buried gas station" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#desert-rescue"><strong>Rescue at the buried gas station</strong></a><br>
+<a href="https://x.com/ozansihay/status/2129679508509011993">@ozansihay</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#desert-rescue">Watch Video</a><br>
+<sub>HappyWan · 41s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#desert-rescue">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rio-greatsword"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cff4db4947f58f620b2746ca54896984da40b821911ae8fd622a797921d85cf4.webp" alt="Rio tests a greatsword" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rio-greatsword"><strong>Rio tests a greatsword</strong></a><br>
+<a href="https://x.com/eijo_AIart/status/2129711925944824195">@eijo_AIart</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rio-greatsword">Watch Video</a><br>
+<sub>Black Falcon · 40s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#rio-greatsword">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#gion-sword-duel"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/99a80655a8762a641dad0b52832328d9cac2c55b91bc9328506a1e54c6e423c2.webp" alt="Sword duel in a rain-soaked alley" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#gion-sword-duel"><strong>Sword duel in a rain-soaked alley</strong></a><br>
+<a href="https://x.com/noriyang_crypt/status/2129721282333987309">@noriyang_crypt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#gion-sword-duel">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#gion-sword-duel">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#book-of-eli"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/910d99c0dbb6554e3f817ee045923c9bf6aa938dfe9392d6243aa2aad23f9ae1.webp" alt="The Book of Eli in the ruins" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#book-of-eli"><strong>The Book of Eli in the ruins</strong></a><br>
+<a href="https://x.com/neuralshockwave/status/2129747056055259424">@neuralshockwave</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#book-of-eli">Watch Video</a><br>
+<sub>Black Falcon · 84s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#book-of-eli">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#kitchen-fight"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2c8051dd9a516354da980818feb68d94e88212f5b05776498e89f90a112db7ba.webp" alt="A chase through the kitchen" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#kitchen-fight"><strong>A chase through the kitchen</strong></a><br>
+<a href="https://x.com/stevezhen98/status/2129776357341282713">@stevezhen98</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#kitchen-fight">Watch Video</a><br>
+<sub>Black Falcon · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#kitchen-fight">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#bamboo-grove"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/8d90a8fa1c64d78d4f868359d3242ce71fc6723a311d6424820fb209a1e1ffe5.webp" alt="Above the bamboo grove" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#bamboo-grove"><strong>Above the bamboo grove</strong></a><br>
+<a href="https://x.com/berryxia/status/2129599885553139748">@berryxia</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#bamboo-grove">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#bamboo-grove">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#jungle-clearing"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/947aca0962c4f366fc8b53cc463178722c4f07d63e43ac1d8a8aec35ba0ee037.webp" alt="The jungle clearing" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#jungle-clearing"><strong>The jungle clearing</strong></a><br>
+<a href="https://x.com/MaAyyoub/status/2129398013223428562">@MaAyyoub</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#jungle-clearing">Watch Video</a><br>
+<sub>Black Falcon · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#jungle-clearing">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#kael-in-the-dust"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b739726587d8d3decf31d2ee54ee1825a19192675e56229716032c48ed402418.webp" alt="Kael in the dust" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#kael-in-the-dust"><strong>Kael in the dust</strong></a><br>
+<a href="https://x.com/CharaspowerAI/status/2130009043989397699">@CharaspowerAI</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#kael-in-the-dust">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#kael-in-the-dust">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crossed-blades-in-bamboo"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/63ceb48edd72ac3e95b0ecbe7b8c5e92b6e39f42396d9cb983ff729471024388.webp" alt="Crossed blades in bamboo" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crossed-blades-in-bamboo"><strong>Crossed blades in bamboo</strong></a><br>
+<a href="https://x.com/viktorcarterr/status/2129969342636843340">@viktorcarterr</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crossed-blades-in-bamboo">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crossed-blades-in-bamboo">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#downhill-in-tandem"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/bc3e52d7a958883716d496fb6413b74d7dfc52ca849cb339f66a2f4dddb976c0.webp" alt="Downhill in tandem" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#downhill-in-tandem"><strong>Downhill in tandem</strong></a><br>
+<a href="https://x.com/Bianca_AIart_mu/status/2130098784566735110">@Bianca_AIart_mu</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#downhill-in-tandem">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#downhill-in-tandem">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#blades-by-the-farmhouse"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2556827a59b3027f1e613eb9a0995a1d3ae7d26348160b56ca74403ee8789ab2.webp" alt="Blades by the farmhouse" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#blades-by-the-farmhouse"><strong>Blades by the farmhouse</strong></a><br>
+<a href="https://x.com/jerrod_lew/status/2130014852651610225">@jerrod_lew</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#blades-by-the-farmhouse">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#blades-by-the-farmhouse">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-snow-courtyard-duel"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b282aad9981ed3ad2e8397ffb72ba27089f8569e77795119ce2590878d529f52.webp" alt="The snow courtyard duel" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-snow-courtyard-duel"><strong>The snow courtyard duel</strong></a><br>
+<a href="https://x.com/aripratama293/status/2130091083812237582">@aripratama293</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-snow-courtyard-duel">Watch Video</a><br>
+<sub>HappyWan · 40s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-snow-courtyard-duel">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#fire-at-the-frozen-front"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a46e9f33174313f67c8f6e7fb8ea850412bc8d53f5e803cf668a93304768dffa.webp" alt="Fire at the frozen front" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#fire-at-the-frozen-front"><strong>Fire at the frozen front</strong></a><br>
+<a href="https://x.com/musitsune/status/2130115142407066064">@musitsune</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#fire-at-the-frozen-front">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#fire-at-the-frozen-front">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mayhem-at-reception"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ef46426b92c3f10a3f5e1a02fece583f83763e08eb03851c2e346379f2c57803.webp" alt="Mayhem at reception" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mayhem-at-reception"><strong>Mayhem at reception</strong></a><br>
+<a href="https://x.com/Ankit_patel211/status/2130120877731971083">@Ankit_patel211</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mayhem-at-reception">Watch Video</a><br>
+<sub>HappyWan · 35s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#mayhem-at-reception">Web Gallery</a></sub>
 </td>
 </tr>
 </table>
@@ -1308,170 +1308,170 @@ Source-backed **HappyWan** (formerly **Black Falcon** in Higgsfield Arena; commu
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#wave-over-the-skyline"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e02a59cb1069558031bef7236179fecf9719ba862d42054cd509e33999452c45.webp" alt="A wave above the skyline" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#wave-over-the-skyline"><strong>A wave above the skyline</strong></a><br>
-<a href="https://x.com/adilinthewild/status/2129371182948569104">@adilinthewild</a> · <a href="#prompt-wave-over-the-skyline">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#wave-over-the-skyline">Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#wave-over-the-skyline">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#wave-over-the-skyline"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e02a59cb1069558031bef7236179fecf9719ba862d42054cd509e33999452c45.webp" alt="A wave above the skyline" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#wave-over-the-skyline"><strong>A wave above the skyline</strong></a><br>
+<a href="https://x.com/adilinthewild/status/2129371182948569104">@adilinthewild</a> · <a href="#prompt-wave-over-the-skyline">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#wave-over-the-skyline">Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#wave-over-the-skyline">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#last-storm"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cc90ce6dfe75000e3a357518fea2a83df40db7bc1bcabbcc510cf4311689162b.webp" alt="The last storm over New York" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#last-storm"><strong>The last storm over New York</strong></a><br>
-<a href="https://x.com/Stellakjbk/status/2129566862677872762">@Stellakjbk</a> · <a href="#prompt-last-storm">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#last-storm">Video</a><br>
-<sub>Black Falcon · 36s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#last-storm">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#last-storm"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/cc90ce6dfe75000e3a357518fea2a83df40db7bc1bcabbcc510cf4311689162b.webp" alt="The last storm over New York" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#last-storm"><strong>The last storm over New York</strong></a><br>
+<a href="https://x.com/Stellakjbk/status/2129566862677872762">@Stellakjbk</a> · <a href="#prompt-last-storm">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#last-storm">Video</a><br>
+<sub>Black Falcon · 36s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#last-storm">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#upright-lake"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/03cf4fba82446fa8790047470363819dae107d8043db83ea68cf0493866dc6e5.webp" alt="A lake stands on its edge" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#upright-lake"><strong>A lake stands on its edge</strong></a><br>
-<a href="https://x.com/axultan/status/2129703982604185998">@axultan</a> · <a href="#prompt-upright-lake">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#upright-lake">Video</a><br>
-<sub>Black Falcon · 36s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#upright-lake">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#falcon-market-dive"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e3473edf34dfbbf3747e51c6e685649c06858e3774f9c7f2e4146092211acb57.webp" alt="A falcon dives through the market" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#falcon-market-dive"><strong>A falcon dives through the market</strong></a><br>
-<a href="https://x.com/AITutorZone/status/2129585019492638957">@AITutorZone</a> · <a href="#prompt-falcon-market-dive">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#falcon-market-dive">Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#falcon-market-dive">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#beatbox-in-the-spray"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/eaacd146d90b95f3f4895c2293cf7bea3a002e8bf484810484a522427c8f9f90.webp" alt="Beatbox in the spray" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#beatbox-in-the-spray"><strong>Beatbox in the spray</strong></a><br>
-<a href="https://x.com/minmin_4410/status/2130105660063060086">@minmin_4410</a> · <a href="#prompt-beatbox-in-the-spray">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#beatbox-in-the-spray">Video</a><br>
-<sub>HappyWan · 31s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#beatbox-in-the-spray">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#workers-on-the-clock"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e88e5aa0b37d45e985265f28bd8a4c30ddf71a9d2d6107bfc02ceab3c73ba2a0.webp" alt="Workers on the clock face" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#workers-on-the-clock"><strong>Workers on the clock face</strong></a><br>
-<a href="https://x.com/chetaslua/status/2129297980960436440">@chetaslua</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#workers-on-the-clock">Watch Video</a><br>
-<sub>Black Falcon · 44s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#workers-on-the-clock">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#upright-lake"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/03cf4fba82446fa8790047470363819dae107d8043db83ea68cf0493866dc6e5.webp" alt="A lake stands on its edge" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#upright-lake"><strong>A lake stands on its edge</strong></a><br>
+<a href="https://x.com/axultan/status/2129703982604185998">@axultan</a> · <a href="#prompt-upright-lake">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#upright-lake">Video</a><br>
+<sub>Black Falcon · 36s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#upright-lake">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crimson-mannequins"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a62fdf16511d44bede8e2c332824015945b99ee44473493f65d353218e6488c0.webp" alt="Surrounded by crimson mannequins" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crimson-mannequins"><strong>Surrounded by crimson mannequins</strong></a><br>
-<a href="https://x.com/mirochill/status/2128980293163917553">@mirochill</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crimson-mannequins">Watch Video</a><br>
-<sub>Black Falcon · 5s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#crimson-mannequins">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#falcon-market-dive"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e3473edf34dfbbf3747e51c6e685649c06858e3774f9c7f2e4146092211acb57.webp" alt="A falcon dives through the market" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#falcon-market-dive"><strong>A falcon dives through the market</strong></a><br>
+<a href="https://x.com/AITutorZone/status/2129585019492638957">@AITutorZone</a> · <a href="#prompt-falcon-market-dive">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#falcon-market-dive">Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#falcon-market-dive">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#moving-through-a-room"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ccfb8447b32f4521bef83e60cb63bb43422df3bf2eba4f0cab35dd0f5717f26a.webp" alt="Through a sunlit room" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#moving-through-a-room"><strong>Through a sunlit room</strong></a><br>
-<a href="https://x.com/calsaistudio/status/2129437097282994402">@calsaistudio</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#moving-through-a-room">Watch Video</a><br>
-<sub>Black Falcon · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#moving-through-a-room">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#beatbox-in-the-spray"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/eaacd146d90b95f3f4895c2293cf7bea3a002e8bf484810484a522427c8f9f90.webp" alt="Beatbox in the spray" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#beatbox-in-the-spray"><strong>Beatbox in the spray</strong></a><br>
+<a href="https://x.com/minmin_4410/status/2130105660063060086">@minmin_4410</a> · <a href="#prompt-beatbox-in-the-spray">Prompt</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#beatbox-in-the-spray">Video</a><br>
+<sub>HappyWan · 31s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#beatbox-in-the-spray">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#revolving-door"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/6fabf802e4f7e5439c7ca1ad17dc660ad7d09eb669a2e2fffbfe5ab0f041bc8b.webp" alt="Through the revolving door" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#revolving-door"><strong>Through the revolving door</strong></a><br>
-<a href="https://x.com/nanyuan0412/status/2129553779867664819">@nanyuan0412</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#revolving-door">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#revolving-door">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#motion-blockout"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a3be5396ee87a96fa73a8663077dfb382815ba8b1405c9dff40b84fbd95b2a21.webp" alt="From motion capture to a finished move" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#motion-blockout"><strong>From motion capture to a finished move</strong></a><br>
-<a href="https://x.com/8bit_e/status/2129463024528367960">@8bit_e</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#motion-blockout">Watch Video</a><br>
-<sub>Black Falcon · 17s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#motion-blockout">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#night-city-loop"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0d7057e8ab6685d91c51656486bad5cfda1ac7bf36e3621d6f2824ec2a0599ea.webp" alt="Following a light through the night city" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#night-city-loop"><strong>Following a light through the night city</strong></a><br>
-<a href="https://x.com/su_nagomi/status/2129503690688213502">@su_nagomi</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#night-city-loop">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#night-city-loop">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#scarlet-fabric"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2af4c1496a8bc1000b075b60c81d328a21dec3e5f5f3f3f71d53b26044f6b128.webp" alt="A runway of red fabric" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#scarlet-fabric"><strong>A runway of red fabric</strong></a><br>
-<a href="https://x.com/yyyole/status/2129207499765289399">@yyyole</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#scarlet-fabric">Watch Video</a><br>
-<sub>Black Falcon · 15s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#scarlet-fabric">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#workers-on-the-clock"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e88e5aa0b37d45e985265f28bd8a4c30ddf71a9d2d6107bfc02ceab3c73ba2a0.webp" alt="Workers on the clock face" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#workers-on-the-clock"><strong>Workers on the clock face</strong></a><br>
+<a href="https://x.com/chetaslua/status/2129297980960436440">@chetaslua</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#workers-on-the-clock">Watch Video</a><br>
+<sub>Black Falcon · 44s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#workers-on-the-clock">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#moonlit-shrine"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b237454e9bc36ee6f37e4c7cc7a0c91fafe7288be3507dad21519f2b6eb6c482.webp" alt="A spirit at the moonlit shrine" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#moonlit-shrine"><strong>A spirit at the moonlit shrine</strong></a><br>
-<a href="https://x.com/0xkuuu/status/2129340044226036219">@0xkuuu</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#moonlit-shrine">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#moonlit-shrine">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crimson-mannequins"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a62fdf16511d44bede8e2c332824015945b99ee44473493f65d353218e6488c0.webp" alt="Surrounded by crimson mannequins" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crimson-mannequins"><strong>Surrounded by crimson mannequins</strong></a><br>
+<a href="https://x.com/mirochill/status/2128980293163917553">@mirochill</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crimson-mannequins">Watch Video</a><br>
+<sub>Black Falcon · 5s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#crimson-mannequins">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#aurora-pines"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/24227c4f91c300d1dbb88dd53efe7d9e30423834fea6affd81d89f9d94a5ae0a.webp" alt="From snowy pines to the aurora" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#aurora-pines"><strong>From snowy pines to the aurora</strong></a><br>
-<a href="https://x.com/NoOneIsHere2603/status/2129539330108510236">@NoOneIsHere2603</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#aurora-pines">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#aurora-pines">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#moving-through-a-room"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/ccfb8447b32f4521bef83e60cb63bb43422df3bf2eba4f0cab35dd0f5717f26a.webp" alt="Through a sunlit room" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#moving-through-a-room"><strong>Through a sunlit room</strong></a><br>
+<a href="https://x.com/calsaistudio/status/2129437097282994402">@calsaistudio</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#moving-through-a-room">Watch Video</a><br>
+<sub>Black Falcon · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#moving-through-a-room">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ten-worlds"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/d0a4a81bf329fc75df3e636771be002cb24b200241d6784aa584057e592a8fab.webp" alt="One camera through ten worlds" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ten-worlds"><strong>One camera through ten worlds</strong></a><br>
-<a href="https://x.com/lanshu/status/2129585301282750468">@lanshu</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ten-worlds">Watch Video</a><br>
-<sub>Black Falcon · 40s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#ten-worlds">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#underwater-sauna"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/10cb9a0cda2fd4d0a391c17edeb8682c10284be5b230d717572b5baf74d6bfd0.webp" alt="A sauna under water" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#underwater-sauna"><strong>A sauna under water</strong></a><br>
-<a href="https://x.com/adilinthewild/status/2129704339107447293">@adilinthewild</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#underwater-sauna">Watch Video</a><br>
-<sub>Black Falcon · 35s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#underwater-sauna">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#moving-kana"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/4c8411cb58350828703bee23f84d4209d174c494137fdfdacd8c4424f6d99450.webp" alt="Japanese letters in motion" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#moving-kana"><strong>Japanese letters in motion</strong></a><br>
-<a href="https://x.com/su_nagomi/status/2129725042489725012">@su_nagomi</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#moving-kana">Watch Video</a><br>
-<sub>Black Falcon · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#moving-kana">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#graphic-wardrobe"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e8094bfc512e0670724024c1c418ec8043a763ca95086e041651177fcd4f380f.webp" alt="Fashion changes on a graphic beat" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#graphic-wardrobe"><strong>Fashion changes on a graphic beat</strong></a><br>
-<a href="https://x.com/shitunote/status/2129777625971433940">@shitunote</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#graphic-wardrobe">Watch Video</a><br>
-<sub>Black Falcon · 5s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#graphic-wardrobe">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#revolving-door"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/6fabf802e4f7e5439c7ca1ad17dc660ad7d09eb669a2e2fffbfe5ab0f041bc8b.webp" alt="Through the revolving door" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#revolving-door"><strong>Through the revolving door</strong></a><br>
+<a href="https://x.com/nanyuan0412/status/2129553779867664819">@nanyuan0412</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#revolving-door">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#revolving-door">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#folding-city-street"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/d3aa2fa3fe73be3a89a902f7af9a475670e8fda9c6601dc5d9f0544ea0cb6899.webp" alt="A city street folds upward" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#folding-city-street"><strong>A city street folds upward</strong></a><br>
-<a href="https://x.com/MasonMosen/status/2129526772152819780">@MasonMosen</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#folding-city-street">Watch Video</a><br>
-<sub>Black Falcon · 10s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#folding-city-street">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#motion-blockout"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/a3be5396ee87a96fa73a8663077dfb382815ba8b1405c9dff40b84fbd95b2a21.webp" alt="From motion capture to a finished move" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#motion-blockout"><strong>From motion capture to a finished move</strong></a><br>
+<a href="https://x.com/8bit_e/status/2129463024528367960">@8bit_e</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#motion-blockout">Watch Video</a><br>
+<sub>Black Falcon · 17s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#motion-blockout">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#inside-the-star-factory"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/99bb4900f84d832d4c4765585fa3c36d842f9e36d9e5a2f95682cbe7d945883b.webp" alt="Inside the star factory" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#inside-the-star-factory"><strong>Inside the star factory</strong></a><br>
-<a href="https://x.com/sunra_ai/status/2129886136294060328">@sunra_ai</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#inside-the-star-factory">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#inside-the-star-factory">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#night-city-loop"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0d7057e8ab6685d91c51656486bad5cfda1ac7bf36e3621d6f2824ec2a0599ea.webp" alt="Following a light through the night city" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#night-city-loop"><strong>Following a light through the night city</strong></a><br>
+<a href="https://x.com/su_nagomi/status/2129503690688213502">@su_nagomi</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#night-city-loop">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#night-city-loop">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#an-ice-age-in-traffic"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0d83a98f4df682da63b22765b93f6e8e85432d945f56cf2fdeba147593a473ab.webp" alt="An ice age in traffic" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#an-ice-age-in-traffic"><strong>An ice age in traffic</strong></a><br>
-<a href="https://x.com/sunra_ai/status/2129882359571030401">@sunra_ai</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#an-ice-age-in-traffic">Watch Video</a><br>
-<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#an-ice-age-in-traffic">Web Gallery</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-glass-sphere"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/467dcea81dc5b27695af9426cb3dbdc6d9926a94268b18f41f2b1a556e2ba62e.webp" alt="The glass sphere" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-glass-sphere"><strong>The glass sphere</strong></a><br>
-<a href="https://x.com/TeserDawn/status/2130030277397557273">@TeserDawn</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-glass-sphere">Watch Video</a><br>
-<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#the-glass-sphere">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cello-in-the-rising-rain"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/28b3ae20e2de60141d90eb1ecdbc7e147bb5e135f6fbd36c8c3a420da7aebfcf.webp" alt="Cello in the rising rain" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cello-in-the-rising-rain"><strong>Cello in the rising rain</strong></a><br>
-<a href="https://x.com/WolfRiccardo/status/2130075399732310283">@WolfRiccardo</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cello-in-the-rising-rain">Watch Video</a><br>
-<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#cello-in-the-rising-rain">Web Gallery</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#beneath-the-big-top"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/bb5266d52a50be434ccff94a7deac071b8b9dafbb03d652978c98505578ec95d.webp" alt="Beneath the big top" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#beneath-the-big-top"><strong>Beneath the big top</strong></a><br>
-<a href="https://x.com/MO_IAI/status/2130116245668393226">@MO_IAI</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#beneath-the-big-top">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#beneath-the-big-top">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#scarlet-fabric"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/2af4c1496a8bc1000b075b60c81d328a21dec3e5f5f3f3f71d53b26044f6b128.webp" alt="A runway of red fabric" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#scarlet-fabric"><strong>A runway of red fabric</strong></a><br>
+<a href="https://x.com/yyyole/status/2129207499765289399">@yyyole</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#scarlet-fabric">Watch Video</a><br>
+<sub>Black Falcon · 15s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#scarlet-fabric">Web Gallery</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#christmas-above-the-clouds"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/044c9dd8d4226a02caa439113223cd6f7ca4eb59d3a304df676e19cbecb7c1b0.webp" alt="Christmas above the clouds" width="100%" /></a><br>
-<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#christmas-above-the-clouds"><strong>Christmas above the clouds</strong></a><br>
-<a href="https://x.com/Reina_Bunny_ai/status/2130117004501864462">@Reina_Bunny_ai</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#christmas-above-the-clouds">Watch Video</a><br>
-<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts#christmas-above-the-clouds">Web Gallery</a></sub>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#moonlit-shrine"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/b237454e9bc36ee6f37e4c7cc7a0c91fafe7288be3507dad21519f2b6eb6c482.webp" alt="A spirit at the moonlit shrine" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#moonlit-shrine"><strong>A spirit at the moonlit shrine</strong></a><br>
+<a href="https://x.com/0xkuuu/status/2129340044226036219">@0xkuuu</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#moonlit-shrine">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#moonlit-shrine">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#aurora-pines"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/24227c4f91c300d1dbb88dd53efe7d9e30423834fea6affd81d89f9d94a5ae0a.webp" alt="From snowy pines to the aurora" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#aurora-pines"><strong>From snowy pines to the aurora</strong></a><br>
+<a href="https://x.com/NoOneIsHere2603/status/2129539330108510236">@NoOneIsHere2603</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#aurora-pines">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#aurora-pines">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ten-worlds"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/d0a4a81bf329fc75df3e636771be002cb24b200241d6784aa584057e592a8fab.webp" alt="One camera through ten worlds" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ten-worlds"><strong>One camera through ten worlds</strong></a><br>
+<a href="https://x.com/lanshu/status/2129585301282750468">@lanshu</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ten-worlds">Watch Video</a><br>
+<sub>Black Falcon · 40s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#ten-worlds">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#underwater-sauna"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/10cb9a0cda2fd4d0a391c17edeb8682c10284be5b230d717572b5baf74d6bfd0.webp" alt="A sauna under water" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#underwater-sauna"><strong>A sauna under water</strong></a><br>
+<a href="https://x.com/adilinthewild/status/2129704339107447293">@adilinthewild</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#underwater-sauna">Watch Video</a><br>
+<sub>Black Falcon · 35s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#underwater-sauna">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#moving-kana"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/4c8411cb58350828703bee23f84d4209d174c494137fdfdacd8c4424f6d99450.webp" alt="Japanese letters in motion" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#moving-kana"><strong>Japanese letters in motion</strong></a><br>
+<a href="https://x.com/su_nagomi/status/2129725042489725012">@su_nagomi</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#moving-kana">Watch Video</a><br>
+<sub>Black Falcon · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#moving-kana">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#graphic-wardrobe"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/e8094bfc512e0670724024c1c418ec8043a763ca95086e041651177fcd4f380f.webp" alt="Fashion changes on a graphic beat" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#graphic-wardrobe"><strong>Fashion changes on a graphic beat</strong></a><br>
+<a href="https://x.com/shitunote/status/2129777625971433940">@shitunote</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#graphic-wardrobe">Watch Video</a><br>
+<sub>Black Falcon · 5s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#graphic-wardrobe">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#folding-city-street"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/d3aa2fa3fe73be3a89a902f7af9a475670e8fda9c6601dc5d9f0544ea0cb6899.webp" alt="A city street folds upward" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#folding-city-street"><strong>A city street folds upward</strong></a><br>
+<a href="https://x.com/MasonMosen/status/2129526772152819780">@MasonMosen</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#folding-city-street">Watch Video</a><br>
+<sub>Black Falcon · 10s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#folding-city-street">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#inside-the-star-factory"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/99bb4900f84d832d4c4765585fa3c36d842f9e36d9e5a2f95682cbe7d945883b.webp" alt="Inside the star factory" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#inside-the-star-factory"><strong>Inside the star factory</strong></a><br>
+<a href="https://x.com/sunra_ai/status/2129886136294060328">@sunra_ai</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#inside-the-star-factory">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#inside-the-star-factory">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#an-ice-age-in-traffic"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/0d83a98f4df682da63b22765b93f6e8e85432d945f56cf2fdeba147593a473ab.webp" alt="An ice age in traffic" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#an-ice-age-in-traffic"><strong>An ice age in traffic</strong></a><br>
+<a href="https://x.com/sunra_ai/status/2129882359571030401">@sunra_ai</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#an-ice-age-in-traffic">Watch Video</a><br>
+<sub>Black Falcon · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#an-ice-age-in-traffic">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-glass-sphere"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/467dcea81dc5b27695af9426cb3dbdc6d9926a94268b18f41f2b1a556e2ba62e.webp" alt="The glass sphere" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-glass-sphere"><strong>The glass sphere</strong></a><br>
+<a href="https://x.com/TeserDawn/status/2130030277397557273">@TeserDawn</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-glass-sphere">Watch Video</a><br>
+<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#the-glass-sphere">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cello-in-the-rising-rain"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/28b3ae20e2de60141d90eb1ecdbc7e147bb5e135f6fbd36c8c3a420da7aebfcf.webp" alt="Cello in the rising rain" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cello-in-the-rising-rain"><strong>Cello in the rising rain</strong></a><br>
+<a href="https://x.com/WolfRiccardo/status/2130075399732310283">@WolfRiccardo</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cello-in-the-rising-rain">Watch Video</a><br>
+<sub>HappyWan · 30s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#cello-in-the-rising-rain">Web Gallery</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#beneath-the-big-top"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/bb5266d52a50be434ccff94a7deac071b8b9dafbb03d652978c98505578ec95d.webp" alt="Beneath the big top" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#beneath-the-big-top"><strong>Beneath the big top</strong></a><br>
+<a href="https://x.com/MO_IAI/status/2130116245668393226">@MO_IAI</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#beneath-the-big-top">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#beneath-the-big-top">Web Gallery</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#christmas-above-the-clouds"><img src="https://cdn.beatapi.io/prompt-gallery/happywan/044c9dd8d4226a02caa439113223cd6f7ca4eb59d3a304df676e19cbecb7c1b0.webp" alt="Christmas above the clouds" width="100%" /></a><br>
+<a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#christmas-above-the-clouds"><strong>Christmas above the clouds</strong></a><br>
+<a href="https://x.com/Reina_Bunny_ai/status/2130117004501864462">@Reina_Bunny_ai</a> · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#christmas-above-the-clouds">Watch Video</a><br>
+<sub>HappyWan · 45s · Audio · <a href="https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts#christmas-above-the-clouds">Web Gallery</a></sub>
 </td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
@@ -3188,21 +3188,21 @@ STRICTLY EXCLUDE: no other people; no Death speaking; no jaw or skull animation 
 
 Higgsfield introduced HappyWan under the anonymous Black Falcon label in its Arena. Alibaba released the model as **HappyWan**; **Wan 4.0** is a community name. [Higgsfield](https://x.com/higgsfield/status/2129964158141775933) · [Arena](https://higgsfield.ai/arena)
 
-**BeatAPI prices, December 8, 2026.** Model ID `happywan`: 480p **$0.0353/s** · 720p **$0.0706/s** · 1080p **$0.1412/s** (~29% below Alibaba Cloud Singapore list). Generate 4–45s with synced audio and up to 70 references (50 images, 10 videos, 10 audio clips; reference video time counts toward billing). [HappyWan API](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [Live gateway rates](https://api.beatapi.io/v1/pricing)
+**BeatAPI prices, December 8, 2026.** Model ID `happywan`: 480p **$0.0353/s** · 720p **$0.0706/s** · 1080p **$0.1412/s** (~29% below Alibaba Cloud Singapore list). Generate 4–45s with synced audio and up to 70 references (50 images, 10 videos, 10 audio clips; reference video time counts toward billing). [HappyWan API](https://beatapi.io/happywan-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts) · [Live gateway rates](https://api.beatapi.io/v1/pricing)
 
 **Watch & Listen:** [YouTube Walkthrough ($6.35 vs $9.00 for 45s 1080p)](https://www.youtube.com/watch?v=Qnx6AUbfR9Y) · [Spotify EP03 (HappyWan vs. Seedance 2.5)](https://open.spotify.com/episode/2kii9XG2Zqzkv6Bv00CXoa)
 
 ## Developer Ecosystem & Integrations
 
-[HappyWan API](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [API Docs](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [API Starter Kit](https://github.com/BeatAPI/happywan-api) · [MCP Server](https://github.com/BeatAPI/happywan-mcp) · [ComfyUI Nodes](https://github.com/BeatAPI/happywan-comfyui) · [n8n Node](https://github.com/BeatAPI/n8n-nodes-happywan)
+[HappyWan API](https://beatapi.io/happywan-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts) · [API Docs](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts) · [API Starter Kit](https://github.com/BeatAPI/happywan-api) · [MCP Server](https://github.com/BeatAPI/happywan-mcp) · [ComfyUI Nodes](https://github.com/BeatAPI/happywan-comfyui) · [n8n Node](https://github.com/BeatAPI/n8n-nodes-happywan)
 
 ## HappyWan (Black Falcon) vs Seedance 2.5 vs Wan 3.0
 
 | Model | Footage and audio | API availability |
 | --- | --- | --- |
-| HappyWan / Black Falcon | Arena clips and creator tests include multi-shot edits. Each card reports the audio track in the posted file. | [HappyWan API](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) |
-| Seedance 2.5 | Generate scenes with synchronized audio from text or reference media. | [Seedance 2.5 API](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) |
-| Wan 3.0 | Generate video with sound from text or visual references. | [Wan 3.0 API](https://beatapi.io/wan-3-0-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) |
+| HappyWan / Black Falcon | Arena clips and creator tests include multi-shot edits. Each card reports the audio track in the posted file. | [HappyWan API](https://beatapi.io/happywan-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts) |
+| Seedance 2.5 | Generate scenes with synchronized audio from text or reference media. | [Seedance 2.5 API](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts) |
+| Wan 3.0 | Generate video with sound from text or visual references. | [Wan 3.0 API](https://beatapi.io/wan-3-0-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts) |
 
 ## Frequently asked questions
 
@@ -3210,9 +3210,9 @@ Higgsfield introduced HappyWan under the anonymous Black Falcon label in its Are
 
 **Is Black Falcon the same as Wan 4.0?** Higgsfield confirmed that Black Falcon was HappyWan. Alibaba uses HappyWan as the product name. Wan 4.0 is a community shorthand. [Higgsfield](https://x.com/higgsfield/status/2129964158141775933)
 
-**Is there a public HappyWan API on BeatAPI?** Yes. BeatAPI lists three resolutions for model ID `happywan`. See the [HappyWan API](https://beatapi.io/happywan-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts).
+**Is there a public HappyWan API on BeatAPI?** Yes. BeatAPI lists three resolutions for model ID `happywan`. See the [HappyWan API](https://beatapi.io/happywan-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts).
 
-**Which video APIs can I use today?** [Seedance 2.5](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [Seedance 2.5 Flash](https://beatapi.io/seedance-2.5-flash-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [MAGI-2](https://beatapi.io/magi-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [Wan 3.0](https://beatapi.io/wan-3-0-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts).
+**Which video APIs can I use today?** [Seedance 2.5](https://beatapi.io/seedance-2.5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts) · [Seedance 2.5 Flash](https://beatapi.io/seedance-2.5-flash-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts) · [MAGI-2](https://beatapi.io/magi-2-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts) · [Wan 3.0](https://beatapi.io/wan-3-0-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts).
 
 ## Also Available On
 
@@ -3222,6 +3222,6 @@ Higgsfield introduced HappyWan under the anonymous Black Falcon label in its Are
 
 ## More BeatAPI galleries
 
-**Watch on BeatAPI** · [Watch all 214 videos on BeatAPI →](https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [Seedance 2.5](https://beatapi.io/seedance-2-5-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts) · [MAGI-2](https://beatapi.io/magi-2-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-happywan-prompts)
+**Watch on BeatAPI** · [Watch all 214 videos on BeatAPI →](https://beatapi.io/happywan-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts) · [Seedance 2.5](https://beatapi.io/seedance-2-5-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts) · [MAGI-2](https://beatapi.io/magi-2-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-happywan-prompts)
 
 **GitHub repositories** · [Nano Banana 3](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) · [Seedance 3](https://github.com/BeatAPI/awesome-seedance-3-prompts) · [Seedance 2.5](https://github.com/BeatAPI/awesome-seedance-2-5-prompts) · [MAGI-2](https://github.com/BeatAPI/awesome-magi-2-prompts) · [FLUX 3.1](https://github.com/BeatAPI/awesome-flux-3-1-prompts) · [Wan 3.0](https://github.com/BeatAPI/awesome-wan-3-0-prompts)
